@@ -613,6 +613,17 @@ body.rd-word main#post-container {
   color: var(--ink-muted);
 }
 
+.rd-word-recent .rd-word-recent-all {
+  display: block;
+  text-align: center;
+  margin-top: 14px;
+  padding: 10px 14px;
+  border: 1px solid #b9d0f6;
+  border-radius: 999px;
+  font-size: 16px;
+  color: #0e4aa8;
+}
+
 .rd-word-yt {
   display: flex;
   flex-direction: column;

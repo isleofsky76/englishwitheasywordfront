@@ -501,7 +501,7 @@
     var recent = Array.isArray(options.recent) ? options.recent : [];
     var recentHtml = recent.length
       ? '<div class="rd-word-recent">' +
-          '<div class="rd-word-recent-title">최근 단어</div>' +
+          '<div class="rd-word-recent-title">다른 Word of the Day</div>' +
           recent.map(function (r) {
             return (
               '<a href="' + escapeAttr(r.href) + '">' +
@@ -510,6 +510,7 @@
               '</a>'
             );
           }).join('') +
+          '<a class="rd-word-recent-all" href="' + escapeAttr(listHref) + '">전체 목록 보기</a>' +
         '</div>'
       : '';
 
@@ -660,9 +661,12 @@
       });
     var recentHost = container.querySelector('#rd-word-recent-host');
     if (recentHost && recent.length) {
+      var listHref = cleanListHref(
+        (cfg && cfg.breadcrumbParent && cfg.breadcrumbParent.href) || 'word-of-the-day-list.html?api=prod'
+      );
       recentHost.innerHTML =
         '<div class="rd-word-recent">' +
-          '<div class="rd-word-recent-title">최근 단어</div>' +
+          '<div class="rd-word-recent-title">다른 Word of the Day</div>' +
           recent.map(function (r) {
             return (
               '<a href="' + escapeAttr(r.href) + '">' +
@@ -671,6 +675,7 @@
               '</a>'
             );
           }).join('') +
+          '<a class="rd-word-recent-all" href="' + escapeAttr(listHref) + '">전체 목록 보기</a>' +
         '</div>';
     }
   }
