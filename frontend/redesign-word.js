@@ -7,7 +7,7 @@
 
   var ASSET_VER = '20261115ex3fix';
   /** 사용자가 준 예문은 항상 최대 3개까지 표시 (2개로 자르지 않음) */
-  var EXAMPLE_LIMIT = 3;
+  var EXAMPLE_LIMIT = 6;
   var COMMENTS_VER = '20261108pw25';
   var SPEAKER_SVG =
     '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"></path><path d="M15.5 8.5a5 5 0 0 1 0 7"></path></svg>';
@@ -153,6 +153,9 @@
     var coreEl = box.querySelector('.wotd-core');
     var coreHtml = coreEl ? allowSafeHtml(coreEl.innerHTML) : '';
 
+    var etymEl = box.querySelector('.wotd-etym');
+    var etymHtml = etymEl ? allowSafeHtml(etymEl.innerHTML) : '';
+
     var nuanceEl = box.querySelector('.wotd-nuance');
     var nuanceHtml = nuanceEl ? allowSafeHtml(nuanceEl.innerHTML) : '';
 
@@ -218,6 +221,7 @@
       ipaKo: ipaKo,
       pos: pos,
       coreHtml: coreHtml,
+      etymHtml: etymHtml,
       nuanceHtml: nuanceHtml,
       compares: compares,
       collocations: collocations,
@@ -544,6 +548,12 @@
         '<div class="rd-word-body">' +
           '<div class="rd-word-main" id="post-content">' +
             '<div id="post-message" hidden></div>' +
+            (data.etymHtml
+              ? '<div class="rd-word-section">' +
+                  '<h2 class="rd-word-h2">어원</h2>' +
+                  '<p class="rd-word-nuance">' + data.etymHtml + '</p>' +
+                '</div>'
+              : '') +
             (data.nuanceHtml
               ? '<div class="rd-word-section">' +
                   '<h2 class="rd-word-h2">어떤 느낌의 단어일까?</h2>' +
