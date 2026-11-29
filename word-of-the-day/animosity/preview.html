@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>animosity preview</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../../page30_viewpost.css?v=20260628">
+  <link rel="stylesheet" href="../../page30_viewpost_wordofday.css?v=20261020pad1">
+  <link rel="stylesheet" href="../../redesign-word.css?v=20261115ex3fix">
+  <link rel="stylesheet" href="../../site-masthead.css?v=20261108wx1">
+  <link rel="stylesheet" href="../../board-comments.css?v=20261108adminPw1">
+  <link rel="stylesheet" href="../../site-footer.css?v=20261112dark2">
+  <link rel="stylesheet" href="../../title-text-sharp.css?v=20260610">
+  <link rel="stylesheet" href="../../viewpost-like.css?v=20260906gray">
+  <link rel="stylesheet" href="../../nav-home-menu.css?v=20260617">
+  <link rel="stylesheet" href="../../redesign-tokens.css?v=20261020rd27">
+  <style>
+    /* Preview blog-style overrides */
+    body.rd-word .rd-word-h2,
+    body.rd-word .rd-word-core,
+    body.rd-word .rd-word-takeaway,
+    body.rd-word .rd-word-endef,
+    body.rd-word .rd-word-crumb {
+      display: none !important;
+    }
+    body.rd-word .rd-word-section {
+      margin-top: 0 !important;
+      padding-top: 0 !important;
+      border-top: 0 !important;
+    }
+    body.rd-word .rd-word-main {
+      gap: 20px !important;
+    }
+    body.rd-word .rd-word-hero-row {
+      gap: 18px !important;
+      align-items: flex-start !important;
+    }
+    body.rd-word .rd-word-hero-media {
+      flex: 0 1 420px !important;
+      max-width: 420px !important;
+      max-height: 300px !important;
+      aspect-ratio: auto !important;
+      margin: 8px auto 6px !important;
+    }
+    body.rd-word .rd-word-hero-media img {
+      object-fit: contain !important;
+      object-position: center !important;
+    }
+    body.rd-word .rd-word-body {
+      padding-top: 20px !important;
+    }
+    .pv-meta-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font-size: 14px;
+      color: #555;
+      margin: 4px 0 12px;
+      flex-wrap: wrap;
+    }
+    .pv-meta-link {
+      color: #444;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .pv-meta-stat strong {
+      font-size: 14px;
+      color: #111;
+      margin-left: 3px;
+      font-weight: 700;
+    }
+    /* Hide default duplicated engagement text in preview */
+    .rd-word-action-tools .rd-word-stats .rd-article-stat,
+    .rd-word-action-tools .post-meta-likes-num {
+      display: none !important;
+    }
+    /* Hide duplicated comment/write bar under the custom top row */
+    .rd-word-comments-host .os-cmt-bar {
+      display: none !important;
+    }
+    .rd-word-comments-host [data-os-cmt-toggle],
+    .rd-word-comments-host [data-os-cmt-write],
+    .rd-word-comments-host .os-cmt-toggle,
+    .rd-word-comments-host .os-cmt-write {
+      display: none !important;
+    }
+  </style>
+</head>
+<body data-nv-slug="animosity" data-nv-board="word-of-the-day">
+  <nav id="navbar" class="navbar navbar-expand site-masthead" aria-label="주 메뉴"></nav>
+  <main id="post-container" role="main"></main>
+
+  <script src="../../page30-api-config.js"></script>
+  <script src="../../viewpost-like.js?v=20261115engage1"></script>
+  <script src="../../viewpost-rd-ready.js?v=20261020rd30"></script>
+  <script src="../../board-list-config.js?v=20261020rd30"></script>
+  <script src="../../board-comments.js?v=20261108pw25"></script>
+  <script src="../../redesign-word.js?v=20261129ex6"></script>
+  <script src="../../site-masthead.js?v=20261111abs1"></script>
+  <script src="../../site-footer.js?v=20261112dark2"></script>
+  <script src="../../nav-home-menu.js?v=20261112footer1"></script>
+  <script>
+    (async function renderPreviewWithLiveEngine() {
+      const postContainer = document.getElementById('post-container');
+      const API_BASE_URL = (typeof getPage30ApiBaseUrl === 'function')
+        ? getPage30ApiBaseUrl()
+        : (window.PAGE30_PRODUCTION_API_BASE || 'https://port-0-englishwitheasyword-backend-1272llwoib16o.sel5.cloudtype.app');
+
+      const messageHtml = '<div class="wotd-word">' +
+        '<img class="wotd-hero-image" src="/resources/animosity.png" alt="animosity" loading="lazy">' +
+        '<span class="wotd-ipa">/ˌænəˈmɑːsəti/</span>' +
+        '<span class="wotd-ipa-ko">애니마서티</span>' +
+        '<div class="wotd-pos" data-pos="명사" data-primary="1"><span class="wotd-meaning">증오, 적개심, 원한</span><span class="wotd-meaning-sub">강한 미움·적대감</span></div>' +
+        '<p class="wotd-nuance">낙엽이 흩날리는 가을 정원 벤치에서, 손에 편지 한 장을 쥔 딸이 완고한 표정으로 팔짱을 낀 채 시선을 돌리고 있습니다. 곁에 앉은 백발의 아버지는 딸의 어깨에 조심스럽게 손을 얹고 진지한 눈빛으로 조언을 건넵니다.<br><br><br>이 장면에서 딸이 품고 있는 감정은 단순한 순간의 짜증(hate)이 아닙니다. 오랜 시간 해결되지 않은 오해나 갈등이 겹겹이 쌓여 굳어진 깊은 반감, 즉 animosity에 가깝습니다. 아버지는 딸에게 "Don\'t harbor animosity toward them anymore(더 이상 그들에게 원한을 품지 마라)" 또는 "Let go of the animosity between you two(둘 사이의 오랜 적대감을 이제는 놓아주렴)"라며, 마음속 앙금을 털어내라고 따뜻하게 타이르고 있는 것입니다.<br><br><br>뉴스나 소설, 혹은 영어 인터뷰에서 hate 대신 animosity라는 단어가 등장할 때가 있습니다. 단순히 "싫다"는 일차원적인 감정을 넘어, 시간이 쌓이면서 깊게 굳어진 적개심이나 원한을 표현할 때 주로 쓰이는 어휘입니다. 영영 사전에서는 이를 <em>a strong feeling of dislike or hatred</em>(강한 혐오감 또는 증오심)로 정의합니다. 감정 그 자체보다 그 뒤에 깔린 갈등의 역사와 깊이를 보여주기 때문에, 주로 인간관계나 사회적·정치적 맥락에서 매우 자연스럽게 쓰입니다.<br><br><strong>자주 쓰는 표현</strong><br>animosity towards / toward (~에 대한 적개심)<br>animosity between (~ 사이의 증오·적대)<br><br><strong>예문</strong><br>There has always been <mark>animosity</mark> between them.<br>(그들 사이에는 항상 적대감이 있었다.)<br><br>He felt <mark>animosity</mark> toward his boss.<br>(그는 상사에 대해 적개심을 느꼈다.)<br><br>Let\'s put aside our personal <mark>animosity</mark> to work together.<br>(함께 일하기 위해 개인적인 감정은 접어두자.)</p>' +
+      '</div>';
+
+      let post = {
+        _id: 'preview-animosity',
+        slug: 'animosity',
+        title: 'animosity | 증오, 적개심, 원한',
+        message: messageHtml,
+        views: 0,
+        likes: 0
+      };
+
+      try {
+        const res = await fetch(API_BASE_URL + '/wordofday/by-slug/animosity', { cache: 'no-store' });
+        if (res.ok) {
+          const payload = await res.json();
+          const liveEntry = payload && (payload.entry || payload);
+          if (liveEntry && liveEntry._id) {
+            post._id = liveEntry._id;
+            post.views = liveEntry.views || 0;
+            post.likes = liveEntry.likes || 0;
+          }
+        }
+      } catch (e) { /* ignore fetch errors for local preview */ }
+
+      await mountRedesignWord(postContainer, post, {
+        boardKey: 'word-of-the-day',
+        apiBaseUrl: API_BASE_URL,
+        convertedMessage: messageHtml
+      });
+
+      // Preview-only meta row: 댓글 / 글쓰기 / 조회 / 추천
+      var actionTools = document.querySelector('.rd-word-action-tools');
+      if (actionTools && !document.querySelector('.pv-meta-row')) {
+        var views = Number(post.views || 0);
+        var likes = Number(post.likes || 0);
+        var row = document.createElement('div');
+        row.className = 'pv-meta-row';
+        row.innerHTML =
+          '<a class="pv-meta-link" href="#rd-word-comments-host">댓글</a>' +
+          '<a class="pv-meta-link" href="#rd-word-comments-host">글쓰기</a>' +
+          '<span class="pv-meta-stat">조회 <strong>' + views + '</strong></span>' +
+          '<span class="pv-meta-stat">♥ 추천 <strong>' + likes + '</strong></span>';
+        actionTools.insertBefore(row, actionTools.firstChild);
+      }
+    })();
+  </script>
+</body>
+</html>
