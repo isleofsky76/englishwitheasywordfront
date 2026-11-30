@@ -15,5 +15,6 @@
 | plead.md | uploaded |
 | limbo.md | uploaded |
 | swashbuckling.md | uploaded |
+| sober.md | uploaded |
 
 양식: `.cursor/rules/word-of-the-day-blog.mdc`
