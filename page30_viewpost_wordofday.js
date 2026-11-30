@@ -26,7 +26,7 @@ function sanitizeHtml(html) {
     div.innerHTML = html;
     const allowedTags = ['p', 'br', 'strong', 'b', 'em', 'i', 'u', 'span', 'div', 'a', 'img', 'article', 'section', 'h2', 'h3', 'ul', 'ol', 'li', 'footer', 'button', 'header'];
     // Word of the Day 전용 카드(wotd-card 등)를 위해 class 속성 허용
-    const allowedAttributes = ['class', 'style', 'href', 'target', 'rel', 'src', 'alt', 'loading', 'decoding', 'onerror', 'width', 'height', 'type', 'aria-label', 'title', 'data-wotd-tts', 'aria-hidden'];
+    const allowedAttributes = ['class', 'style', 'href', 'target', 'rel', 'src', 'alt', 'loading', 'decoding', 'onerror', 'type', 'aria-label', 'title', 'data-wotd-tts', 'aria-hidden'];
     div.querySelectorAll('*').forEach(el => {
         if (!allowedTags.includes(el.tagName.toLowerCase())) {
             // 태그 제거해도 자식 HTML은 유지 (textContent로 통째로 평탄화하지 않음)
@@ -564,12 +564,8 @@ async function loadPost() {
             initViewpostLike({
                 entryId: post._id,
                 likes: post.likes,
-                views: post.views,
                 apiBaseUrl: API_BASE_URL,
-                board: 'wordofday',
-                commentsBoard: (document.body && document.body.dataset.nvBoard) || 'wordofday',
-                contentKey: post.slug || post._id,
-                title: post.title || ''
+                board: 'wordofday'
             });
         }
     } catch (error) {
@@ -600,7 +596,7 @@ function rdLoadScript(src) {
     try {
         if (!window.markViewpostReady) await rdLoadScript(base + 'viewpost-rd-ready.js?v=20261020rd30');
         if (!window.BoardListConfig) await rdLoadScript(base + 'board-list-config.js?v=20261020rd30');
-        if (!window.mountRedesignWord) await rdLoadScript(base + 'redesign-word.js?v=20261115ex3fix');
+        if (!window.mountRedesignWord) await rdLoadScript(base + 'redesign-word.js?v=20261130wotd2');
         if (!window.mountRedesignArticle) await rdLoadScript(base + 'redesign-article.js?v=20261020rd30');
     } catch (e) { console.warn(e); }
     loadPost();
