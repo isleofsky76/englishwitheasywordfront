@@ -14,5 +14,6 @@
 | animosity.md | uploaded |
 | plead.md | uploaded |
 | limbo.md | uploaded |
+| swashbuckling.md | uploaded |
 
 양식: `.cursor/rules/word-of-the-day-blog.mdc`
