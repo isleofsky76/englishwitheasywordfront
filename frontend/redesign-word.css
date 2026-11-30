@@ -719,6 +719,14 @@ body.rd-word main#post-container {
   order: 99;
 }
 
+.rd-word-action-tools .os-cmt-plain .os-cmt-panel:not(.os-cmt-write-panel) {
+  max-width: none;
+  margin-top: 14px;
+  padding: 0;
+  border: none;
+  background: transparent;
+}
+
 /* 조회 · 추천 — 댓글·글쓰기와 같은 줄 */
 .rd-word-stats.rd-article-stats {
   display: contents;

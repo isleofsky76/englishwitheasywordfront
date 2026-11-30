@@ -247,22 +247,24 @@ export const BOARD_SEO = {
     listHtml: 'popular-voca-list.html',
     articleLayout: 'header-only',
   },
+  // WOTD 캐시: redesign-word.js ASSET_VER 과 반드시 동일 유지 (옛 ex3fix 로 되돌리면
+  // 「어떤 느낌의 단어일까?」 옛 UI가 다시 뜸). 규칙: word-of-the-day-blog.mdc
   'word-of-the-day': {
     label: 'Word of the Day',
     cssFile: 'page30_viewpost_wordofday.css',
     cssVersion: '20261020pad1',
     jsFile: 'page30_viewpost_wordofday.js',
-    jsVersion: '20261130wotd4',
+    jsVersion: '20261130wotd5',
     listHtml: 'word-of-the-day-list.html',
     articleLayout: 'word-detail',
     extraCss: [
-      { file: 'redesign-word.css', version: '20261130wotd4' },
+      { file: 'redesign-word.css', version: '20261130wotd5' },
       { file: 'site-masthead.css', version: '20261101endef3' },
-      { file: 'board-comments.css', version: '20261108adminPw1' },
+      { file: 'board-comments.css', version: '20261130cmt1' },
       { file: 'site-footer.css', version: '20261112dark2' },
     ],
     extraJs: [
-      { file: 'board-comments.js', version: '20261108pw25' },
+      { file: 'board-comments.js', version: '20261130cmt1' },
     ],
   },
   'photo-english': {

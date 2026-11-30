@@ -733,6 +733,7 @@
     var key = cacheKey(board, contentKey);
     root.textContent = '';
     root.classList.add('board-comments-root');
+    if (opts.plainList) root.classList.add('os-cmt-plain');
     root.setAttribute('data-board-comments-root', '');
     root.setAttribute('data-board', board);
     root.setAttribute('data-content-key', contentKey);
@@ -975,6 +976,7 @@
 
     toggle.addEventListener('click', async function () {
       if (!listPanel.hidden) {
+        if (opts.startOpen) return;
         listPanel.hidden = true;
         toggle.setAttribute('aria-expanded', 'false');
         return;
@@ -986,16 +988,23 @@
       if (!formPanel.hidden) {
         formPanel.hidden = true;
         writeBtn.setAttribute('aria-expanded', 'false');
+        if (opts.startOpen) openListPanel();
         return;
       }
       openFormPanel();
     });
 
-    bindCommentPreview(root, toggle, key, listPanel, board, contentKey);
+    if (!opts.startOpen) {
+      bindCommentPreview(root, toggle, key, listPanel, board, contentKey);
+    }
 
     root.appendChild(bar);
     root.appendChild(listPanel);
     root.appendChild(formPanel);
+
+    if (opts.startOpen) {
+      openListPanel();
+    }
   }
 
   function ensureHost(preferredRoot) {

@@ -97,8 +97,7 @@
   line-height: 1.4;
   color: var(--os-ink-muted);
   cursor: pointer;
-  text-decoration: underline;
-  text-underline-offset: 2px;
+  text-decoration: none;
   opacity: 0.85;
   -webkit-text-fill-color: currentColor;
 }
@@ -125,6 +124,54 @@
   max-width: 420px;
   box-sizing: border-box;
   text-align: left;
+}
+
+/* WOTD 등: 상자 없이 본문 폭으로 바로 노출 */
+.board-comments-root.os-cmt-plain .os-cmt-panel:not(.os-cmt-write-panel) {
+  margin-top: 16px;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  max-width: none;
+  width: 100%;
+}
+
+.board-comments-root.os-cmt-plain .os-cmt-list {
+  gap: 20px;
+  margin-bottom: 0;
+}
+
+.board-comments-root.os-cmt-plain .os-cmt-item {
+  padding: 0;
+  border-bottom: none;
+}
+
+.board-comments-root.os-cmt-plain .os-cmt-meta {
+  gap: 8px;
+  margin-bottom: 6px;
+  font-size: 14px;
+  line-height: 1.4;
+  color: var(--os-ink-muted);
+}
+
+.board-comments-root.os-cmt-plain .os-cmt-nick {
+  font-weight: 600;
+  color: var(--os-ink);
+}
+
+.board-comments-root.os-cmt-plain .os-cmt-date {
+  color: var(--os-ink-muted);
+}
+
+.board-comments-root.os-cmt-plain .os-cmt-body {
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--os-ink);
+}
+
+.board-comments-root.os-cmt-plain .os-cmt-write-panel {
+  max-width: min(560px, 100%);
 }
 
 .board-comments-root .os-cmt-panel[hidden] {
@@ -381,4 +428,23 @@
   .rd-article-actions .board-comments-root {
     max-width: none;
   }
+}
+
+/* 댓글·글쓰기·조회·추천 한 줄 — action tools 안에서는 bar가 전체 너비를 차지하지 않음 */
+.rd-article-action-tools .board-comments-root .os-cmt-bar,
+.vp-engage-bar .board-comments-root .os-cmt-bar,
+[data-vp-engage-bar] .board-comments-root .os-cmt-bar,
+.exam-action-tools .board-comments-root .os-cmt-bar {
+  display: contents !important;
+  width: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  gap: 0 !important;
+}
+
+.rd-article-action-tools .board-comments-root,
+.vp-engage-bar > .board-comments-root,
+[data-vp-engage-bar] > .board-comments-root,
+.exam-action-tools > .board-comments-root {
+  display: contents !important;
 }

@@ -1,14 +1,17 @@
 /**
  * Word of the Day 상세 시안 렌더러 — frontend/redesign-word.html
  * mountRedesignWord(container, post, { boardKey, apiBaseUrl, convertedMessage })
+ *
+ * 블로그 장문 양식(animosity/plead): 뜻→이미지→본문(hero-stack).
+ * 「어떤 느낌의 단어일까?」 h2 금지. 규칙: .cursor/rules/word-of-the-day-blog.mdc
  */
 (function (global) {
   'use strict';
 
-  var ASSET_VER = '20261130wotd4';
+  var ASSET_VER = '20261130wotd5';
   /** 사용자가 준 예문은 항상 최대 3개까지 표시 (2개로 자르지 않음) */
   var EXAMPLE_LIMIT = 6;
-  var COMMENTS_VER = '20261108pw25';
+  var COMMENTS_VER = '20261130cmt1';
   var SPEAKER_SVG =
     '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"></path><path d="M15.5 8.5a5 5 0 0 1 0 7"></path></svg>';
   var SPEAKER_FULL_SVG =
@@ -369,7 +372,7 @@
     var host = document.getElementById('rd-word-comments-host');
     if (!host) return;
     var base = assetBase();
-    ensureCssFile(base + 'board-comments.css?v=20261115engage3');
+    ensureCssFile(base + 'board-comments.css?v=' + COMMENTS_VER);
     var ready = global.BoardComments
       ? Promise.resolve()
       : ensureScript('board-comments.js?v=' + COMMENTS_VER);
@@ -380,7 +383,9 @@
           board: 'word-of-the-day',
           contentKey: contentKey,
           root: host,
-          title: (post && (post.title || post.word)) || contentKey
+          title: (post && (post.title || post.word)) || contentKey,
+          startOpen: true,
+          plainList: true
         });
       })
       .catch(function (err) {
