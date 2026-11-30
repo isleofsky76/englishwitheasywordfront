@@ -63,15 +63,17 @@ body.rd-word main#post-container {
   font-weight: 600;
 }
 
+/* PC·모바일 공통: 제목·뜻 → 이미지 → (본문 글) 세로 스택 */
+.rd-word-hero-stack,
 .rd-word-hero-row {
   display: flex;
-  flex-wrap: wrap;
-  gap: 48px;
+  flex-direction: column;
+  gap: 28px;
   align-items: stretch;
 }
 
 .rd-word-hero-copy {
-  flex: 1 1 480px;
+  width: 100%;
   min-width: 0;
   display: flex;
   flex-direction: column;
@@ -178,10 +180,11 @@ body.rd-word main#post-container {
 }
 
 .rd-word-hero-media {
-  flex: 1 1 420px;
+  width: 100%;
+  max-width: 760px;
   min-width: 0;
-  aspect-ratio: 1 / 1;
-  max-height: 480px;
+  aspect-ratio: 16 / 10;
+  max-height: none;
   border-radius: 4px;
   background: #E3DDD0;
   overflow: hidden;
@@ -247,33 +250,41 @@ body.rd-word main#post-container {
 .rd-word-body {
   max-width: var(--max-width);
   margin: 0 auto;
-  padding: 56px 24px 0;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 48px;
+  padding: 28px 24px 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(240px, 300px);
+  gap: 40px 48px;
+  align-items: start;
 }
 
 .rd-word-main {
-  flex: 999 1 560px;
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 48px;
+  gap: 40px;
 }
 
 .rd-word-side {
-  flex: 1 1 280px;
-  max-width: 340px;
   min-width: 0;
   display: flex;
   flex-direction: column;
   gap: 28px;
+  position: sticky;
+  top: 24px;
 }
 
 .rd-word-section {
   display: flex;
   flex-direction: column;
   gap: 16px;
+}
+
+.rd-word-section-lead {
+  gap: 20px;
+}
+
+.rd-word-section-lead .rd-word-nuance {
+  margin: 0;
 }
 
 .rd-word-h2 {
@@ -613,6 +624,17 @@ body.rd-word main#post-container {
   color: var(--ink-muted);
 }
 
+.rd-word-recent .rd-word-recent-all {
+  display: block;
+  text-align: center;
+  margin-top: 14px;
+  padding: 10px 14px;
+  border: 1px solid #b9d0f6;
+  border-radius: 999px;
+  font-size: 16px;
+  color: #0e4aa8;
+}
+
 .rd-word-yt {
   display: flex;
   flex-direction: column;
@@ -776,6 +798,7 @@ body.rd-word main#post-container {
     gap: 10px;
   }
 
+  .rd-word-hero-stack,
   .rd-word-hero-row {
     gap: 16px;
   }
@@ -823,12 +846,15 @@ body.rd-word main#post-container {
   }
 
   .rd-word-body {
-    padding: 28px 16px 0;
+    padding: 20px 16px 0;
+    display: flex;
+    flex-direction: column;
     gap: 36px;
   }
 
   .rd-word-side {
     max-width: none;
+    position: static;
   }
 
   .rd-word-ex {

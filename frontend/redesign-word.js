@@ -5,7 +5,7 @@
 (function (global) {
   'use strict';
 
-  var ASSET_VER = '20261115ex3fix';
+  var ASSET_VER = '20261130wotd1';
   /** 사용자가 준 예문은 항상 최대 3개까지 표시 (2개로 자르지 않음) */
   var EXAMPLE_LIMIT = 6;
   var COMMENTS_VER = '20261108pw25';
@@ -522,7 +522,7 @@
             '<a href="' + escapeAttr(listHref) + '">단어장</a><span aria-hidden="true">/</span>' +
             '<span class="is-current">' + escapeHtml(word) + '</span>' +
           '</nav>' +
-          '<div class="rd-word-hero-row">' +
+          '<div class="rd-word-hero-stack">' +
             '<div class="rd-word-hero-copy">' +
               '<span class="rd-word-kicker">WORD OF THE DAY · 단어장</span>' +
               '<div class="rd-word-title-row">' +
@@ -556,8 +556,7 @@
                 '</div>'
               : '') +
             (data.nuanceHtml
-              ? '<div class="rd-word-section">' +
-                  '<h2 class="rd-word-h2">어떤 느낌의 단어일까?</h2>' +
+              ? '<div class="rd-word-section rd-word-section-lead">' +
                   '<p class="rd-word-nuance">' + data.nuanceHtml + '</p>' +
                   compareHtml +
                 '</div>'

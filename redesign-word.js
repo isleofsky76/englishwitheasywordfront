@@ -5,9 +5,9 @@
 (function (global) {
   'use strict';
 
-  var ASSET_VER = '20261115ex3fix';
+  var ASSET_VER = '20261130wotd1';
   /** 사용자가 준 예문은 항상 최대 3개까지 표시 (2개로 자르지 않음) */
-  var EXAMPLE_LIMIT = 3;
+  var EXAMPLE_LIMIT = 6;
   var COMMENTS_VER = '20261108pw25';
   var SPEAKER_SVG =
     '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"></path><path d="M15.5 8.5a5 5 0 0 1 0 7"></path></svg>';
@@ -153,6 +153,9 @@
     var coreEl = box.querySelector('.wotd-core');
     var coreHtml = coreEl ? allowSafeHtml(coreEl.innerHTML) : '';
 
+    var etymEl = box.querySelector('.wotd-etym');
+    var etymHtml = etymEl ? allowSafeHtml(etymEl.innerHTML) : '';
+
     var nuanceEl = box.querySelector('.wotd-nuance');
     var nuanceHtml = nuanceEl ? allowSafeHtml(nuanceEl.innerHTML) : '';
 
@@ -218,6 +221,7 @@
       ipaKo: ipaKo,
       pos: pos,
       coreHtml: coreHtml,
+      etymHtml: etymHtml,
       nuanceHtml: nuanceHtml,
       compares: compares,
       collocations: collocations,
@@ -497,7 +501,7 @@
     var recent = Array.isArray(options.recent) ? options.recent : [];
     var recentHtml = recent.length
       ? '<div class="rd-word-recent">' +
-          '<div class="rd-word-recent-title">최근 단어</div>' +
+          '<div class="rd-word-recent-title">다른 Word of the Day</div>' +
           recent.map(function (r) {
             return (
               '<a href="' + escapeAttr(r.href) + '">' +
@@ -506,6 +510,7 @@
               '</a>'
             );
           }).join('') +
+          '<a class="rd-word-recent-all" href="' + escapeAttr(listHref) + '">전체 목록 보기</a>' +
         '</div>'
       : '';
 
@@ -517,7 +522,7 @@
             '<a href="' + escapeAttr(listHref) + '">단어장</a><span aria-hidden="true">/</span>' +
             '<span class="is-current">' + escapeHtml(word) + '</span>' +
           '</nav>' +
-          '<div class="rd-word-hero-row">' +
+          '<div class="rd-word-hero-stack">' +
             '<div class="rd-word-hero-copy">' +
               '<span class="rd-word-kicker">WORD OF THE DAY · 단어장</span>' +
               '<div class="rd-word-title-row">' +
@@ -544,9 +549,14 @@
         '<div class="rd-word-body">' +
           '<div class="rd-word-main" id="post-content">' +
             '<div id="post-message" hidden></div>' +
-            (data.nuanceHtml
+            (data.etymHtml
               ? '<div class="rd-word-section">' +
-                  '<h2 class="rd-word-h2">어떤 느낌의 단어일까?</h2>' +
+                  '<h2 class="rd-word-h2">어원</h2>' +
+                  '<p class="rd-word-nuance">' + data.etymHtml + '</p>' +
+                '</div>'
+              : '') +
+            (data.nuanceHtml
+              ? '<div class="rd-word-section rd-word-section-lead">' +
                   '<p class="rd-word-nuance">' + data.nuanceHtml + '</p>' +
                   compareHtml +
                 '</div>'
@@ -650,9 +660,12 @@
       });
     var recentHost = container.querySelector('#rd-word-recent-host');
     if (recentHost && recent.length) {
+      var listHref = cleanListHref(
+        (cfg && cfg.breadcrumbParent && cfg.breadcrumbParent.href) || 'word-of-the-day-list.html?api=prod'
+      );
       recentHost.innerHTML =
         '<div class="rd-word-recent">' +
-          '<div class="rd-word-recent-title">최근 단어</div>' +
+          '<div class="rd-word-recent-title">다른 Word of the Day</div>' +
           recent.map(function (r) {
             return (
               '<a href="' + escapeAttr(r.href) + '">' +
@@ -661,6 +674,7 @@
               '</a>'
             );
           }).join('') +
+          '<a class="rd-word-recent-all" href="' + escapeAttr(listHref) + '">전체 목록 보기</a>' +
         '</div>';
     }
   }
