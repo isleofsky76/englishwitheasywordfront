@@ -4,7 +4,7 @@
  * nav-home-menu.js 가 로드함
  */
 (function () {
-    var VERSION = '20261201blog6';
+    var VERSION = '20261201blog8';
 
   /**
    * SEO 글 경로(/board/slug/)에서도 깨지지 않게 루트 절대경로로 통일.
@@ -71,7 +71,7 @@
     s.setAttribute('data-dict-lookup', '1');
     document.body.appendChild(s);
   }
-  /* 시안 주 메뉴 — groupLabel은 모바일 그룹 제목 (index 경로 카드와 동일) */
+  /* PC 홈 메뉴 순서: 홈 → 뉴스로 배우기 → 단어 → 표현익히기 → 수험영어 → 퀴즈 → 단어한눈에 보기 → 읽을 거리 → 기타 */
   var PRIMARY_NAV_ITEMS = [
     {
       href: 'index.html',
@@ -81,8 +81,7 @@
     },
     {
       href: 'news-voca-list.html',
-      label: '시사 영단어',
-      groupLabel: '뉴스로 배우기',
+      label: '뉴스로 배우기',
       tone: 'news',
       pages: [
         'news-voca-list.html', 'news-voca.html',
@@ -119,8 +118,7 @@
     },
     {
       href: 'word-of-the-day-list.html?api=prod',
-      label: '단어장',
-      groupLabel: '단어 다지기',
+      label: '단어',
       tone: 'wotd',
       pages: [
         'word-of-the-day-list.html', 'word-of-the-day.html',
@@ -135,8 +133,7 @@
     },
     {
       href: 'popular-voca-list.html',
-      label: '표현',
-      groupLabel: '표현 익히기',
+      label: '표현익히기',
       tone: 'popular',
       pages: [
         'popular-voca-list.html', 'popular-voca.html',
@@ -158,7 +155,6 @@
     {
       href: 'exam-words.html',
       label: '수험영어',
-      groupLabel: '수험영어',
       tone: 'exam',
       pages: ['exam-words.html'],
       children: [
@@ -171,7 +167,6 @@
     {
       href: 'vocabulary-quiz-list.html',
       label: '퀴즈',
-      groupLabel: '시사 어휘 퀴즈',
       tone: 'quiz',
       pages: ['vocabulary-quiz-list.html', 'vocabulary-quiz.html'],
       children: [
@@ -180,8 +175,7 @@
     },
     {
       href: 'home-glossary.html',
-      label: '용어집',
-      groupLabel: '단어 한눈에 보기',
+      label: '단어한눈에 보기',
       tone: 'gloss',
       pages: ['home-glossary.html'],
       children: [
@@ -190,34 +184,36 @@
       ]
     },
     {
-      href: 'english-directory.html',
-      label: '학습사이트',
-      tone: 'dir',
-      pages: ['english-directory.html'],
-      desktopOnly: true
+      href: 'english-opinions-list.html',
+      label: '읽을 거리',
+      tone: 'read',
+      pages: [
+        'shorts-bg-image-list.html', 'shorts-bg-image.html',
+        'english-opinions-list.html', 'english-opinions.html',
+        'calm-mind-list.html', 'calm-mind.html',
+        'english-quotes-list.html', 'english-quotes.html'
+      ],
+      children: [
+        { href: 'shorts-bg-image-list.html', label: '신문읽는 이미지', tone: 'sbgi', pages: ['shorts-bg-image-list.html', 'shorts-bg-image.html'] },
+        { href: 'english-opinions-list.html', label: '오피니언', tone: 'opine', pages: ['english-opinions-list.html', 'english-opinions.html'] },
+        { href: 'calm-mind-list.html', label: '마음글', tone: 'calm', pages: ['calm-mind-list.html', 'calm-mind.html'] },
+        { href: 'english-quotes-list.html', label: '영어 명언', tone: 'quote', pages: ['english-quotes-list.html', 'english-quotes.html'] }
+      ]
     },
     {
-      href: 'dashboard.html',
-      label: '대시보드',
-      tone: 'dash',
-      pages: ['dashboard.html', 'word-ranking.html'],
-      desktopOnly: true
+      href: 'english-directory.html',
+      label: '기타',
+      tone: 'etc',
+      pages: ['english-directory.html', 'dashboard.html', 'word-ranking.html', 'free-books.html'],
+      children: [
+        { href: 'english-directory.html', label: '학습사이트', tone: 'dir', pages: ['english-directory.html'] },
+        { href: 'dashboard.html', label: '대시보드', tone: 'dash', pages: ['dashboard.html', 'word-ranking.html'] },
+        { href: 'free-books.html', label: '무료 영어 원서', tone: 'books', pages: ['free-books.html'] }
+      ]
     }
   ];
-  /* 더보기 — 데스크톱용. mobileDup는 모바일 하위메뉴와 겹침 */
-  var EXTRA_NAV_ITEMS = [
-    { href: 'english-synonym-list.html', label: '연관단어', tone: 'syn', pages: ['english-synonym-list.html', 'english-synonym.html'], mobileDup: true },
-    { href: 'one-sentence.html', label: '문장', tone: 'osent', pages: ['one-sentence.html'], mobileDup: true },
-    { href: 'vocabulary-quiz-list.html', label: '시사 어휘 퀴즈', tone: 'quiz', pages: ['vocabulary-quiz-list.html', 'vocabulary-quiz.html'], mobileDup: true },
-    { href: 'home-glossary.html', label: '용어집', tone: 'gloss', pages: ['home-glossary.html'], mobileDup: true },
-    { href: 'shorts-bg-image-list.html', label: '신문읽는 이미지', tone: 'sbgi', pages: ['shorts-bg-image-list.html', 'shorts-bg-image.html'], group: '천천히 읽을거리' },
-    { href: 'english-opinions-list.html', label: '오피니언', tone: 'opine', pages: ['english-opinions-list.html', 'english-opinions.html'], group: '천천히 읽을거리' },
-    { href: 'calm-mind-list.html', label: '마음글', tone: 'calm', pages: ['calm-mind-list.html', 'calm-mind.html'], group: '천천히 읽을거리' },
-    { href: 'english-quotes-list.html', label: '영어 명언', tone: 'quote', pages: ['english-quotes-list.html', 'english-quotes.html'], group: '천천히 읽을거리' },
-    { href: 'english-directory.html', label: '학습사이트', tone: 'dir', pages: ['english-directory.html'], group: '기타', mobileOnly: true },
-    { href: 'dashboard.html', label: '대시보드', tone: 'dash', pages: ['dashboard.html', 'word-ranking.html'], group: '기타', mobileOnly: true },
-    { href: 'free-books.html', label: '무료 영어 원서', tone: 'books', pages: ['free-books.html'], group: '기타' }
-  ];
+  /* 더보기 — PRIMARY에 이미 반영 */
+  var EXTRA_NAV_ITEMS = [];
   var NAV_ITEMS = PRIMARY_NAV_ITEMS.concat(EXTRA_NAV_ITEMS);
 
   function assetBase() {
@@ -998,7 +994,10 @@
       'english-quotes-list.html': 'read',
       'english-quotes.html': 'read',
       'shorts-bg-image-list.html': 'read',
-      'shorts-bg-image.html': 'read'
+      'shorts-bg-image.html': 'read',
+      'english-directory.html': 'etc',
+      'dashboard.html': 'etc',
+      'free-books.html': 'etc'
     };
 
     var CAT_BY_PATH = {
@@ -1047,7 +1046,11 @@
       'english-quotes-list.html': '영어 명언',
       'english-quotes.html': '영어 명언',
       'shorts-bg-image-list.html': '신문읽는 이미지',
-      'shorts-bg-image.html': '신문읽는 이미지'
+      'shorts-bg-image.html': '신문읽는 이미지',
+      'home-glossary.html': '용어집',
+      'english-directory.html': '기타',
+      'dashboard.html': '기타',
+      'free-books.html': '기타'
     };
 
     function pathKeyFromHref(href) {
@@ -1077,15 +1080,19 @@
       e.preventDefault();
       var cat = CAT_BY_PATH[key];
       var inSub = !!a.closest('.nav-sub');
-      /* 단어장 패널: 기본은 오늘의 단어 분류 */
       if (panel === 'vocabbuild' && !inSub) cat = '오늘의 단어';
-      /* 상위 메뉴(시사 영단어 등)는 전체, 하위 칩만 분류 필터 */
+      if (panel === 'read' && !inSub) cat = null;
+      if (panel === 'etc' && !inSub) cat = null;
+      if (panel === 'glossary' && !inSub) cat = null;
+      /* 상위 메뉴는 전체, 하위만 분류 필터 */
       var isTopLevel = !inSub &&
         (key === 'news-voca-list.html' ||
          key === 'popular-voca-list.html' ||
          key === 'vocabulary-quiz-list.html' ||
          key === 'exam-words.html' ||
          key === 'home-glossary.html' ||
+         key === 'english-opinions-list.html' ||
+         key === 'english-directory.html' ||
          key === 'index.html');
       window.HomeTextBoards.showPanel(panel, isTopLevel ? null : cat);
       /* 모바일 메뉴 닫기 */

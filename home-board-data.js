@@ -1,7 +1,7 @@
 /* auto-generated from live folders — node _build-preview-board-data.mjs */
 window.HOME_BOARD_DATA = {
   "newsvoc": {
-    "title": "시사 영단어",
+    "title": "뉴스로 배우기",
     "moreHref": "news-voca-list.html",
     "cats": [
       "국제",
@@ -1657,7 +1657,7 @@ window.HOME_BOARD_DATA = {
     ]
   },
   "vocabbuild": {
-    "title": "단어장",
+    "title": "단어",
     "moreHref": "word-of-the-day-list.html?api=prod",
     "cats": [
       "오늘의 단어",
@@ -9192,7 +9192,7 @@ window.HOME_BOARD_DATA = {
     ]
   },
   "phrase": {
-    "title": "표현",
+    "title": "표현익히기",
     "moreHref": "popular-voca-list.html",
     "cats": [
       "이럴 땐 영어로?",
@@ -10469,7 +10469,7 @@ window.HOME_BOARD_DATA = {
     ]
   },
   "glossary": {
-    "title": "용어집",
+    "title": "단어한눈에 보기",
     "moreHref": "home-glossary.html",
     "cats": [
       "용어집",
@@ -10632,7 +10632,7 @@ window.HOME_BOARD_DATA = {
     ]
   },
   "read": {
-    "title": "천천히 읽을거리",
+    "title": "읽을 거리",
     "moreHref": "english-opinions-list.html",
     "cats": [
       "신문읽는 이미지",
@@ -10958,63 +10958,36 @@ window.HOME_BOARD_DATA = {
       }
     ]
   },
-  "paths": {
-    "title": "학습 경로",
-    "moreHref": "index.html#panel=paths",
+  "etc": {
+    "title": "기타",
+    "moreHref": "english-directory.html",
     "cats": [
-      "경로"
+      "기타"
     ],
     "items": [
       {
-        "title": "시사 영단어",
-        "cat": "경로",
+        "title": "학습사이트",
+        "cat": "기타",
         "date": "",
-        "href": "news-voca-list.html",
+        "href": "english-directory.html",
         "views": "",
         "likes": "",
         "neu": false
       },
       {
-        "title": "단어 다지기",
-        "cat": "경로",
+        "title": "대시보드",
+        "cat": "기타",
         "date": "",
-        "href": "word-of-the-day-list.html",
+        "href": "dashboard.html",
         "views": "",
         "likes": "",
         "neu": false
       },
       {
-        "title": "표현 익히기",
-        "cat": "경로",
+        "title": "무료 영어 원서",
+        "cat": "기타",
         "date": "",
-        "href": "popular-voca-list.html",
-        "views": "",
-        "likes": "",
-        "neu": false
-      },
-      {
-        "title": "수험 영단어",
-        "cat": "경로",
-        "date": "",
-        "href": "exam-words.html",
-        "views": "",
-        "likes": "",
-        "neu": false
-      },
-      {
-        "title": "시사 어휘 퀴즈",
-        "cat": "경로",
-        "date": "",
-        "href": "vocabulary-quiz-list.html",
-        "views": "",
-        "likes": "",
-        "neu": false
-      },
-      {
-        "title": "단어 한눈에 보기",
-        "cat": "경로",
-        "date": "",
-        "href": "home-glossary.html",
+        "href": "free-books.html",
         "views": "",
         "likes": "",
         "neu": false
@@ -11029,15 +11002,15 @@ window.HOME_BOARD_TOC = [
   },
   {
     "id": "newsvoc",
-    "label": "시사 영단어"
+    "label": "뉴스로 배우기"
   },
   {
     "id": "vocabbuild",
-    "label": "단어장"
+    "label": "단어"
   },
   {
     "id": "phrase",
-    "label": "표현"
+    "label": "표현익히기"
   },
   {
     "id": "exam",
@@ -11049,14 +11022,14 @@ window.HOME_BOARD_TOC = [
   },
   {
     "id": "glossary",
-    "label": "용어집"
+    "label": "단어한눈에 보기"
   },
   {
     "id": "read",
-    "label": "천천히 읽을거리"
+    "label": "읽을 거리"
   },
   {
-    "id": "paths",
-    "label": "학습 경로"
+    "id": "etc",
+    "label": "기타"
   }
 ];

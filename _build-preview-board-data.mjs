@@ -144,19 +144,19 @@ const paths = [
 
 const boardData = {
   newsvoc: {
-    title: '시사 영단어',
+    title: '뉴스로 배우기',
     moreHref: 'news-voca-list.html',
     cats: NEWS_DIRS.map((x) => x[1]),
     items: newsItems,
   },
   vocabbuild: {
-    title: '단어장',
+    title: '단어',
     moreHref: 'word-of-the-day-list.html?api=prod',
     cats: ['오늘의 단어', '연관단어', '문장'],
     items: [...wotd, ...synonyms, ...sentences],
   },
   phrase: {
-    title: '표현',
+    title: '표현익히기',
     moreHref: 'popular-voca-list.html',
     cats: ['이럴 땐 영어로?', '생활 영어 한 줄', '영작', '상황', 'Pros & Cons', '포토'],
     items: [...popular, ...daily, ...writing, ...situational, ...prosCons, ...photo],
@@ -174,53 +174,49 @@ const boardData = {
     items: quiz,
   },
   glossary: {
-    title: '용어집',
+    title: '단어한눈에 보기',
     moreHref: 'home-glossary.html',
     cats: ['용어집', '단어 뜻'],
     items: glossary,
   },
   read: {
-    title: '천천히 읽을거리',
+    title: '읽을 거리',
     moreHref: 'english-opinions-list.html',
     cats: ['신문읽는 이미지', '오피니언', '마음글', '영어 명언'],
     items: read,
   },
-  paths: {
-    title: '학습 경로',
-    moreHref: 'index.html#panel=paths',
-    cats: ['경로'],
-    items: paths,
+  etc: {
+    title: '기타',
+    moreHref: 'english-directory.html',
+    cats: ['기타'],
+    items: [
+      item('학습사이트', '기타', 'english-directory.html'),
+      item('대시보드', '기타', 'dashboard.html'),
+      item('무료 영어 원서', '기타', 'free-books.html'),
+    ],
   },
 };
 
-const js = `/* auto-generated from live folders — node _build-preview-board-data.mjs */\nwindow.PREVIEW_BOARD_DATA = ${JSON.stringify(boardData, null, 2)};\nwindow.PREVIEW_TOC = ${JSON.stringify([
+const TOC = [
   { id: 'home', label: '홈' },
-  { id: 'newsvoc', label: '시사 영단어' },
-  { id: 'vocabbuild', label: '단어장' },
-  { id: 'phrase', label: '표현' },
+  { id: 'newsvoc', label: '뉴스로 배우기' },
+  { id: 'vocabbuild', label: '단어' },
+  { id: 'phrase', label: '표현익히기' },
   { id: 'exam', label: '수험영어' },
   { id: 'quiz', label: '퀴즈' },
-  { id: 'glossary', label: '용어집' },
-  { id: 'read', label: '천천히 읽을거리' },
-  { id: 'paths', label: '학습 경로' },
-], null, 2)};\n`;
+  { id: 'glossary', label: '단어한눈에 보기' },
+  { id: 'read', label: '읽을 거리' },
+  { id: 'etc', label: '기타' },
+];
+
+const js = `/* auto-generated from live folders — node _build-preview-board-data.mjs */\nwindow.PREVIEW_BOARD_DATA = ${JSON.stringify(boardData, null, 2)};\nwindow.PREVIEW_TOC = ${JSON.stringify(TOC, null, 2)};\n`;
 
 fs.writeFileSync(path.join(root, 'preview-board-real-data.js'), js);
 
 const homeJs =
   `/* auto-generated from live folders — node _build-preview-board-data.mjs */\n` +
   `window.HOME_BOARD_DATA = ${JSON.stringify(boardData, null, 2)};\n` +
-  `window.HOME_BOARD_TOC = ${JSON.stringify([
-    { id: 'home', label: '홈' },
-    { id: 'newsvoc', label: '시사 영단어' },
-    { id: 'vocabbuild', label: '단어장' },
-    { id: 'phrase', label: '표현' },
-    { id: 'exam', label: '수험영어' },
-    { id: 'quiz', label: '퀴즈' },
-    { id: 'glossary', label: '용어집' },
-    { id: 'read', label: '천천히 읽을거리' },
-    { id: 'paths', label: '학습 경로' },
-  ], null, 2)};\n`;
+  `window.HOME_BOARD_TOC = ${JSON.stringify(TOC, null, 2)};\n`;
 fs.writeFileSync(path.join(root, 'home-board-data.js'), homeJs);
 
 const counts = Object.fromEntries(Object.entries(boardData).map(([k, v]) => [k, v.items.length]));

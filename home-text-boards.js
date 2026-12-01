@@ -353,14 +353,14 @@
 
   function syncMastheadActive(panelId) {
     var map = {
-      newsvoc: ['시사 영단어'],
-      vocabbuild: ['단어 다지기', '단어장'],
-      phrase: ['표현 익히기'],
-      exam: ['수험 영단어', '수험영어'],
-      quiz: ['시사 어휘 퀴즈', '퀴즈'],
-      glossary: ['단어 한눈에 보기', '용어집'],
-      read: ['천천히 읽을거리', '오피니언', '마음글', '영어 명언', '신문읽는 이미지'],
-      paths: ['학습 경로']
+      newsvoc: ['뉴스로 배우기'],
+      vocabbuild: ['단어'],
+      phrase: ['표현익히기'],
+      exam: ['수험영어'],
+      quiz: ['퀴즈'],
+      glossary: ['단어한눈에 보기'],
+      read: ['읽을 거리'],
+      etc: ['기타']
     };
     var labels = map[panelId] || [];
     document.querySelectorAll('.site-masthead .nav-link').forEach(function (a) {
@@ -393,7 +393,11 @@
 
   var html = '';
   var firstId = 'newsvoc';
-  Object.keys(boardData).forEach(function (id) {
+  var panelOrder = (window.HOME_BOARD_TOC || [])
+    .map(function (t) { return t.id; })
+    .filter(function (id) { return id !== 'home' && boardData[id]; });
+  if (!panelOrder.length) panelOrder = Object.keys(boardData);
+  panelOrder.forEach(function (id) {
     html += panelHtml(id, boardData[id], id === firstId);
   });
   boardsRoot.innerHTML = html;
