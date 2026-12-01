@@ -101,6 +101,27 @@
 
   var FEATURED_WOTD = 'smolder';
 
+  /* 옛 캐시·데이터에 남아 있던 '단어장' → '오늘의 단어' */
+  function normalizeCat(cat) {
+    var c = String(cat || '').trim();
+    if (c === '단어장') return '오늘의 단어';
+    return c;
+  }
+  function normalizeBoardItem(item) {
+    if (!item) return item;
+    return {
+      title: item.title,
+      cat: normalizeCat(item.cat),
+      href: item.href,
+      date: item.date,
+      views: item.views,
+      likes: item.likes,
+      neu: item.neu,
+      searchOnly: item.searchOnly,
+      searchText: item.searchText
+    };
+  }
+
   function pinFeaturedWotd(list) {
     if (!FEATURED_WOTD) return list;
     var feat = [];
@@ -117,8 +138,10 @@
   }
 
   function initBoard(root, cfg) {
-    var items = (cfg.items || []).slice();
-    var cats = cfg.cats || [];
+    var items = (cfg.items || []).map(normalizeBoardItem);
+    var cats = (cfg.cats || []).map(normalizeCat).filter(function (c, i, arr) {
+      return c && arr.indexOf(c) === i;
+    });
     var boardId = root.getAttribute('data-board') || '';
     var filtersEl = root.querySelector('[data-role="filters"]');
     var metaEl = root.querySelector('[data-role="meta"]');
@@ -133,7 +156,7 @@
 
     function buildFilterChips() {
       var used = {};
-      items.forEach(function (item) { used[item.cat] = true; });
+      items.forEach(function (item) { used[normalizeCat(item.cat)] = true; });
       var list = cats.filter(function (c) { return used[c]; });
       var html = '<span class="filter-label">분류</span>' +
         '<button type="button" class="htb-filter-chip' + (filterCat === 'all' ? ' is-active' : '') + '" data-cat="all">전체</button>';
@@ -288,7 +311,8 @@
 
     return {
       setFilterCat: function (cat) {
-        var target = cat || 'all';
+        var target = normalizeCat(cat || 'all');
+        if (target === '단어장') target = '오늘의 단어';
         var chip = filtersEl.querySelector('.htb-filter-chip[data-cat="' + target + '"]') ||
           filtersEl.querySelector('.htb-filter-chip[data-cat="all"]');
         if (!chip) return;
@@ -300,7 +324,7 @@
       },
       updateItems: function (nextItems) {
         if (!Array.isArray(nextItems) || !nextItems.length) return;
-        items = nextItems;
+        items = nextItems.map(normalizeBoardItem);
         buildFilterChips();
         render(page);
       },
