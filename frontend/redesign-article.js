@@ -5,7 +5,8 @@
 (function (global) {
   'use strict';
 
-  var ASSET_VER = '20261201blog1';
+  var ASSET_VER = '20261201blog13';
+  var BOARD_FOOTER_VER = '20261201board1';
   var QUIZ_TRACK_VER = '20261109quiz3';
   var SITE_FOOTER_VER = '20261112dark2';
   /* news-voca.js 등이 구버전 redesign을 덮어쓰지 않도록 */
@@ -1777,11 +1778,13 @@
                 '<div class="rd-side-related rd-side-related--text">' + relatedHtml + '</div>' +
               '</section>'
             : '') +
+          '<div id="rd-board-footer-host" class="rd-board-footer-host"></div>' +
           '<div class="rd-blog-promo" id="rd-ad-host"></div>' +
         '</div>' +
       '</div>';
 
     moveAdsense(container.querySelector('#rd-ad-host'));
+    mountArticleBoardFooter(container, options.boardKey);
 
     if (studyMode) {
       var synRoot = container.querySelector('.rd-article-cards--synonym');
@@ -1890,10 +1893,25 @@
             (bodyHtml || '<span style="color:#999;">내용이 없습니다.</span>') +
           '</div>' +
           relatedBlock +
+          '<div id="rd-board-footer-host" class="rd-board-footer-host"></div>' +
           '<div class="rd-blog-promo" id="rd-ad-host"></div>' +
         '</div>' +
       '</div>';
+    mountArticleBoardFooter(container, options.boardKey);
     return true;
+  }
+
+  function mountArticleBoardFooter(container, boardKey) {
+    var base = redesignAssetBase();
+    loadRedesignCss(base + 'article-board-footer.css?v=' + BOARD_FOOTER_VER);
+    loadRedesignCss(base + 'home-text-boards.css?v=' + BOARD_FOOTER_VER);
+    loadRedesignScript(base + 'article-board-footer.js?v=' + BOARD_FOOTER_VER)
+      .then(function () {
+        if (global.ArticleBoardFooter && typeof global.ArticleBoardFooter.mountForArticle === 'function') {
+          return global.ArticleBoardFooter.mountForArticle(container, { boardKey: boardKey });
+        }
+      })
+      .catch(function () { /* ignore */ });
   }
 
   function fetchRelatedSidebar(post, options, cfg) {
@@ -2042,7 +2060,8 @@
             : (existingMsg ? existingMsg.innerHTML : String(post.message || ''));
         renderHeaderOnlyWithRelated(container, post, {
           convertedMessage: body,
-          related: options.related || []
+          related: options.related || [],
+          boardKey: options.boardKey
         });
         if (!(options.related && options.related.length)) {
           fetchRelatedSidebar(post, options, cfg);

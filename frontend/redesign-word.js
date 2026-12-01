@@ -8,7 +8,8 @@
 (function (global) {
   'use strict';
 
-  var ASSET_VER = '20261201wotd6';
+  var ASSET_VER = '20261201wotd7';
+  var BOARD_FOOTER_VER = '20261201board1';
   /** 사용자가 준 예문은 항상 최대 3개까지 표시 (2개로 자르지 않음) */
   var EXAMPLE_LIMIT = 6;
   var COMMENTS_VER = '20261130cmt1';
@@ -612,10 +613,35 @@
             '</a>' +
           '</aside>' +
         '</div>' +
+        '<div id="rd-board-footer-host" class="rd-board-footer-host"></div>' +
         '<div class="rd-word-spacer"></div>' +
       '</div>';
 
     bindTts(container);
+    mountWordBoardFooter(container, options && options.boardKey);
+  }
+
+  function mountWordBoardFooter(container, boardKey) {
+    var base = assetBase();
+    var cssFiles = [
+      'home-text-boards.css?v=' + BOARD_FOOTER_VER,
+      'article-board-footer.css?v=' + BOARD_FOOTER_VER
+    ];
+    cssFiles.forEach(function (href) {
+      var file = href.split('?')[0];
+      if (document.querySelector('link[rel="stylesheet"][href*="' + file + '"]')) return;
+      var link = document.createElement('link');
+      link.rel = 'stylesheet';
+      link.href = base + href;
+      document.head.appendChild(link);
+    });
+    ensureScript('article-board-footer.js?v=' + BOARD_FOOTER_VER).then(function () {
+      if (global.ArticleBoardFooter && typeof global.ArticleBoardFooter.mountForArticle === 'function') {
+        global.ArticleBoardFooter.mountForArticle(container, {
+          boardKey: boardKey || 'word-of-the-day'
+        });
+      }
+    });
   }
 
   function fillNavAndRecent(container, post, cfg, entries) {

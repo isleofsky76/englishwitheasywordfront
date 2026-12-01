@@ -1,0 +1,347 @@
+/**
+ * 글 하단 — 해당 컨텐츠의 홈 목록표 (이탈 방지)
+ * ArticleBoardFooter.mount(host, { boardKey, currentHref })
+ */
+(function (global) {
+  'use strict';
+
+  if (global.ArticleBoardFooter) return;
+
+  var ASSET_VER = '20261201board1';
+  var PAGE_SIZE = 35;
+  var FEATURED_WOTD = 'smolder';
+
+  var BOARD_MAP = {
+    'news-voca': { panel: 'newsvoc', cat: '국제' },
+    'korea-news': { panel: 'newsvoc', cat: '한국' },
+    'defense-news': { panel: 'newsvoc', cat: '국방' },
+    'economy-news': { panel: 'newsvoc', cat: '경제' },
+    'travel-news': { panel: 'newsvoc', cat: '여행' },
+    'sports-news': { panel: 'newsvoc', cat: '스포츠' },
+    'us-news': { panel: 'newsvoc', cat: '미국' },
+    'industry-news': { panel: 'newsvoc', cat: '산업' },
+    'culture-voca': { panel: 'newsvoc', cat: '컬쳐' },
+    'health-news': { panel: 'newsvoc', cat: '건강' },
+    'word-of-the-day': { panel: 'vocabbuild', cat: '오늘의 단어' },
+    'english-synonym': { panel: 'vocabbuild', cat: '연관단어' },
+    'one-sentence': { panel: 'vocabbuild', cat: '문장' },
+    'popular-voca': { panel: 'phrase', cat: '이럴 땐 영어로?' },
+    'daily-english': { panel: 'phrase', cat: '생활 영어 한 줄' },
+    'english-writing': { panel: 'phrase', cat: '영작' },
+    'situational-english': { panel: 'phrase', cat: '상황' },
+    'pros-cons': { panel: 'phrase', cat: 'Pros & Cons' },
+    'photo-english': { panel: 'phrase', cat: '포토' },
+    'vocabulary-quiz': { panel: 'quiz', cat: '시사 어휘 퀴즈' },
+    'shorts-bg-image': { panel: 'read', cat: '신문읽는 이미지' },
+    'english-opinions': { panel: 'read', cat: '오피니언' },
+    'calm-mind': { panel: 'read', cat: '마음글' },
+    'english-quotes': { panel: 'read', cat: '영어 명언' }
+  };
+
+  var PATH_MAP = {
+    'news-voca': 'news-voca',
+    'korea-news': 'korea-news',
+    'defense-news': 'defense-news',
+    'economy-news': 'economy-news',
+    'travel-news': 'travel-news',
+    'sports-news': 'sports-news',
+    'us-news': 'us-news',
+    'industry-news': 'industry-news',
+    'culture-voca': 'culture-voca',
+    'health-news': 'health-news',
+    'word-of-the-day': 'word-of-the-day',
+    'english-synonym': 'english-synonym',
+    'popular-voca': 'popular-voca',
+    'situational-english': 'situational-english',
+    'pros-cons': 'pros-cons',
+    'photo-english': 'photo-english',
+    'english-opinions': 'english-opinions',
+    'calm-mind': 'calm-mind',
+    'english-quotes': 'english-quotes',
+    'shorts-bg-image': 'shorts-bg-image'
+  };
+
+  function assetBase() {
+    var scripts = document.querySelectorAll('script[src]');
+    var i;
+    for (i = 0; i < scripts.length; i += 1) {
+      var src = scripts[i].getAttribute('src') || '';
+      if (/article-board-footer\.js|redesign-article\.js|redesign-word\.js|page30_viewpost_wordofday\.js|news-voca\.js/.test(src)) {
+        return src.replace(/[^/]+$/, '');
+      }
+    }
+    return '';
+  }
+
+  function esc(s) {
+    return String(s || '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  function normalizeKey(href) {
+    return String(href || '')
+      .replace(/^https?:\/\/[^/]+/i, '')
+      .replace(/^\//, '')
+      .replace(/\/index\.html$/i, '/')
+      .replace(/\?.*$/, '')
+      .replace(/#.*$/, '')
+      .toLowerCase();
+  }
+
+  function pageHref(href) {
+    var h = String(href || '#').trim();
+    if (!h || h === '#') return '#';
+    if (/^(https?:|mailto:|tel:|#)/i.test(h)) return h;
+    h = h.replace(/^\.\//, '').replace(/^\/+/, '');
+    h = h.replace(/\/index\.html$/i, '/');
+    if (h.charAt(0) !== '/' && !/#/.test(h) && !/\?/.test(h) && !/\.html$/i.test(h) && !/\/$/.test(h)) {
+      h += '/';
+    }
+    return '/' + h.replace(/^\//, '');
+  }
+
+  function padNum(n) {
+    return n < 10 ? '0' + n : String(n);
+  }
+
+  function detectBoardKey(explicit) {
+    if (explicit && BOARD_MAP[explicit]) return explicit;
+    var path = String(location.pathname || '').replace(/\\/g, '/').toLowerCase();
+    var keys = Object.keys(PATH_MAP);
+    var i;
+    for (i = 0; i < keys.length; i += 1) {
+      var folder = PATH_MAP[keys[i]];
+      if (path.indexOf('/' + folder + '/') !== -1 || path.indexOf('/' + folder + '.html') !== -1) {
+        return keys[i];
+      }
+    }
+    if (/one-sentence/.test(path)) return 'one-sentence';
+    if (/daily-english/.test(path)) return 'daily-english';
+    if (/english-writing/.test(path)) return 'english-writing';
+    if (/vocabulary-quiz/.test(path)) return 'vocabulary-quiz';
+    return explicit || '';
+  }
+
+  function ensureCss(base) {
+    var href = base + 'home-text-boards.css?v=' + ASSET_VER;
+    var foot = base + 'article-board-footer.css?v=' + ASSET_VER;
+    [href, foot].forEach(function (url) {
+      var name = url.replace(/^.*\//, '').split('?')[0];
+      if (document.querySelector('link[href*="' + name + '"]')) return;
+      var link = document.createElement('link');
+      link.rel = 'stylesheet';
+      link.href = url;
+      document.head.appendChild(link);
+    });
+  }
+
+  function ensureData(base) {
+    if (global.HOME_BOARD_DATA && Object.keys(global.HOME_BOARD_DATA).length) {
+      return Promise.resolve(global.HOME_BOARD_DATA);
+    }
+    return new Promise(function (resolve) {
+      var existing = document.querySelector('script[src*="home-board-data.js"]');
+      if (existing) {
+        var tries = 0;
+        var t = setInterval(function () {
+          tries += 1;
+          if (global.HOME_BOARD_DATA) {
+            clearInterval(t);
+            resolve(global.HOME_BOARD_DATA);
+          } else if (tries > 40) {
+            clearInterval(t);
+            resolve(null);
+          }
+        }, 50);
+        return;
+      }
+      var s = document.createElement('script');
+      s.src = base + 'home-board-data.js?v=' + ASSET_VER;
+      s.onload = function () { resolve(global.HOME_BOARD_DATA || null); };
+      s.onerror = function () { resolve(null); };
+      document.head.appendChild(s);
+    });
+  }
+
+  function pinFeaturedWotd(list, panelId, cat) {
+    if (panelId !== 'vocabbuild' || (cat !== 'all' && cat !== '오늘의 단어') || !FEATURED_WOTD) {
+      return list;
+    }
+    var feat = [];
+    var rest = [];
+    list.forEach(function (item) {
+      if (String(item.title || '').toLowerCase() === FEATURED_WOTD ||
+          normalizeKey(item.href).indexOf('/word-of-the-day/' + FEATURED_WOTD) !== -1) {
+        feat.push(item);
+      } else {
+        rest.push(item);
+      }
+    });
+    return feat.concat(rest);
+  }
+
+  function sortItems(list, panelId) {
+    var sorted = list.slice();
+    if (panelId === 'vocabbuild') {
+      sorted.sort(function (a, b) {
+        return String(a.title || '').localeCompare(String(b.title || ''), 'en');
+      });
+    } else {
+      sorted.sort(function (a, b) {
+        var cmp = String(a.cat || '').localeCompare(String(b.cat || ''), 'ko');
+        if (cmp) return cmp;
+        return String(a.title || '').localeCompare(String(b.title || ''), 'ko');
+      });
+    }
+    return sorted;
+  }
+
+  function homeHash(panelId, cat) {
+    var hash = 'panel=' + encodeURIComponent(panelId);
+    if (cat && cat !== 'all') hash += '&cat=' + encodeURIComponent(cat);
+    return '/#' + hash;
+  }
+
+  function render(host, panelId, cat, items, currentKey, page) {
+    var filtered = items.filter(function (item) {
+      return cat === 'all' || String(item.cat || '') === cat;
+    });
+    filtered = sortItems(filtered, panelId);
+    filtered = pinFeaturedWotd(filtered, panelId, cat);
+
+    var total = filtered.length;
+    var pages = Math.max(1, Math.ceil(total / PAGE_SIZE) || 1);
+    if (page < 1) page = 1;
+    if (page > pages) page = pages;
+    var start = (page - 1) * PAGE_SIZE;
+    var slice = filtered.slice(start, start + PAGE_SIZE);
+    var title = cat && cat !== 'all' ? cat : ((global.HOME_BOARD_DATA[panelId] || {}).title || '목록');
+
+    var rows = '';
+    if (!slice.length) {
+      rows = '<div class="htb-row htb-empty">목록이 없습니다.</div>';
+    } else {
+      slice.forEach(function (item, idx) {
+        var n = start + idx + 1;
+        var href = pageHref(item.href);
+        var key = normalizeKey(item.href);
+        var isCurrent = currentKey && (key === currentKey || key.indexOf(currentKey) !== -1 || currentKey.indexOf(key) !== -1);
+        var isToday =
+          panelId === 'vocabbuild' &&
+          FEATURED_WOTD &&
+          (String(item.title || '').toLowerCase() === FEATURED_WOTD ||
+            key.indexOf('/word-of-the-day/' + FEATURED_WOTD) !== -1);
+        rows +=
+          '<a class="htb-row' +
+          (isToday ? ' htb-row--today' : '') +
+          (isCurrent ? ' is-current' : '') +
+          '" href="' + esc(href) + '"' +
+          (isCurrent ? ' aria-current="page"' : '') +
+          '>' +
+          '<span class="col-num">' + padNum(n) + '</span>' +
+          '<span class="col-title">' + esc(item.title) +
+            (isToday ? ' <em class="htb-today-tag">오늘의 단어</em>' : '') +
+            (isCurrent ? ' <em class="htb-today-tag">읽는 중</em>' : '') +
+          '</span>' +
+          '<span class="col-cat"><span class="htb-cat">' + esc(item.cat) + '</span></span>' +
+          '<span class="col-date">—</span>' +
+          '<span class="col-views">—</span>' +
+          '<span class="col-likes">—</span>' +
+          '</a>';
+      });
+    }
+
+    var pager = '';
+    if (pages > 1) {
+      var p;
+      pager = '<nav class="htb-pager" aria-label="목록 페이지">';
+      for (p = 1; p <= pages; p += 1) {
+        pager +=
+          '<button type="button" data-page="' + p + '"' +
+          (p === page ? ' class="is-active" aria-current="page"' : '') +
+          '>' + p + '</button>';
+      }
+      pager += '</nav>';
+    }
+
+    host.innerHTML =
+      '<section class="rd-board-footer" aria-label="' + esc(title) + ' 목록">' +
+        '<div class="rd-board-footer-head">' +
+          '<h2 class="rd-board-footer-title">' + esc(title) + ' 목록</h2>' +
+          '<a class="rd-board-footer-home" href="' + esc(homeHash(panelId, cat)) + '">홈에서 보기</a>' +
+        '</div>' +
+        '<p class="rd-board-footer-meta">' + esc(title) + ' · ' + total + '건 · ' + page + '/' + pages + '페이지</p>' +
+        '<div class="htb-board rd-board-footer-board">' +
+          '<div class="htb-head" role="row">' +
+            '<span class="col-num">번호</span>' +
+            '<span class="col-title">제목</span>' +
+            '<span class="col-cat">분류</span>' +
+            '<span class="col-date">날짜</span>' +
+            '<span class="col-views">조회수</span>' +
+            '<span class="col-likes">추천</span>' +
+          '</div>' +
+          '<div class="htb-list">' + rows + '</div>' +
+        '</div>' +
+        pager +
+      '</section>';
+
+    var pagerEl = host.querySelector('.htb-pager');
+    if (pagerEl) {
+      pagerEl.addEventListener('click', function (e) {
+        var btn = e.target.closest('button[data-page]');
+        if (!btn) return;
+        render(host, panelId, cat, items, currentKey, Number(btn.getAttribute('data-page')));
+        host.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    }
+  }
+
+  function mount(host, options) {
+    options = options || {};
+    if (!host) return Promise.resolve(false);
+    var boardKey = detectBoardKey(options.boardKey);
+    var mapped = BOARD_MAP[boardKey];
+    if (!mapped) return Promise.resolve(false);
+
+    var base = assetBase();
+    ensureCss(base);
+    var currentKey = normalizeKey(options.currentHref || location.pathname);
+
+    return ensureData(base).then(function (data) {
+      if (!data || !data[mapped.panel]) return false;
+      var items = (data[mapped.panel].items || []).slice();
+      render(host, mapped.panel, mapped.cat, items, currentKey, 1);
+      return true;
+    });
+  }
+
+  function ensureHost(container) {
+    if (!container) return null;
+    var existing = container.querySelector('#rd-board-footer-host');
+    if (existing) return existing;
+    var host = document.createElement('div');
+    host.id = 'rd-board-footer-host';
+    host.className = 'rd-board-footer-host';
+    var main = container.querySelector('.rd-article-main, .rd-word-main, #post-content') || container;
+    var promo = main.querySelector('#rd-ad-host');
+    var spacer = container.querySelector('.rd-word-spacer');
+    if (promo) main.insertBefore(host, promo);
+    else if (spacer) spacer.parentNode.insertBefore(host, spacer);
+    else main.appendChild(host);
+    return host;
+  }
+
+  function mountForArticle(container, options) {
+    options = options || {};
+    var host = ensureHost(container);
+    return mount(host, options);
+  }
+
+  global.ArticleBoardFooter = {
+    mount: mount,
+    mountForArticle: mountForArticle,
+    ensureHost: ensureHost
+  };
+})(typeof window !== 'undefined' ? window : globalThis);
