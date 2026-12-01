@@ -7,9 +7,68 @@
 
   if (global.ArticleBoardFooter) return;
 
-  var ASSET_VER = '20261201board2';
+  var ASSET_VER = '20261201board3';
   var PAGE_SIZE = 35;
   var FEATURED_WOTD = 'smolder';
+
+  /* boardKey / panel → HomeBoardPreview API paths */
+  var BOARD_API_PATHS = {
+    'news-voca': ['/guestbook'],
+    'korea-news': ['/korea-news'],
+    'defense-news': ['/defense-news'],
+    'economy-news': ['/economy-news'],
+    'travel-news': ['/travel-news'],
+    'sports-news': ['/sports-news'],
+    'us-news': ['/us-news'],
+    'industry-news': ['/industry-news'],
+    'culture-voca': ['/culture-voca'],
+    'health-news': ['/health-news'],
+    'word-of-the-day': ['/wordofday'],
+    'english-synonym': ['/vocabulary'],
+    'one-sentence': ['/onesentence'],
+    'popular-voca': ['/easy-voca'],
+    'situational-english': ['/situational-english'],
+    'pros-cons': ['/pros-cons'],
+    'photo-english': ['/photo-english'],
+    'english-opinions': ['/opinions'],
+    'calm-mind': ['/calm-mind'],
+    'english-quotes': ['/english-quotes'],
+    'shorts-bg-image': ['/shorts-bg-image'],
+    'vocabulary-quiz': ['/vocabulary-quiz']
+  };
+  var PANEL_API_PATHS = {
+    newsvoc: [
+      '/guestbook', '/korea-news', '/defense-news', '/economy-news', '/travel-news',
+      '/sports-news', '/us-news', '/industry-news', '/culture-voca', '/health-news'
+    ],
+    vocabbuild: ['/wordofday', '/vocabulary', '/onesentence'],
+    phrase: ['/easy-voca', '/situational-english', '/pros-cons', '/photo-english'],
+    quiz: ['/vocabulary-quiz'],
+    read: ['/shorts-bg-image', '/opinions', '/calm-mind', '/english-quotes']
+  };
+  var API_POST_PATH = {
+    '/guestbook': 'news-voca',
+    '/korea-news': 'korea-news',
+    '/defense-news': 'defense-news',
+    '/economy-news': 'economy-news',
+    '/travel-news': 'travel-news',
+    '/sports-news': 'sports-news',
+    '/us-news': 'us-news',
+    '/industry-news': 'industry-news',
+    '/culture-voca': 'culture-voca',
+    '/health-news': 'health-news',
+    '/wordofday': 'word-of-the-day',
+    '/vocabulary': 'english-synonym',
+    '/easy-voca': 'popular-voca',
+    '/situational-english': 'situational-english',
+    '/pros-cons': 'pros-cons',
+    '/photo-english': 'photo-english',
+    '/opinions': 'english-opinions',
+    '/shorts-bg-image': 'shorts-bg-image',
+    '/calm-mind': 'calm-mind',
+    '/english-quotes': 'english-quotes',
+    '/vocabulary-quiz': 'vocabulary-quiz'
+  };
 
   var BOARD_MAP = {
     'news-voca': { panel: 'newsvoc', cat: '국제' },
@@ -153,31 +212,96 @@
     });
   }
 
+  function loadScript(src) {
+    return new Promise(function (resolve) {
+      var name = src.replace(/^.*\//, '').split('?')[0];
+      if (document.querySelector('script[src*="' + name + '"]')) {
+        resolve();
+        return;
+      }
+      var s = document.createElement('script');
+      s.src = src;
+      s.onload = function () { resolve(); };
+      s.onerror = function () { resolve(); };
+      document.head.appendChild(s);
+    });
+  }
+
   function ensureData(base) {
     if (global.HOME_BOARD_DATA && Object.keys(global.HOME_BOARD_DATA).length) {
       return Promise.resolve(global.HOME_BOARD_DATA);
     }
-    return new Promise(function (resolve) {
-      var existing = document.querySelector('script[src*="home-board-data.js"]');
-      if (existing) {
-        var tries = 0;
-        var t = setInterval(function () {
-          tries += 1;
-          if (global.HOME_BOARD_DATA) {
-            clearInterval(t);
-            resolve(global.HOME_BOARD_DATA);
-          } else if (tries > 40) {
-            clearInterval(t);
-            resolve(null);
-          }
-        }, 50);
-        return;
-      }
-      var s = document.createElement('script');
-      s.src = base + 'home-board-data.js?v=' + ASSET_VER;
-      s.onload = function () { resolve(global.HOME_BOARD_DATA || null); };
-      s.onerror = function () { resolve(null); };
-      document.head.appendChild(s);
+    return loadScript(base + 'home-board-data.js?v=' + ASSET_VER).then(function () {
+      return global.HOME_BOARD_DATA || null;
+    });
+  }
+
+  function ensurePreview(base) {
+    if (global.HomeBoardPreview && typeof global.HomeBoardPreview.fetchBoardEntries === 'function') {
+      return Promise.resolve(global.HomeBoardPreview);
+    }
+    return loadScript(base + 'home-board-preview.js?v=' + ASSET_VER).then(function () {
+      return global.HomeBoardPreview || null;
+    });
+  }
+
+  function apiPathsFor(boardKey, panelId) {
+    if (boardKey && BOARD_API_PATHS[boardKey]) return BOARD_API_PATHS[boardKey].slice();
+    if (panelId && PANEL_API_PATHS[panelId]) return PANEL_API_PATHS[panelId].slice();
+    return [];
+  }
+
+  function enrichItems(items, boardKey, panelId, base) {
+    return ensurePreview(base).then(function (HBP) {
+      if (!HBP || typeof HBP.fetchBoardEntries !== 'function') return items;
+      var paths = apiPathsFor(boardKey, panelId);
+      if (!paths.length) return items;
+      var byHref = {};
+      var byTitle = {};
+      return Promise.all(paths.map(function (path) {
+        return HBP.fetchBoardEntries(path).then(function (entries) {
+          (entries || []).forEach(function (entry) {
+            var slug = entry && entry.slug ? String(entry.slug).trim() : '';
+            var postPath = API_POST_PATH[path];
+            var href = '';
+            if (path === '/onesentence') {
+              var word = String((entry && (entry.word || entry.highlight)) || '').trim();
+              href = word ? 'one-sentence.html?q=' + encodeURIComponent(word) : '';
+            } else if (path === '/vocabulary-quiz' && slug) {
+              href = 'vocabulary-quiz.html?slug=' + encodeURIComponent(slug);
+            } else if (slug && postPath) {
+              href = postPath + '/' + encodeURIComponent(slug) + '/';
+            } else if (entry && entry.href) {
+              href = String(entry.href);
+            }
+            var meta = {
+              views: entry.views,
+              likes: entry.likes,
+              date: entry.date
+            };
+            var key = normalizeKey(href);
+            if (key) byHref[key] = meta;
+            var title = String((entry && entry.title) || (entry && entry.word) || '').trim().toLowerCase();
+            if (title) byTitle[title] = meta;
+          });
+        }).catch(function () { /* ignore */ });
+      })).then(function () {
+        return items.map(function (item) {
+          var hit = byHref[normalizeKey(item.href)] ||
+            byHref[normalizeKey(pageHref(item.href))] ||
+            byTitle[String(item.title || '').trim().toLowerCase()];
+          if (!hit) return item;
+          return {
+            title: item.title,
+            cat: item.cat,
+            href: item.href,
+            date: hit.date || item.date || '',
+            views: hit.views !== undefined && hit.views !== '' ? hit.views : item.views,
+            likes: hit.likes !== undefined && hit.likes !== '' ? hit.likes : item.likes,
+            neu: item.neu
+          };
+        });
+      });
     });
   }
 
@@ -359,7 +483,11 @@
       if (!data || !data[mapped.panel]) return false;
       var items = (data[mapped.panel].items || []).slice();
       render(host, mapped.panel, mapped.cat, items, currentKey, 1);
-      return true;
+      /* 홈과 같이 API로 날짜·조회수·추천 보강 후 다시 그림 */
+      return enrichItems(items, boardKey, mapped.panel, base).then(function (enriched) {
+        render(host, mapped.panel, mapped.cat, enriched, currentKey, 1);
+        return true;
+      });
     });
   }
 
