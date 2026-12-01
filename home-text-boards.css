@@ -270,16 +270,85 @@
   padding: 28px 14px;
 }
 
+/* 모바일: 제목 · 분류만 — 가로 스크롤 없이 본문 목록이 바로 이어짐 */
 @media (max-width: 899px) {
+  #rd-home.rd-home-boards {
+    padding: 10px 12px 64px;
+  }
+  #rd-home.rd-home-boards .rd-datebar {
+    margin-bottom: 12px;
+  }
+  .htb-panel-head {
+    margin-bottom: 8px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #D9D3C6;
+  }
+  .htb-panel-head h1 {
+    font-size: 22px;
+  }
+  .htb-panel-desc {
+    display: none;
+  }
+  .htb-toolbar {
+    margin: 0 0 8px;
+    gap: 8px;
+  }
+  .htb-search {
+    flex: 1 1 100%;
+    max-width: none;
+    margin-left: 0;
+  }
+  .htb-meta {
+    font-size: 11px;
+    margin-bottom: 4px;
+  }
+
   .htb-board {
-    --board-cols: 36px minmax(0, 1fr) 56px 48px 52px 44px;
-    overflow-x: auto;
+    --board-cols: minmax(0, 1fr) auto;
+    overflow: visible;
+    border-radius: 0;
+    border-left: 0;
+    border-right: 0;
   }
   .htb-board .htb-head,
   .htb-board .htb-row {
-    min-width: 560px;
-    padding: 10px 10px;
-    font-size: 13px;
+    min-width: 0;
+    width: 100%;
+    grid-template-columns: var(--board-cols);
+    gap: 8px 10px;
+    padding: 12px 2px;
+    font-size: 14px;
+    align-items: start;
   }
-  .htb-board .htb-head { font-size: 11px; }
+  .htb-board .htb-head {
+    font-size: 12px;
+    padding: 8px 2px;
+  }
+  .htb-board .htb-head .col-title,
+  .htb-board .htb-head .col-cat {
+    text-align: left;
+  }
+  /* 번호 · 날짜 · 조회수 · 추천 숨김 */
+  .htb-board .col-num,
+  .htb-board .col-date,
+  .htb-board .col-views,
+  .htb-board .col-likes {
+    display: none !important;
+  }
+  .htb-board .col-title {
+    font-size: 15px;
+    line-height: 1.4;
+    font-weight: 600;
+  }
+  .htb-board .col-cat {
+    text-align: right;
+    padding-top: 2px;
+  }
+  .htb-board .col-cat .htb-cat {
+    white-space: nowrap;
+  }
+  .htb-board .htb-today-tag {
+    display: inline-block;
+    margin-left: 6px;
+  }
 }
