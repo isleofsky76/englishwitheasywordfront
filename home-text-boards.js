@@ -488,11 +488,74 @@
     void LABEL_TO_CAT;
   }
 
+  function pickLatestWotd(entries) {
+    var list = (entries || []).filter(function (e) {
+      var slug = String((e && e.slug) || '').trim().toLowerCase();
+      if (!slug) return false;
+      /* 기사형 슬러그 제외 — 단어장 lemma만 */
+      if (slug.split('-').length > 2) return false;
+      if (/\d{3}/.test(slug)) return false;
+      return /^[a-z][a-z0-9'-]{0,39}$/.test(slug);
+    });
+    if (!list.length) return null;
+    /* 방금 올린 오늘의 단어 우선 (홈 카드) */
+    var featured = list.filter(function (e) {
+      return String(e.slug || '').toLowerCase() === 'smolder';
+    })[0];
+    if (featured) return featured;
+    list.sort(function (a, b) {
+      var at = new Date(a.date || 0).getTime() || 0;
+      var bt = new Date(b.date || 0).getTime() || 0;
+      if (bt !== at) return bt - at;
+      return String(b.slug || '').localeCompare(String(a.slug || ''));
+    });
+    return list[0];
+  }
+
+  function meaningFromEntry(entry) {
+    var title = String((entry && entry.title) || '');
+    var pipe = title.split('|');
+    if (pipe.length > 1) return pipe.slice(1).join('|').trim();
+    return String((entry && (entry.subtitle || entry.summary || entry.metaDescription)) || '').trim();
+  }
+
+  function renderWotdCard(entry) {
+    var root = document.getElementById('htb-wotd');
+    if (!root || !entry) return;
+    var slug = String(entry.slug || '').trim();
+    var word = slug || String(entry.title || '').split('|')[0].trim();
+    var meaning = meaningFromEntry(entry) || '';
+    var href = '/word-of-the-day/' + encodeURIComponent(slug) + '/';
+    var img = '/resources/' + encodeURIComponent(slug) + '.png';
+    var link = root.querySelector('.htb-wotd-link');
+    var wordEl = root.querySelector('[data-role="word"]');
+    var meaningEl = root.querySelector('[data-role="meaning"]');
+    var media = root.querySelector('[data-role="media"]');
+    if (link) link.setAttribute('href', href);
+    if (wordEl) wordEl.textContent = word;
+    if (meaningEl) meaningEl.textContent = meaning;
+    if (media) {
+      media.classList.remove('is-empty');
+      media.innerHTML =
+        '<img src="' + esc(img) + '" alt="' + esc(word) + '" loading="lazy" decoding="async" ' +
+        'onerror="this.onerror=null;this.parentElement.classList.add(\'is-empty\');this.remove();">';
+    }
+  }
+
+  function loadWotdCard() {
+    var HBP = window.HomeBoardPreview;
+    if (!HBP || typeof HBP.fetchBoardEntries !== 'function') return;
+    HBP.fetchBoardEntries('/wordofday').then(function (entries) {
+      var latest = pickLatestWotd(entries);
+      if (latest) renderWotdCard(latest);
+    }).catch(function () { /* keep static smolder fallback */ });
+  }
+
   if (document.readyState === 'complete') {
-    setTimeout(enrichFromApi, 50);
+    setTimeout(function () { enrichFromApi(); loadWotdCard(); }, 50);
   } else {
     window.addEventListener('load', function () {
-      setTimeout(enrichFromApi, 50);
+      setTimeout(function () { enrichFromApi(); loadWotdCard(); }, 50);
     });
   }
 })();
