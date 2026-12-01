@@ -605,7 +605,7 @@ function rdLoadScript(src) {
     const base = rdAssetBase();
     try {
         if (!window.BoardListConfig) await rdLoadScript(base + 'board-list-config.js?v=20261020auto2');
-        await rdLoadScript(base + 'redesign-article.js?v=20261107syn7');
+        await rdLoadScript(base + 'redesign-article.js?v=20261201blog1');
     } catch (e) { console.warn(e); }
     loadPost();
 })();

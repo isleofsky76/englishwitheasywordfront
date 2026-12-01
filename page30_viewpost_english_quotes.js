@@ -557,7 +557,7 @@ function eqLoadScript(src) {
     try {
         if (!window.BoardListConfig) await eqLoadScript(base + 'board-list-config.js?v=20261020auto2');
         if (typeof mountRedesignArticle !== 'function') {
-            await eqLoadScript(base + 'redesign-article.js?v=20261123rel1');
+            await eqLoadScript(base + 'redesign-article.js?v=20261201blog1');
         }
     } catch (e) {
         console.warn(e);

@@ -20,15 +20,15 @@ export const BOARD_SEO = {
     cssFile: 'news-voca.css',
     cssVersion: '20261102split1',
     jsFile: 'news-voca.js',
-    jsVersion: '20261111tts3',
+    jsVersion: '20261201blog1',
     listHtml: 'news-voca-list.html',
     extraCss: [
       { file: 'board-comments.css', version: '20261107cmt2' },
-      { file: 'redesign-article.css', version: '20261104syn2' },
+      { file: 'redesign-article.css', version: '20261201blog1' },
     ],
     extraJs: [
       { file: 'board-comments.js', version: '20261108pw25' },
-      { file: 'redesign-article.js', version: '20261112footer1' },
+      { file: 'redesign-article.js', version: '20261201blog1' },
     ],
   },
   'cooking-voca': {
@@ -36,33 +36,33 @@ export const BOARD_SEO = {
     cssFile: 'news-voca.css',
     cssVersion: '20261020rd21',
     jsFile: 'cooking-voca.js',
-    jsVersion: '20261102c10',
+    jsVersion: '20261201blog1',
     listHtml: 'cooking-voca-list.html',
     extraCss: [
       { file: 'cooking-voca.css', version: '20260616b' },
-      { file: 'redesign-article.css', version: '20261104syn2' },
+      { file: 'redesign-article.css', version: '20261201blog1' },
     ],
-    extraJs: [{ file: 'redesign-article.js', version: '20261112footer1' }],
+    extraJs: [{ file: 'redesign-article.js', version: '20261201blog1' }],
   },
   'culture-voca': {
     label: 'Culture Voca',
     cssFile: 'news-voca.css',
     cssVersion: '20261020rd21',
     jsFile: 'culture-voca.js',
-    jsVersion: '20261111tts3',
+    jsVersion: '20261201blog1',
     listHtml: 'culture-voca-list.html',
     extraCss: [
       { file: 'culture-voca.css', version: '20260617' },
-      { file: 'redesign-article.css', version: '20261104syn2' },
+      { file: 'redesign-article.css', version: '20261201blog1' },
     ],
-    extraJs: [{ file: 'redesign-article.js', version: '20261112footer1' }],
+    extraJs: [{ file: 'redesign-article.js', version: '20261201blog1' }],
   },
   'defense-news': {
     label: '국방뉴스',
     cssFile: 'news-voca.css',
     cssVersion: '20261020rd21',
     jsFile: 'defense-news.js',
-    jsVersion: '20261111tts3',
+    jsVersion: '20261201blog1',
     listHtml: 'defense-news-list.html',
   },
   'economy-news': {
@@ -70,7 +70,7 @@ export const BOARD_SEO = {
     cssFile: 'news-voca.css',
     cssVersion: '20261020rd21',
     jsFile: 'economy-news.js',
-    jsVersion: '20261111tts3',
+    jsVersion: '20261201blog1',
     listHtml: 'economy-news-list.html',
   },
   'travel-news': {
@@ -78,7 +78,7 @@ export const BOARD_SEO = {
     cssFile: 'news-voca.css',
     cssVersion: '20261020rd21',
     jsFile: 'travel-news.js',
-    jsVersion: '20261111tts3',
+    jsVersion: '20261201blog1',
     listHtml: 'travel-news-list.html',
   },
   'sports-news': {
@@ -86,7 +86,7 @@ export const BOARD_SEO = {
     cssFile: 'news-voca.css',
     cssVersion: '20261020rd21',
     jsFile: 'sports-news.js',
-    jsVersion: '20261111tts3',
+    jsVersion: '20261201blog1',
     listHtml: 'sports-news-list.html',
   },
   'us-news': {
@@ -94,8 +94,8 @@ export const BOARD_SEO = {
     cssFile: 'news-voca.css',
     cssVersion: '20261020rd21',
     jsFile: 'us-news.js',
-    jsVersion: '20261122tts1',
-    extraJs: [{ file: 'redesign-article.js', version: '20261122tts1' }],
+    jsVersion: '20261201blog1',
+    extraJs: [{ file: 'redesign-article.js', version: '20261201blog1' }],
     listHtml: 'us-news-list.html',
   },
   'weather-news': {
@@ -103,7 +103,7 @@ export const BOARD_SEO = {
     cssFile: 'news-voca.css',
     cssVersion: '20261020rd21',
     jsFile: 'weather-news.js',
-    jsVersion: '20261111tts3',
+    jsVersion: '20261201blog1',
     listHtml: 'weather-news-list.html',
   },
   'retail-news': {
@@ -111,7 +111,7 @@ export const BOARD_SEO = {
     cssFile: 'news-voca.css',
     cssVersion: '20261020rd21',
     jsFile: 'retail-news.js',
-    jsVersion: '20261111tts3',
+    jsVersion: '20261201blog1',
     listHtml: 'retail-news-list.html',
   },
   'literature-news': {
@@ -119,7 +119,7 @@ export const BOARD_SEO = {
     cssFile: 'news-voca.css',
     cssVersion: '20261020rd21',
     jsFile: 'literature-news.js',
-    jsVersion: '20261111tts3',
+    jsVersion: '20261201blog1',
     listHtml: 'literature-news-list.html',
   },
   'health-news': {
@@ -127,7 +127,7 @@ export const BOARD_SEO = {
     cssFile: 'news-voca.css',
     cssVersion: '20261020rd21',
     jsFile: 'health-news.js',
-    jsVersion: '20261111tts3',
+    jsVersion: '20261201blog1',
     listHtml: 'health-news-list.html',
   },
   'politics-news': {
@@ -135,7 +135,7 @@ export const BOARD_SEO = {
     cssFile: 'news-voca.css',
     cssVersion: '20261020rd21',
     jsFile: 'politics-news.js',
-    jsVersion: '20261111tts3',
+    jsVersion: '20261201blog1',
     listHtml: 'politics-news-list.html',
   },
   'industry-news': {
@@ -143,17 +143,17 @@ export const BOARD_SEO = {
     cssFile: 'news-voca.css',
     cssVersion: '20261020rd21',
     jsFile: 'industry-news.js',
-    jsVersion: '20261111tts3',
+    jsVersion: '20261201blog1',
     listHtml: 'industry-news-list.html',
-    extraCss: [{ file: 'redesign-article.css', version: '20261104syn2' }],
-    extraJs: [{ file: 'redesign-article.js', version: '20261112footer1' }],
+    extraCss: [{ file: 'redesign-article.css', version: '20261201blog1' }],
+    extraJs: [{ file: 'redesign-article.js', version: '20261201blog1' }],
   },
   'ai-news': {
     label: '인공지능뉴스',
     cssFile: 'news-voca.css',
     cssVersion: '20261020rd21',
     jsFile: 'ai-news.js',
-    jsVersion: '20261111tts3',
+    jsVersion: '20261201blog1',
     listHtml: 'ai-news-list.html',
   },
   'incident-news': {
@@ -161,7 +161,7 @@ export const BOARD_SEO = {
     cssFile: 'news-voca.css',
     cssVersion: '20261020rd21',
     jsFile: 'incident-news.js',
-    jsVersion: '20261111tts3',
+    jsVersion: '20261201blog1',
     listHtml: 'incident-news-list.html',
   },
   'ukraine-news': {
@@ -169,7 +169,7 @@ export const BOARD_SEO = {
     cssFile: 'news-voca.css',
     cssVersion: '20261020rd21',
     jsFile: 'ukraine-news.js',
-    jsVersion: '20261111tts3',
+    jsVersion: '20261201blog1',
     listHtml: 'ukraine-news-list.html',
   },
   'korea-news': {
@@ -177,7 +177,7 @@ export const BOARD_SEO = {
     cssFile: 'news-voca.css',
     cssVersion: '20261020rd21',
     jsFile: 'korea-news.js',
-    jsVersion: '20261111tts3',
+    jsVersion: '20261201blog1',
     listHtml: 'korea-news-list.html',
   },
   'shorts-bg-image': {
@@ -194,7 +194,7 @@ export const BOARD_SEO = {
     cssFile: 'ranking-news.css',
     cssVersion: '20260622a',
     jsFile: 'page30_viewpost_ranking_news.js',
-    jsVersion: '20261020auto2',
+    jsVersion: '20261201blog1',
     listHtml: 'ranking-news-list.html',
   },
   'english-synonym': {
@@ -202,20 +202,20 @@ export const BOARD_SEO = {
     cssFile: 'page30_viewpost_v.css',
     cssVersion: '20260903e',
     jsFile: 'page30_viewpost_v.js',
-    jsVersion: '20261111tts3',
+    jsVersion: '20261201blog1',
     listHtml: 'english-synonym-list.html',
     extraCss: [
       { file: 'news-voca.css', version: '20260926barun' },
-      { file: 'redesign-article.css', version: '20261104syn2' },
+      { file: 'redesign-article.css', version: '20261201blog1' },
     ],
-    extraJs: [{ file: 'redesign-article.js', version: '20261112footer1' }],
+    extraJs: [{ file: 'redesign-article.js', version: '20261201blog1' }],
   },
   'english-opinions': {
     label: '오피니언',
     cssFile: 'page30_viewpost_opinions.css',
     cssVersion: '20260816a',
     jsFile: 'page30_viewpost_opinions.js',
-    jsVersion: '20261020rd23',
+    jsVersion: '20261201blog1',
     listHtml: 'english-opinions-list.html',
   },
   'calm-mind': {
@@ -232,18 +232,18 @@ export const BOARD_SEO = {
     cssFile: 'page30_viewpost_english_quotes.css',
     cssVersion: '20261013a',
     jsFile: 'page30_viewpost_english_quotes.js',
-    jsVersion: '20261123rel3',
+    jsVersion: '20261201blog1',
     listHtml: 'english-quotes-list.html',
     articleLayout: 'header-only',
-    extraCss: [{ file: 'redesign-article.css', version: '20261115engage1' }],
-    extraJs: [{ file: 'redesign-article.js', version: '20261123rel1' }],
+    extraCss: [{ file: 'redesign-article.css', version: '20261201blog1' }],
+    extraJs: [{ file: 'redesign-article.js', version: '20261201blog1' }],
   },
   'popular-voca': {
     label: '이럴 땐 영어로?',
     cssFile: 'page30_viewpost_v.css',
     cssVersion: '20260628',
     jsFile: 'page30_viewpost_v_easy.js',
-    jsVersion: '20261020rd24',
+    jsVersion: '20261201blog1',
     listHtml: 'popular-voca-list.html',
     articleLayout: 'header-only',
   },
@@ -542,7 +542,7 @@ ${head}
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=Noto+Sans+KR:wght@400;500;700&family=IBM+Plex+Mono:wght@500&display=swap">
     <link rel="stylesheet" href="../../redesign-tokens.css?v=20261020quiz1">
-    <link rel="stylesheet" href="../../site-masthead.css?v=20261108wx1">
+    <link rel="stylesheet" href="../../site-masthead.css?v=20261201blog1">
     <link rel="stylesheet" href="../../nav-home-menu.css?v=20260815j">
     <link rel="stylesheet" href="../../vocabulary-quiz-track.css?v=${TRACK_VER}">
 </head>
@@ -577,7 +577,7 @@ ${head}
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="../../page30-api-config.js?v=20260721"></script>
-    <script src="../../site-masthead.js?v=20261111abs1"></script>
+    <script src="../../site-masthead.js?v=20261201blog1"></script>
     <script src="../../site-footer.js?v=20261112dark2"></script>
     <script src="../../nav-home-menu.js?v=20261112footer1"></script>
     <script>
@@ -620,8 +620,8 @@ ${(board.extraCss || []).map((c) => `    <link rel="stylesheet" href="../../${c.
     <link rel="stylesheet" href="../../viewpost-like.css?v=20260906gray">
     <link rel="stylesheet" href="../../nav-home-menu.css?v=20260617">
     <link rel="stylesheet" href="../../redesign-tokens.css?v=20261020rd27">
-    <link rel="stylesheet" href="../../site-masthead.css?v=20261108wx1">
-    <link rel="stylesheet" href="../../redesign-article.css?v=20261125photo1">
+    <link rel="stylesheet" href="../../site-masthead.css?v=20261201blog1">
+    <link rel="stylesheet" href="../../redesign-article.css?v=20261201blog1">
 ${(board.extraJs || []).some((j) => j.file === 'redesign-article.js') ? `    <link rel="preload" href="../../redesign-article.js?v=${(board.extraJs || []).find((j) => j.file === 'redesign-article.js').version}" as="script">` : ''}
     <style id="rd-fouc-guard">
       /* SEO 구형 본문이 redesign 전에 깜빡이지 않도록 (!important 금지: 키프레임 fallback이 무시됨) */
@@ -681,7 +681,7 @@ ${buildStaticPostMainHtml(config, boardPath)}
     <script src="../../viewpost-like.js?v=20261115engage1"></script>
     <script src="../../viewpost-rd-ready.js?v=20261020rd24"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="../../site-masthead.js?v=20261111abs1"></script>
+    <script src="../../site-masthead.js?v=20261201blog1"></script>
     <script src="../../site-footer.js?v=20261112dark2"></script>
     <script src="../../nav-home-menu.js?v=20261112footer1"></script>
 ${(board.extraJs || []).map((j) => `    <script src="../../${j.file}?v=${j.version}"></script>`).join('\n')}

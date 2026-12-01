@@ -5,7 +5,7 @@
 (function (global) {
   'use strict';
 
-  var ASSET_VER = '20261125photo1';
+  var ASSET_VER = '20261201blog1';
   var QUIZ_TRACK_VER = '20261109quiz3';
   var SITE_FOOTER_VER = '20261112dark2';
   /* news-voca.js 등이 구버전 redesign을 덮어쓰지 않도록 */
@@ -1721,17 +1721,10 @@
         '</aside>';
     }
 
-    var toc = cards.map(function (c) {
-      return '<a href="#' + escapeAttr(c.id) + '"><span class="num">' + escapeHtml(c.num) + '</span>' +
-        escapeHtml(c.expression) + '</a>';
-    }).join('');
-
+    /* 블로그 양식: 사이드「핵심 표현」TOC 숨김 — 본문 카드는 유지 */
     var related = Array.isArray(options.related) ? options.related : [];
-    var relatedHtml = related.slice(0, 3).map(function (r) {
-      var thumb = r.thumb
-        ? '<div class="rd-side-related-img"><img src="' + escapeAttr(r.thumb) + '" alt=""></div>'
-        : '<div class="rd-side-related-img"></div>';
-      return '<a href="' + escapeAttr(r.href) + '">' + thumb +
+    var relatedHtml = related.slice(0, 6).map(function (r) {
+      return '<a href="' + escapeAttr(r.href) + '">' +
         '<span class="rd-side-related-title">' + escapeHtml(r.title) + '</span></a>';
     }).join('');
 
@@ -1761,7 +1754,6 @@
       '</div>' +
       '<div class="rd-article-layout">' +
         '<div class="rd-article-main" id="post-content">' +
-          ytBlock +
           '<div id="post-message" class="rd-article-cards' + (studyMode ? ' rd-article-cards--synonym' : '') + '">' +
             (cards.length
               ? cards.map(function (c) {
@@ -1776,14 +1768,17 @@
               : '<div class="rd-article-fallback">' + html + '</div>') +
           '</div>' +
           sourceBlock +
+          ytBlock +
           actions +
           navHtml +
+          (relatedHtml
+            ? '<section class="rd-blog-related" aria-label="함께 읽기">' +
+                '<h2 class="rd-blog-related-title">함께 읽기</h2>' +
+                '<div class="rd-side-related rd-side-related--text">' + relatedHtml + '</div>' +
+              '</section>'
+            : '') +
+          '<div class="rd-blog-promo" id="rd-ad-host"></div>' +
         '</div>' +
-        '<aside class="rd-article-side">' +
-          (toc ? '<div class="rd-side-block"><h2>이 글의 핵심 표현</h2><div class="rd-side-toc">' + toc + '</div></div>' : '') +
-          (relatedHtml ? '<div class="rd-side-block"><h2>함께 읽기</h2><div class="rd-side-related">' + relatedHtml + '</div></div>' : '') +
-          '<div class="rd-side-block" id="rd-ad-host"></div>' +
-        '</aside>' +
       '</div>';
 
     moveAdsense(container.querySelector('#rd-ad-host'));
@@ -1860,16 +1855,13 @@
   }
 
   function relatedLinksHtml(related) {
-    return (related || []).slice(0, 3).map(function (r) {
-      var thumb = r.thumb
-        ? '<div class="rd-side-related-img"><img src="' + escapeAttr(r.thumb) + '" alt=""></div>'
-        : '<div class="rd-side-related-img"></div>';
-      return '<a href="' + escapeAttr(r.href) + '">' + thumb +
+    return (related || []).slice(0, 6).map(function (r) {
+      return '<a href="' + escapeAttr(r.href) + '">' +
         '<span class="rd-side-related-title">' + escapeHtml(r.title) + '</span></a>';
     }).join('');
   }
 
-  /** header-only(영어 명언 등): 본문 유지 + 함께 읽기 사이드바 */
+  /** header-only(영어 명언 등): 본문 유지 + 함께 읽기(본문 아래) */
   function renderHeaderOnlyWithRelated(container, post, options) {
     if (!container || !post) return false;
     options = options || {};
@@ -1880,9 +1872,13 @@
     var bodyHtml = options.convertedMessage != null
       ? options.convertedMessage
       : String(post.message || '');
-    var relatedBlock = '<div class="rd-side-block"><h2>함께 읽기</h2><div class="rd-side-related">' +
-      relatedLinksHtml(options.related || []) +
-      '</div></div>';
+    var relatedBlock =
+      '<section class="rd-blog-related" aria-label="함께 읽기">' +
+        '<h2 class="rd-blog-related-title">함께 읽기</h2>' +
+        '<div class="rd-side-related rd-side-related--text">' +
+          relatedLinksHtml(options.related || []) +
+        '</div>' +
+      '</section>';
     container.innerHTML =
       '<div class="rd-article-head">' +
         '<h1 id="post-title">' + escapeHtml(title) + '</h1>' +
@@ -1893,10 +1889,9 @@
           '<div id="post-message" class="rd-article-fallback post-message-body cm-blog">' +
             (bodyHtml || '<span style="color:#999;">내용이 없습니다.</span>') +
           '</div>' +
+          relatedBlock +
+          '<div class="rd-blog-promo" id="rd-ad-host"></div>' +
         '</div>' +
-        '<aside class="rd-article-side">' + relatedBlock +
-          '<div class="rd-side-block" id="rd-ad-host"></div>' +
-        '</aside>' +
       '</div>';
     return true;
   }
@@ -1915,31 +1910,23 @@
 
   function fillRelatedSidebar(related) {
     if (!related || !related.length) return;
-    var host = document.querySelector('.rd-article-side');
-    if (!host) return;
-    var html = related.slice(0, 3).map(function (r) {
-      var thumb = r.thumb
-        ? '<div class="rd-side-related-img"><img src="' + escapeAttr(r.thumb) + '" alt=""></div>'
-        : '<div class="rd-side-related-img"></div>';
-      return '<a href="' + escapeAttr(r.href) + '">' + thumb +
-        '<span class="rd-side-related-title">' + escapeHtml(r.title) + '</span></a>';
-    }).join('');
-    var existing = host.querySelector('.rd-side-related');
+    var html = relatedLinksHtml(related);
+    var existing = document.querySelector('.rd-blog-related .rd-side-related, .rd-side-related--text');
     if (existing) {
       existing.innerHTML = html;
       return;
     }
-    var tocBlock = host.querySelector('.rd-side-toc');
-    var block = document.createElement('div');
-    block.className = 'rd-side-block';
-    block.innerHTML = '<h2>함께 읽기</h2><div class="rd-side-related">' + html + '</div>';
-    if (tocBlock && tocBlock.parentElement) {
-      tocBlock.parentElement.insertAdjacentElement('afterend', block);
-    } else {
-      var ad = host.querySelector('#rd-ad-host');
-      if (ad && ad.parentElement) host.insertBefore(block, ad.parentElement);
-      else host.appendChild(block);
-    }
+    var main = document.querySelector('.rd-article-main');
+    if (!main) return;
+    var section = document.createElement('section');
+    section.className = 'rd-blog-related';
+    section.setAttribute('aria-label', '함께 읽기');
+    section.innerHTML =
+      '<h2 class="rd-blog-related-title">함께 읽기</h2>' +
+      '<div class="rd-side-related rd-side-related--text">' + html + '</div>';
+    var promo = main.querySelector('#rd-ad-host');
+    if (promo) main.insertBefore(section, promo);
+    else main.appendChild(section);
   }
 
   function redesignAssetBase() {

@@ -4,7 +4,7 @@
  * nav-home-menu.js 가 로드함
  */
 (function () {
-    var VERSION = '20261111abs1';
+    var VERSION = '20261201blog1';
 
   /**
    * SEO 글 경로(/board/slug/)에서도 깨지지 않게 루트 절대경로로 통일.
@@ -73,6 +73,12 @@
   }
   /* 시안 주 메뉴 — groupLabel은 모바일 그룹 제목 (index 경로 카드와 동일) */
   var PRIMARY_NAV_ITEMS = [
+    {
+      href: 'index.html',
+      label: '홈',
+      tone: 'home',
+      pages: ['index.html', '']
+    },
     {
       href: 'news-voca-list.html',
       label: '시사 영단어',
@@ -208,7 +214,6 @@
     { href: 'english-opinions-list.html', label: '오피니언', tone: 'opine', pages: ['english-opinions-list.html', 'english-opinions.html'], group: '천천히 읽을거리' },
     { href: 'calm-mind-list.html', label: '마음글', tone: 'calm', pages: ['calm-mind-list.html', 'calm-mind.html'], group: '천천히 읽을거리' },
     { href: 'english-quotes-list.html', label: '영어 명언', tone: 'quote', pages: ['english-quotes-list.html', 'english-quotes.html'], group: '천천히 읽을거리' },
-    { href: 'index.html', label: '홈', tone: 'home', pages: ['index.html', ''], group: '기타' },
     { href: 'english-directory.html', label: '학습사이트', tone: 'dir', pages: ['english-directory.html'], group: '기타', mobileOnly: true },
     { href: 'dashboard.html', label: '대시보드', tone: 'dash', pages: ['dashboard.html', 'word-ranking.html'], group: '기타', mobileOnly: true },
     { href: 'free-books.html', label: '무료 영어 원서', tone: 'books', pages: ['free-books.html'], group: '기타' }
@@ -426,12 +431,6 @@
             '<span class="site-title-en">News English Lab</span>' +
           '</a>' +
         '</div>' +
-        '<button type="button" class="site-masthead-mobile-toggle" aria-expanded="false" aria-controls="site-masthead-nav" aria-label="메뉴">' +
-          '<span></span><span></span><span></span>' +
-        '</button>' +
-        '<div class="site-masthead-nav-wrap" id="site-masthead-nav">' +
-          '<ul class="navbar-nav site-primary-nav">' + buildNavHtml(base, page) + '</ul>' +
-        '</div>' +
         '<div class="site-masthead-search">' +
           '<form class="site-search-form" id="site-search-form" role="search">' +
             '<label for="site-search-input" class="visually-hidden">단어 검색</label>' +
@@ -439,6 +438,17 @@
             '<button class="site-search-submit" type="submit" aria-label="검색">검색</button>' +
           '</form>' +
           '<ul class="site-search-results" id="site-search-results" hidden></ul>' +
+        '</div>' +
+        '<button type="button" class="site-masthead-mobile-toggle" aria-expanded="false" aria-controls="site-masthead-nav" aria-label="메뉴">' +
+          '<span></span><span></span><span></span>' +
+        '</button>' +
+      '</div>' +
+      '<div class="site-masthead-menu" aria-label="섹션 목차">' +
+        '<div class="site-masthead-menu-inner">' +
+          '<span class="site-masthead-menu-label">메뉴</span>' +
+          '<div class="site-masthead-nav-wrap" id="site-masthead-nav">' +
+            '<ul class="navbar-nav site-primary-nav">' + buildNavHtml(base, page) + '</ul>' +
+          '</div>' +
         '</div>' +
       '</div>'
     );
