@@ -9,33 +9,8 @@
   padding-top: 22px;
 }
 
-.rd-board-footer-head {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 12px;
-  margin-bottom: 6px;
-}
-
-.rd-board-footer-title {
-  margin: 0;
-  font-family: var(--font-serif, "Noto Serif KR", serif);
-  font-size: 22px;
-  font-weight: 900;
-  letter-spacing: -0.03em;
-  color: #16181D;
-}
-
-.rd-board-footer-home {
-  font-size: 13px;
-  font-weight: 600;
-  color: #B23A0B;
-  white-space: nowrap;
-  text-decoration: none;
-}
-
-.rd-board-footer-home:hover {
-  text-decoration: underline;
+.rd-board-footer-filters {
+  margin: 0 0 10px;
 }
 
 .rd-board-footer-meta {

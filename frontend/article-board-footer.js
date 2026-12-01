@@ -7,7 +7,7 @@
 
   if (global.ArticleBoardFooter) return;
 
-  var ASSET_VER = '20261201board1';
+  var ASSET_VER = '20261201board2';
   var PAGE_SIZE = 35;
   var FEATURED_WOTD = 'smolder';
 
@@ -104,6 +104,22 @@
 
   function padNum(n) {
     return n < 10 ? '0' + n : String(n);
+  }
+  function formatCount(n) {
+    if (n === '' || n == null) return '—';
+    var num = Number(n);
+    if (!Number.isFinite(num)) return '—';
+    return num.toLocaleString('ko-KR');
+  }
+  function formatDate(d) {
+    if (!d) return '—';
+    var s = String(d);
+    if (/^\d{1,2}\.\d{1,2}$/.test(s)) return s;
+    var dt = new Date(s);
+    if (!isNaN(dt.getTime())) {
+      return (dt.getMonth() + 1) + '.' + dt.getDate();
+    }
+    return s;
   }
 
   function detectBoardKey(explicit) {
@@ -204,6 +220,14 @@
     return '/#' + hash;
   }
 
+  function panelCats(panelId, items) {
+    var cfg = (global.HOME_BOARD_DATA && global.HOME_BOARD_DATA[panelId]) || {};
+    var cats = cfg.cats || [];
+    var used = {};
+    items.forEach(function (item) { used[String(item.cat || '')] = true; });
+    return cats.filter(function (c) { return used[c]; });
+  }
+
   function render(host, panelId, cat, items, currentKey, page) {
     var filtered = items.filter(function (item) {
       return cat === 'all' || String(item.cat || '') === cat;
@@ -218,6 +242,17 @@
     var start = (page - 1) * PAGE_SIZE;
     var slice = filtered.slice(start, start + PAGE_SIZE);
     var title = cat && cat !== 'all' ? cat : ((global.HOME_BOARD_DATA[panelId] || {}).title || '목록');
+    var cats = panelCats(panelId, items);
+
+    var chips =
+      '<div class="htb-filters rd-board-footer-filters" aria-label="목록 분류">' +
+      '<button type="button" class="htb-filter-chip htb-filter-chip--home" data-action="home">홈</button>';
+    cats.forEach(function (c) {
+      chips +=
+        '<button type="button" class="htb-filter-chip' + (cat === c ? ' is-active' : '') +
+        '" data-cat="' + esc(c) + '">' + esc(c) + '</button>';
+    });
+    chips += '</div>';
 
     var rows = '';
     if (!slice.length) {
@@ -246,9 +281,9 @@
             (isCurrent ? ' <em class="htb-today-tag">읽는 중</em>' : '') +
           '</span>' +
           '<span class="col-cat"><span class="htb-cat">' + esc(item.cat) + '</span></span>' +
-          '<span class="col-date">—</span>' +
-          '<span class="col-views">—</span>' +
-          '<span class="col-likes">—</span>' +
+          '<span class="col-date">' + formatDate(item.date) + '</span>' +
+          '<span class="col-views">' + formatCount(item.views) + '</span>' +
+          '<span class="col-likes">' + formatCount(item.likes) + '</span>' +
           '</a>';
       });
     }
@@ -268,10 +303,7 @@
 
     host.innerHTML =
       '<section class="rd-board-footer" aria-label="' + esc(title) + ' 목록">' +
-        '<div class="rd-board-footer-head">' +
-          '<h2 class="rd-board-footer-title">' + esc(title) + ' 목록</h2>' +
-          '<a class="rd-board-footer-home" href="' + esc(homeHash(panelId, cat)) + '">홈에서 보기</a>' +
-        '</div>' +
+        chips +
         '<p class="rd-board-footer-meta">' + esc(title) + ' · ' + total + '건 · ' + page + '/' + pages + '페이지</p>' +
         '<div class="htb-board rd-board-footer-board">' +
           '<div class="htb-head" role="row">' +
@@ -286,6 +318,20 @@
         '</div>' +
         pager +
       '</section>';
+
+    var filtersEl = host.querySelector('.rd-board-footer-filters');
+    if (filtersEl) {
+      filtersEl.addEventListener('click', function (e) {
+        var chip = e.target.closest('.htb-filter-chip');
+        if (!chip) return;
+        if (chip.getAttribute('data-action') === 'home') {
+          location.href = homeHash(panelId, cat);
+          return;
+        }
+        var nextCat = chip.getAttribute('data-cat') || cat;
+        render(host, panelId, nextCat, items, currentKey, 1);
+      });
+    }
 
     var pagerEl = host.querySelector('.htb-pager');
     if (pagerEl) {
