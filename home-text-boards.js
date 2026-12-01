@@ -81,7 +81,6 @@
       /* 메뉴와 중복되는 패널 제목·전체 보기 제거 — 필터·목록만 */
       '<div class="htb-toolbar">' +
       '<div class="htb-filters" data-role="filters" aria-label="분류 필터"></div>' +
-      '<div class="htb-search"><input type="search" data-role="search" placeholder="제목 검색" autocomplete="off"></div>' +
       '<div class="htb-meta" data-role="meta"></div>' +
       '</div>' +
       '<div class="htb-board">' +
@@ -122,7 +121,6 @@
     var cats = cfg.cats || [];
     var boardId = root.getAttribute('data-board') || '';
     var filtersEl = root.querySelector('[data-role="filters"]');
-    var searchEl = root.querySelector('[data-role="search"]');
     var metaEl = root.querySelector('[data-role="meta"]');
     var headEl = root.querySelector('[data-role="head"]');
     var listEl = root.querySelector('[data-role="list"]');
@@ -130,7 +128,6 @@
     var page = 1;
     /* 단어장 패널 기본: 오늘의 단어 분류 */
     var filterCat = boardId === 'vocabbuild' ? '오늘의 단어' : 'all';
-    var filterQuery = '';
     var sortKey = boardId === 'vocabbuild' ? 'title' : 'cat';
     var sortDir = 'asc';
 
@@ -164,10 +161,8 @@
     }
 
     function getFilteredSorted() {
-      var q = filterQuery.trim().toLowerCase();
       var list = items.filter(function (item) {
         if (filterCat !== 'all' && item.cat !== filterCat) return false;
-        if (q && String(item.title).toLowerCase().indexOf(q) === -1) return false;
         return true;
       });
       list.sort(function (a, b) {
@@ -239,8 +234,7 @@
       listEl.innerHTML = html;
 
       var filterNote = filterCat === 'all' ? '전체' : filterCat;
-      var searchNote = filterQuery.trim() ? ' · "' + filterQuery.trim() + '" 검색' : '';
-      metaEl.textContent = filterNote + searchNote + ' · ' + total + '건 · ' + page + '/' + pages + '페이지';
+      metaEl.textContent = filterNote + ' · ' + total + '건 · ' + page + '/' + pages + '페이지';
 
       if (pages <= 1) {
         pagerEl.hidden = true;
@@ -267,15 +261,6 @@
         c.classList.toggle('is-active', c === chip);
       });
       render(1);
-    });
-
-    var searchTimer = null;
-    searchEl.addEventListener('input', function () {
-      clearTimeout(searchTimer);
-      searchTimer = setTimeout(function () {
-        filterQuery = searchEl.value || '';
-        render(1);
-      }, 180);
     });
 
     headEl.addEventListener('click', function (e) {

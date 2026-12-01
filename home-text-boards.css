@@ -94,28 +94,6 @@
   border-color: #B23A0B;
   color: #fff;
 }
-.htb-search {
-  display: flex;
-  gap: 6px;
-  align-items: center;
-  flex: 1 1 180px;
-  max-width: 280px;
-  margin-left: auto;
-}
-.htb-search input {
-  width: 100%;
-  border: 1px solid #D9D3C6;
-  border-radius: 8px;
-  padding: 8px 10px;
-  font: inherit;
-  font-size: 13px;
-  color: #16181D;
-  background: #fff;
-}
-.htb-search input:focus {
-  outline: 2px solid rgba(178, 58, 11, 0.25);
-  border-color: #B23A0B;
-}
 .htb-meta {
   width: 100%;
   font-size: 12px;
@@ -292,11 +270,6 @@
   .htb-toolbar {
     margin: 0 0 8px;
     gap: 8px;
-  }
-  .htb-search {
-    flex: 1 1 100%;
-    max-width: none;
-    margin-left: 0;
   }
   .htb-meta {
     font-size: 11px;
