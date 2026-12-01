@@ -64,8 +64,9 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600&family=Noto+Serif+KR:wght@600;700;900&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="redesign-tokens.css?v=20261019rd">
-    <link rel="stylesheet" href="site-masthead.css?v=20261109bw1">
-    <link rel="stylesheet" href="redesign-home.css?v=20261114phraseThumb1">
+    <link rel="stylesheet" href="site-masthead.css?v=20261201blog2">
+    <link rel="stylesheet" href="redesign-home.css?v=20261201blog2">
+    <link rel="stylesheet" href="home-text-boards.css?v=20261201blog2">
     <link rel="stylesheet" href="word-meaning-quiz.css?v=20261106wmq7">
     <link rel="stylesheet" href="title-text-sharp.css?v=20260818i">
     
@@ -74,7 +75,7 @@
     
     <style>
         /* 홈 리디자인 — 레거시 preview / 파란 네비 오버라이드 제거 */
-        body.rd-home { background: var(--page-bg, #F6F3EC); }
+        body.rd-home { background: #FFFFFF; }
         /* CSS 도착 전 구형 마크업·미스타일 깜빡임 방지 */
         html.rd-home-pending body.rd-home .rd-wrap {
           visibility: hidden;
@@ -198,10 +199,11 @@
     <div id="yt-billboard-slot" class="yt-billboard-slot" aria-hidden="true"></div>
 
     <div class="rd-wrap" id="rd-home">
+      <h1 class="visually-hidden">시사영단어</h1>
       <div class="rd-datebar">
         <div class="rd-datebar-inner">
           <span id="rd-date-label">오늘의 학습</span>
-          <span>WSJ · Economist · CNN · Korea Herald · Korea Times 기사로 배우는 영어</span>
+          <span>메뉴에서 게시판을 고르고 · 필터 · 검색 · 페이지로 읽기</span>
         </div>
       </div>
 
@@ -211,323 +213,9 @@
         </article>
       </section>
 
-      <!-- GA: YouTube·퀴즈 재방문이 강함 → 경로/퀴즈를 먼저, 오늘의 단어는 하단 -->
-      <section class="rd-paths" aria-label="학습 경로">
-        <div class="rd-paths-inner">
-          <div class="rd-path-card" id="rd-path-01">
-            <a class="rd-path-head" href="news-voca-list.html">
-              <span class="rd-path-num">01</span>
-              <h2>시사 영단어</h2>
-            </a>
-            <p>실제 영문 기사에서 뽑은 시사 어휘를 주제별로 읽습니다.</p>
-            <div class="rd-chips">
-              <a class="rd-chip" href="news-voca-list.html">국제</a>
-              <a class="rd-chip" href="korea-news-list.html">한국</a>
-              <a class="rd-chip" href="defense-news-list.html">국방</a>
-              <a class="rd-chip" href="economy-news-list.html">경제</a>
-              <a class="rd-chip" href="travel-news-list.html">여행</a>
-              <a class="rd-chip" href="sports-news-list.html">스포츠</a>
-              <a class="rd-chip" href="us-news-list.html">미국</a>
-              <a class="rd-chip" href="industry-news-list.html">산업</a>
-              <a class="rd-chip" href="culture-voca-list.html">컬쳐</a>
-              <a class="rd-chip" href="health-news-list.html">건강</a>
-            </div>
-          </div>
-          <div class="rd-path-card" id="rd-path-02">
-            <a class="rd-path-head" href="word-of-the-day-list.html?api=prod">
-              <span class="rd-path-num">02</span>
-              <h2>단어 다지기</h2>
-            </a>
-            <p>비슷한 말·예문·오늘의 단어로 어휘를 확실히 내 것으로 만듭니다.</p>
-            <div class="rd-chips">
-              <a class="rd-chip" href="word-of-the-day-list.html?api=prod">단어장</a>
-              <a class="rd-chip" href="english-synonym-list.html">연관단어</a>
-              <a class="rd-chip" href="one-sentence.html">문장</a>
-            </div>
-          </div>
-          <div class="rd-path-card" id="rd-path-03">
-            <a class="rd-path-head" href="popular-voca-list.html">
-              <span class="rd-path-num">03</span>
-              <h2>표현 익히기</h2>
-            </a>
-            <p>일상과 토론에서 바로 쓰는 영어 표현을 상황별로 익힙니다.</p>
-            <div class="rd-chips">
-              <a class="rd-chip" href="popular-voca-list.html">이럴 땐 영어로?</a>
-              <a class="rd-chip" href="daily-english.html">생활 영어 한 줄</a>
-              <a class="rd-chip" href="english-writing.html">영작</a>
-              <a class="rd-chip" href="situational-english-list.html">상황</a>
-              <a class="rd-chip" href="pros-cons-list.html">Pros &amp; Cons</a>
-              <a class="rd-chip" href="photo-english-list.html">포토</a>
-            </div>
-          </div>
-          <div class="rd-path-card" id="rd-path-04">
-            <a class="rd-path-head" href="exam-words.html">
-              <span class="rd-path-num">04</span>
-              <h2>수험 영단어</h2>
-            </a>
-            <p>초·중·고 기본 어휘를 10문제씩 풀어 100점으로 확인합니다.</p>
-            <div class="rd-chips">
-              <a class="rd-chip" href="exam-words.html#elem">초등</a>
-              <a class="rd-chip" href="exam-words.html#middle">중등</a>
-              <a class="rd-chip" href="exam-words.html#high">고등</a>
-              <a class="rd-chip" href="exam-words.html#all">랜덤</a>
-            </div>
-          </div>
-          <div class="rd-path-card" id="rd-path-05">
-            <a class="rd-path-head" href="vocabulary-quiz-list.html">
-              <span class="rd-path-num">05</span>
-              <h2>시사 어휘 퀴즈</h2>
-            </a>
-            <p>시사 어휘를 입력·채점하며 복습합니다. 유사·대체 표현도 정답으로 인정합니다.</p>
-            <div class="rd-chips">
-              <a class="rd-chip" href="vocabulary-quiz-list.html">시사 어휘 퀴즈</a>
-            </div>
-          </div>
-          <div class="rd-path-card" id="rd-path-06">
-            <a class="rd-path-head" href="home-glossary.html">
-              <span class="rd-path-num">06</span>
-              <h2>단어 한눈에 보기</h2>
-            </a>
-            <p>홈페이지에 쓰인 영어 단어를 A부터 Z까지 모아 한눈에 살펴봅니다.</p>
-            <div class="rd-chips">
-              <a class="rd-chip" href="home-glossary.html">용어집</a>
-              <a class="rd-chip" href="home-glossary.html#rd-gloss-search">검색</a>
-            </div>
-          </div>
-        </div>
-      </section>
+      <div id="boards-root" aria-live="polite"></div>
 
-      <!-- TODAY'S QUIZ 배너 제거: 05 시사 어휘 퀴즈와 중복 -->
-
-      <section class="rd-section" aria-label="최신 뉴스 어휘">
-        <div class="rd-section-head">
-          <h2>최신 뉴스 어휘</h2>
-          <a href="news-voca-list.html">전체 보기 →</a>
-        </div>
-        <div class="rd-news-cards" id="rd-news-cards"><a class="rd-news-card rd-news-card--kw" href="news-voca/vulnerability-exploit-foray-concerted-mercenary-related-words/"><div class="rd-news-kw"><p class="rd-news-kw-word">vulnerability</p><p class="rd-news-kw-sub">취약점 (명)</p></div><span class="cat">국제</span><span class="title">냉장고가 과열되고, 가짜 핵 경보가 발령되고, 60억 달러 규모의 해킹 사건이 발생했습니다. 해킹 대유행의 초기 단계에 접어든 것일까요?</span></a>
-<a class="rd-news-card rd-news-card--kw" href="health-news/disc-bulge-twinge-sedentary-correlate-undulating-related-words/"><div class="rd-news-kw"><p class="rd-news-kw-word">disc bulge</p><p class="rd-news-kw-sub">디스크 돌출</p></div><span class="cat">건강</span><span class="title">허리 통증의 원인은 무엇일까요? 스트레스부터 바른 자세까지, 의외의 유발 요인과 해결 방법은 무엇일까요?</span></a>
-<a class="rd-news-card rd-news-card--kw" href="industry-news/scarcity-value-play-into-the-hands-of-shakeout-roadblocks-ratchet-down-related-words/"><div class="rd-news-kw"><p class="rd-news-kw-word">scarcity value</p><p class="rd-news-kw-sub">희소 가치</p></div><span class="cat">산업</span><span class="title">데이터센터 반발이 빅테크 기업에 유리하게 작용할 수 있는 이유는 무엇일까요?</span></a>
-<a class="rd-news-card rd-news-card--kw" href="industry-news/thermostat-hydronic-loft-heating-bill-anonymised-related-words/"><div class="rd-news-kw"><p class="rd-news-kw-word">thermostat</p><p class="rd-news-kw-sub">온도조절기 (명)</p></div><span class="cat">산업</span><span class="title">인공지능이 정말 난방비를 절약해 줄 수 있을까요?</span></a></div>
-        <div class="rd-news-list" id="rd-news-list"><a href="industry-news/shakeout-down-the-road-credit-fierce-related-words/"><span class="cat">산업</span><span class="title">데이터센터 건설에 대한 반발이 유리하게 작용할 수 있는 이유는?</span></a>
-<a href="economy-news/for-the-long-haul-build-underappreciated-related-words/"><span class="cat">경제</span><span class="title">잦은 이직은 현명한 선택일까?</span></a>
-<a href="economy-news/covenant-sovereign-debt-demographics-statutory-rite-related-words/"><span class="cat">경제</span><span class="title">유럽의 연금 사회계약이 흔들리며 퍼지는 공포와 분노</span></a>
-<a href="defense-news/folly-capricious-malign-egregious-hobble-related-words/"><span class="cat">국방</span><span class="title">유럽은 미국 위성 의존에서 벗어나야 한다</span></a>
-<a href="korea-news/fictional-incorporate-petition-petitioner-portrayal-related-words/"><span class="cat">한국</span><span class="title">닥터 X 방영 중단 요구</span></a>
-<a href="korea-news/gangnam-arson-suspect-patent-fraud-koreaherald/"><span class="cat">한국</span><span class="title">강남 방화 용의자 특허 사기 주장</span></a></div>
-      </section>
-
-      <section class="rd-section" aria-label="이럴 땐 영어로">
-        <div class="rd-section-head">
-          <h2>이럴 땐 영어로?</h2>
-          <a href="popular-voca-list.html">전체 보기 →</a>
-        </div>
-        <div class="rd-phrase-grid" id="rd-phrase-grid"><a class="rd-phrase-card rd-phrase-card--thumb" href="popular-voca/dont-fall-for-it/"><span class="rd-phrase-card-img"><img src="/resources/dont_fall_for_it.jpg" alt="Don't Fall For It" loading="lazy" decoding="async" onerror="this.onerror=null;this.closest('.rd-phrase-card-img').classList.add('is-empty');this.remove();"></span><span class="ko">속지 마세요</span><span class="en">Don't Fall For It</span></a>
-<a class="rd-phrase-card rd-phrase-card--thumb" href="popular-voca/true-colours/"><span class="rd-phrase-card-img"><img src="/resources/true_colours.jpg" alt="True Colours" loading="lazy" decoding="async" onerror="this.onerror=null;this.closest('.rd-phrase-card-img').classList.add('is-empty');this.remove();"></span><span class="ko">본색을 드러내다</span><span class="en">True Colours</span></a>
-<a class="rd-phrase-card rd-phrase-card--thumb" href="popular-voca/blurt-out/"><span class="rd-phrase-card-img"><img src="/resources/blurt_out.jpg" alt="Blurt Out" loading="lazy" decoding="async" onerror="this.onerror=null;this.closest('.rd-phrase-card-img').classList.add('is-empty');this.remove();"></span><span class="ko">무심코 말하다</span><span class="en">Blurt Out</span></a>
-<a class="rd-phrase-card rd-phrase-card--thumb" href="popular-voca/haste-makes-waste/"><span class="rd-phrase-card-img"><img src="/resources/haste_makes_waste.jpg" alt="Haste Makes Waste" loading="lazy" decoding="async" onerror="this.onerror=null;this.closest('.rd-phrase-card-img').classList.add('is-empty');this.remove();"></span><span class="ko">급할수록 돌아가세요</span><span class="en">Haste Makes Waste</span></a>
-<a class="rd-phrase-card rd-phrase-card--thumb" href="popular-voca/crocodile-tears/"><span class="rd-phrase-card-img"><img src="/resources/crocodile_tears.jpg" alt="Crocodile Tears" loading="lazy" decoding="async" onerror="this.onerror=null;this.closest('.rd-phrase-card-img').classList.add('is-empty');this.remove();"></span><span class="ko">가식적인 눈물을 흘리다</span><span class="en">Crocodile Tears</span></a></div>
-      </section>
-
-      <section class="rd-section" aria-label="생활 영어 한 줄">
-        <div class="rd-section-head">
-          <h2>생활 영어 한 줄</h2>
-          <a href="daily-english.html">전체 보기 →</a>
-        </div>
-        <div class="rd-phrase-grid" id="rd-daily-grid">
-          <a class="rd-phrase-card" href="daily-english.html?q=Easier%20said%20than%20done."><span class="ko">말이 쉽지</span><span class="en">Easier said than done.</span></a>
-          <a class="rd-phrase-card" href="daily-english.html?q=That%27s%20what%20I%27m%20saying!"><span class="ko">내 말이 그 말이야</span><span class="en">That's what I'm saying!</span></a>
-          <a class="rd-phrase-card" href="daily-english.html?q=I%20knew%20it."><span class="ko">그럴 줄 알았어</span><span class="en">I knew it.</span></a>
-          <a class="rd-phrase-card" href="daily-english.html?q=Don%27t%20push%20yourself%20too%20hard."><span class="ko">너무 무리하지 마</span><span class="en">Don't push yourself too hard.</span></a>
-          <a class="rd-phrase-card" href="daily-english.html?q=You%27re%20welcome."><span class="ko">별말씀을요</span><span class="en">You're welcome. / Don't mention it.</span></a>
-        </div>
-      </section>
-
-      <section class="rd-section" id="rd-wmq" aria-label="영단어 복습 퀴즈">
-        <div class="rd-section-head">
-          <h2>영단어 복습 퀴즈</h2>
-          <a href="word-meaning-quiz.html?level=all&amp;autostart=1">퀴즈 열기 →</a>
-        </div>
-        <p class="rd-wmq-desc">영어 단어를 보고 알맞은 뜻을 골라 보세요.</p>
-        <div class="rd-wmq-levels" id="rd-wmq-levels" role="group" aria-label="레벨 선택" hidden></div>
-        <div class="rd-wmq-actions">
-          <a class="rd-wmq-start" id="rd-wmq-start" href="word-meaning-quiz.html?level=all&amp;autostart=1">퀴즈 시작</a>
-        </div>
-      </section>
-
-      <section class="rd-section rd-reading" aria-label="천천히 읽을거리">
-        <div class="rd-section-head">
-          <h2>천천히 읽을거리</h2>
-        </div>
-        <div class="rd-reading-grid">
-          <div class="rd-reading-col" id="rd-read-opinions"><a class="col-link" href="english-opinions-list.html">오피니언 →</a>
-<a class="item" href="english-opinions/uniquely-related-words/">셀카 세대는 베이비부머 세대가 저지른 실수다</a>
-<a class="item" href="english-opinions/low-key-related-words/">친구들이 모두 칠순(70세)이 될 때</a></div>
-          <div class="rd-reading-col" id="rd-read-culture"><a class="col-link" href="culture-voca-list.html">컬쳐 →</a>
-<a class="item" href="culture-voca/postapocalyptic-dabble-bona-fide-looming-unanimous-related-words/">M. 존 해리슨, 부커상을 수상한 최초의 SF 작가가 되다</a>
-<a class="item" href="culture-voca/chunky-padded-showerproof-breathable-water-repellant-related-words/">가을,겨울을 위한 최고의 여성 코트 47종</a></div>
-          <div class="rd-reading-col" id="rd-read-calm"><a class="col-link" href="calm-mind-list.html">마음 다스리는 글 →</a>
-<a class="item" href="calm-mind/does-suffering-make-you-wise/">고생을 많이 하면 정말 법륜스님처럼 현명해지나요?</a>
-<a class="item" href="calm-mind/how-to-become-a-wise-adult/">지혜로운 어른이 되려면 어떻게 해야 하나요?</a></div>
-          <div class="rd-reading-col" id="rd-read-quotes"><a class="col-link" href="english-quotes-list.html">영어 명언 →</a>
-<a class="item" href="english-quotes/journey-of-a-thousand-miles/">천 리 길도 한 걸음부터: 노자가 전하는 시작의 힘</a></div>
-        </div>
-      </section>
-
-      <section class="rd-hero rd-hero--bottom" aria-label="오늘의 단어">
-        <div class="rd-hero-word" id="rd-hero-word">
-          <span class="rd-kicker">WORD OF THE DAY · 오늘의 단어</span>
-          <h1>smitten</h1>
-          <div class="rd-hero-meta"><span class="pos">adjective</span><span class="meaning">홀딱 반한, 푹 빠진</span></div>
-          <p class="rd-hero-example">He was smitten with her from the moment they met.</p>
-          <div class="rd-hero-actions">
-            <a class="rd-btn rd-btn-solid" href="word-of-the-day/smitten/">단어 자세히 보기</a>
-          </div>
-        </div>
-        <a class="rd-hero-media" id="rd-hero-media" aria-label="오늘의 단어 자세히 보기" href="word-of-the-day/smitten/">
-          <div class="rd-hero-media-img">
-            <img src="/resources/smitten.jpg" alt="smitten" onerror="this.onerror=null;this.closest('.rd-hero-media-img').classList.add('is-empty');this.remove();">
-          </div>
-        </a>
-      </section>
-
-      <section class="rd-section rd-dir-preview" aria-label="학습사이트">
-        <div class="rd-section-head">
-          <h2>학습사이트</h2>
-          <a href="english-directory.html">전체 보기 →</a>
-        </div>
-        <p class="rd-dir-lead">BBC · CNN · VOA · TED 등 영어 뉴스·방송·학습 사이트를 주제별로 모았습니다.</p>
-        <div class="rd-dir-grid" id="rd-dir-grid">
-          <a class="rd-dir-item" href="https://www.bbc.com/news" target="_blank" rel="noopener noreferrer">
-            <img class="rd-dir-favicon" src="https://www.google.com/s2/favicons?domain=bbc.com&amp;sz=64" alt="" width="28" height="28" loading="lazy" decoding="async">
-            <span class="rd-dir-name">BBC News</span>
-            <span class="rd-dir-meta">News · Intermediate–Advanced</span>
-          </a>
-          <a class="rd-dir-item" href="https://www.cnn.com/" target="_blank" rel="noopener noreferrer">
-            <img class="rd-dir-favicon" src="https://www.google.com/s2/favicons?domain=cnn.com&amp;sz=64" alt="" width="28" height="28" loading="lazy" decoding="async">
-            <span class="rd-dir-name">CNN</span>
-            <span class="rd-dir-meta">News · Intermediate–Advanced</span>
-          </a>
-          <a class="rd-dir-item" href="https://learningenglish.voanews.com/" target="_blank" rel="noopener noreferrer">
-            <img class="rd-dir-favicon" src="https://www.google.com/s2/favicons?domain=learningenglish.voanews.com&amp;sz=64" alt="" width="28" height="28" loading="lazy" decoding="async">
-            <span class="rd-dir-name">VOA Learning English</span>
-            <span class="rd-dir-meta">Learning · Beginner–Intermediate</span>
-          </a>
-          <a class="rd-dir-item" href="https://www.bbc.co.uk/learningenglish" target="_blank" rel="noopener noreferrer">
-            <img class="rd-dir-favicon" src="https://www.google.com/s2/favicons?domain=bbc.co.uk&amp;sz=64" alt="" width="28" height="28" loading="lazy" decoding="async">
-            <span class="rd-dir-name">BBC Learning English</span>
-            <span class="rd-dir-meta">Learning · Beginner–Intermediate</span>
-          </a>
-          <a class="rd-dir-item" href="https://www.ted.com/talks" target="_blank" rel="noopener noreferrer">
-            <img class="rd-dir-favicon" src="https://www.google.com/s2/favicons?domain=ted.com&amp;sz=64" alt="" width="28" height="28" loading="lazy" decoding="async">
-            <span class="rd-dir-name">TED Talks</span>
-            <span class="rd-dir-meta">Talks · Intermediate–Advanced</span>
-          </a>
-          <a class="rd-dir-item" href="https://www.npr.org/" target="_blank" rel="noopener noreferrer">
-            <img class="rd-dir-favicon" src="https://www.google.com/s2/favicons?domain=npr.org&amp;sz=64" alt="" width="28" height="28" loading="lazy" decoding="async">
-            <span class="rd-dir-name">NPR</span>
-            <span class="rd-dir-meta">Radio · Intermediate</span>
-          </a>
-          <a class="rd-dir-item" href="https://breakingnewsenglish.com/" target="_blank" rel="noopener noreferrer">
-            <img class="rd-dir-favicon" src="https://www.google.com/s2/favicons?domain=breakingnewsenglish.com&amp;sz=64" alt="" width="28" height="28" loading="lazy" decoding="async">
-            <span class="rd-dir-name">Breaking News English</span>
-            <span class="rd-dir-meta">Learning · Beginner–Advanced</span>
-          </a>
-          <a class="rd-dir-item" href="https://www.reuters.com/" target="_blank" rel="noopener noreferrer">
-            <img class="rd-dir-favicon" src="https://www.google.com/s2/favicons?domain=reuters.com&amp;sz=64" alt="" width="28" height="28" loading="lazy" decoding="async">
-            <span class="rd-dir-name">Reuters</span>
-            <span class="rd-dir-meta">News · Advanced</span>
-          </a>
-        </div>
-        <div class="rd-dir-cats" aria-label="학습사이트 카테고리">
-          <a href="english-directory.html#cat-news">News</a>
-          <a href="english-directory.html#cat-business">Business</a>
-          <a href="english-directory.html#cat-tech">Tech</a>
-          <a href="english-directory.html#cat-english-learning">English Learning</a>
-          <a href="english-directory.html#cat-podcasts">Podcasts</a>
-          <a href="english-directory.html#cat-youtube-broadcasters">YouTube</a>
-        </div>
-      </section>
-
-      <section class="rd-section rd-free-books" aria-label="무료 영어 원서">
-        <div class="rd-section-head">
-          <h2>무료 영어 원서</h2>
-          <a href="free-books.html">전체 보기 →</a>
-        </div>
-        <p class="rd-free-books-lead">세계 명작을 영어 원문으로 무료로 읽어보세요.</p>
-        <ul class="rd-free-books-grid" id="rd-free-books-grid">
-          <li class="rd-free-book">
-            <a
-              class="rd-free-book-cover rd-free-book-cover--alice"
-              href="https://www.gutenberg.org/ebooks/11"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Alice's Adventures in Wonderland - 외부 사이트에서 무료로 읽기"
-            >
-              <span class="rd-free-book-cover-title">Alice's Adventures in Wonderland</span>
-              <span class="rd-free-book-cover-author">Lewis Carroll</span>
-            </a>
-          </li>
-          <li class="rd-free-book">
-            <a
-              class="rd-free-book-cover rd-free-book-cover--oz"
-              href="https://www.gutenberg.org/ebooks/55"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="The Wonderful Wizard of Oz - 외부 사이트에서 무료로 읽기"
-            >
-              <span class="rd-free-book-cover-title">The Wonderful Wizard of Oz</span>
-              <span class="rd-free-book-cover-author">L. Frank Baum</span>
-            </a>
-          </li>
-          <li class="rd-free-book">
-            <a
-              class="rd-free-book-cover rd-free-book-cover--pride"
-              href="https://www.gutenberg.org/ebooks/1342"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Pride and Prejudice - 외부 사이트에서 무료로 읽기"
-            >
-              <span class="rd-free-book-cover-title">Pride and Prejudice</span>
-              <span class="rd-free-book-cover-author">Jane Austen</span>
-            </a>
-          </li>
-          <li class="rd-free-book">
-            <a
-              class="rd-free-book-cover rd-free-book-cover--frank"
-              href="https://www.gutenberg.org/ebooks/84"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Frankenstein - 외부 사이트에서 무료로 읽기"
-            >
-              <span class="rd-free-book-cover-title">Frankenstein</span>
-              <span class="rd-free-book-cover-author">Mary Shelley</span>
-            </a>
-          </li>
-        </ul>
-        <p class="rd-free-books-note">
-          이 페이지는 무료 영어 원서를 소개하는 페이지입니다. 표지를 클릭하면 외부 사이트인 Project Gutenberg로 이동합니다. 도서 콘텐츠는 해당 사이트에서 제공하며, 본 사이트는 Project Gutenberg의 가이드라인을 준수하여 링크를 제공합니다. 저작권 침해의 소지가 있을 경우 수정 및 삭제하겠습니다.
-        </p>
-      </section>
-
-      <section class="rd-section rd-dash-preview" aria-label="학습 대시보드">
-        <div class="rd-section-head">
-          <h2>대시보드</h2>
-          <a href="dashboard.html">통계 보기 →</a>
-        </div>
-        <div class="rd-dash-cards">
-          <a class="rd-dash-card" href="dashboard.html">
-            <span class="rd-dash-card-title">댓글 랭킹</span>
-          </a>
-          <a class="rd-dash-card" href="dashboard.html">
-            <span class="rd-dash-card-title">다운로드 랭킹</span>
-          </a>
-          <a class="rd-dash-card" href="dashboard.html">
-            <span class="rd-dash-card-title">검색어 랭킹</span>
-          </a>
-        </div>
-      </section>
-
-      <!-- 검색 API용 빈 앵커만 유지 — 구형 preview-list HTML 제거(FOUC 방지) -->
+      <!-- 검색 API용 빈 앵커만 유지 -->
       <section id="home-previews" hidden aria-hidden="true">
         <div id="wordofday-preview-list"></div>
         <div id="news-voca-preview-list"></div>
@@ -558,15 +246,14 @@
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="viewpost-seo.js?v=20261111date1"></script>
-    <link rel="stylesheet" href="site-footer.css?v=20261112dark1">
+    <link rel="stylesheet" href="site-footer.css?v=20261112dark2">
     <script src="nav-home-menu.js?v=20261112footer1"></script>
-    <script src="site-masthead.js?v=20261111vocaborder1"></script>
-    <script src="site-footer.js?v=20261112dark1"></script>
-    <script src="home-board-preview.js?v=20261111search1"></script>
-    <script src="english-directory.js?v=20261108home1"></script>
-    <script src="home-redesign.js?v=20261114phraseThumb2"></script>
+    <script src="site-masthead.js?v=20261201blog2"></script>
+    <script src="site-footer.js?v=20261112dark2"></script>
+    <script src="home-board-preview.js?v=20261201blog2"></script>
+    <script src="home-board-data.js?v=20261201blog2"></script>
+    <script src="home-text-boards.js?v=20261201blog2"></script>
     <script src="page30-api-config.js?v=20260721"></script>
-    <script src="word-meaning-quiz.js?v=20261108wmq1"></script>
     <script>
       (function () {
         var done = false;

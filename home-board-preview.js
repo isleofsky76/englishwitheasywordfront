@@ -193,8 +193,9 @@
       { path: '/us-news', page: 'us-news.html', postPath: 'us-news', label: '미국뉴스' },
       { path: '/retail-news', page: 'retail-news.html', postPath: 'retail-news', label: '유통뉴스' },
       { path: '/ukraine-news', page: 'ukraine-news.html', postPath: 'ukraine-news', label: '우크라이나/러시아' },
-      /* 빈 보드 숨김 — 요청 시 복원: weather/literature/health/politics/ai/incident */
+      /* 빈 보드 숨김 — 요청 시 복원: weather/literature/politics/ai/incident */
       { path: '/industry-news', page: 'industry-news.html', postPath: 'industry-news', label: '산업뉴스' },
+      { path: '/health-news', page: 'health-news.html', postPath: 'health-news', label: '건강뉴스' },
       { path: '/korea-news', page: 'korea-news.html', postPath: 'korea-news', label: '한국뉴스' },
       { path: '/vocabulary-quiz', page: 'vocabulary-quiz.html', label: '퀴즈' },
       { path: '/vocabulary', page: 'english-synonym.html', postPath: 'english-synonym', label: '연관단어' },

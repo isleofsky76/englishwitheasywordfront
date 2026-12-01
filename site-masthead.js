@@ -4,7 +4,7 @@
  * nav-home-menu.js 가 로드함
  */
 (function () {
-    var VERSION = '20261201blog1';
+    var VERSION = '20261201blog2';
 
   /**
    * SEO 글 경로(/board/slug/)에서도 깨지지 않게 루트 절대경로로 통일.
@@ -941,6 +941,157 @@
     placeUtilityBars();
   }
 
+  /** 홈에서만 메뉴 → 텍스트 목록 패널 전환 (미리보기와 동일 UX) */
+  function bindHomePanelNav() {
+    if (!document.body.classList.contains('rd-home')) return;
+    if (document.body.classList.contains('fb-page')) return;
+    var nav = document.getElementById('navbar');
+    if (!nav || nav.getAttribute('data-htb-bound') === '1') return;
+    nav.setAttribute('data-htb-bound', '1');
+
+    var PANEL_BY_PATH = {
+      '': 'home',
+      'index.html': 'home',
+      'news-voca-list.html': 'newsvoc',
+      'news-voca.html': 'newsvoc',
+      'korea-news-list.html': 'newsvoc',
+      'korea-news.html': 'newsvoc',
+      'defense-news-list.html': 'newsvoc',
+      'defense-news.html': 'newsvoc',
+      'economy-news-list.html': 'newsvoc',
+      'economy-news.html': 'newsvoc',
+      'travel-news-list.html': 'newsvoc',
+      'travel-news.html': 'newsvoc',
+      'sports-news-list.html': 'newsvoc',
+      'sports-news.html': 'newsvoc',
+      'us-news-list.html': 'newsvoc',
+      'us-news.html': 'newsvoc',
+      'industry-news-list.html': 'newsvoc',
+      'industry-news.html': 'newsvoc',
+      'culture-voca-list.html': 'newsvoc',
+      'culture-voca.html': 'newsvoc',
+      'health-news-list.html': 'newsvoc',
+      'health-news.html': 'newsvoc',
+      'word-of-the-day-list.html': 'vocabbuild',
+      'word-of-the-day.html': 'vocabbuild',
+      'english-synonym-list.html': 'vocabbuild',
+      'english-synonym.html': 'vocabbuild',
+      'one-sentence.html': 'vocabbuild',
+      'popular-voca-list.html': 'phrase',
+      'popular-voca.html': 'phrase',
+      'daily-english.html': 'phrase',
+      'english-writing.html': 'phrase',
+      'situational-english-list.html': 'phrase',
+      'situational-english.html': 'phrase',
+      'pros-cons-list.html': 'phrase',
+      'pros-cons.html': 'phrase',
+      'photo-english-list.html': 'phrase',
+      'photo-english.html': 'phrase',
+      'exam-words.html': 'exam',
+      'vocabulary-quiz-list.html': 'quiz',
+      'vocabulary-quiz.html': 'quiz',
+      'home-glossary.html': 'glossary',
+      'english-opinions-list.html': 'read',
+      'english-opinions.html': 'read',
+      'calm-mind-list.html': 'read',
+      'calm-mind.html': 'read',
+      'english-quotes-list.html': 'read',
+      'english-quotes.html': 'read',
+      'shorts-bg-image-list.html': 'read',
+      'shorts-bg-image.html': 'read'
+    };
+
+    var CAT_BY_PATH = {
+      'news-voca-list.html': '국제',
+      'news-voca.html': '국제',
+      'korea-news-list.html': '한국',
+      'korea-news.html': '한국',
+      'defense-news-list.html': '국방',
+      'defense-news.html': '국방',
+      'economy-news-list.html': '경제',
+      'economy-news.html': '경제',
+      'travel-news-list.html': '여행',
+      'travel-news.html': '여행',
+      'sports-news-list.html': '스포츠',
+      'sports-news.html': '스포츠',
+      'us-news-list.html': '미국',
+      'us-news.html': '미국',
+      'industry-news-list.html': '산업',
+      'industry-news.html': '산업',
+      'culture-voca-list.html': '컬쳐',
+      'culture-voca.html': '컬쳐',
+      'health-news-list.html': '건강',
+      'health-news.html': '건강',
+      'word-of-the-day-list.html': '단어장',
+      'word-of-the-day.html': '단어장',
+      'english-synonym-list.html': '연관단어',
+      'english-synonym.html': '연관단어',
+      'one-sentence.html': '문장',
+      'popular-voca-list.html': '이럴 땐 영어로?',
+      'popular-voca.html': '이럴 땐 영어로?',
+      'daily-english.html': '생활 영어 한 줄',
+      'english-writing.html': '영작',
+      'situational-english-list.html': '상황',
+      'situational-english.html': '상황',
+      'pros-cons-list.html': 'Pros & Cons',
+      'pros-cons.html': 'Pros & Cons',
+      'photo-english-list.html': '포토',
+      'photo-english.html': '포토',
+      'exam-words.html': null,
+      'vocabulary-quiz-list.html': '시사 어휘 퀴즈',
+      'vocabulary-quiz.html': '시사 어휘 퀴즈',
+      'english-opinions-list.html': '오피니언',
+      'english-opinions.html': '오피니언',
+      'calm-mind-list.html': '마음글',
+      'calm-mind.html': '마음글',
+      'english-quotes-list.html': '영어 명언',
+      'english-quotes.html': '영어 명언',
+      'shorts-bg-image-list.html': '신문읽는 이미지',
+      'shorts-bg-image.html': '신문읽는 이미지'
+    };
+
+    function pathKeyFromHref(href) {
+      var h = String(href || '').trim();
+      if (!h || h.charAt(0) === '#') return '';
+      try {
+        var u = new URL(h, window.location.origin);
+        h = u.pathname || '';
+      } catch (err) { /* keep */ }
+      h = h.replace(/^\//, '').replace(/\/$/, '');
+      if (!h || h === 'index.html') return 'index.html';
+      if (!/\.html$/i.test(h)) h += '.html';
+      /* strip query from list pages that include ?api=prod */
+      h = h.split('?')[0];
+      return h;
+    }
+
+    nav.addEventListener('click', function (e) {
+      var a = e.target.closest('a.nav-link');
+      if (!a) return;
+      var key = pathKeyFromHref(a.getAttribute('href'));
+      var panel = PANEL_BY_PATH[key];
+      if (!panel) return;
+      if (!window.HomeTextBoards || typeof window.HomeTextBoards.showPanel !== 'function') {
+        return;
+      }
+      e.preventDefault();
+      var cat = CAT_BY_PATH[key];
+      /* 상위 메뉴(시사 영단어 등)는 전체, 하위 칩만 분류 필터 */
+      var isTopLevel = a.closest('.nav-sub') == null &&
+        (key === 'news-voca-list.html' ||
+         key === 'word-of-the-day-list.html' ||
+         key === 'popular-voca-list.html' ||
+         key === 'vocabulary-quiz-list.html' ||
+         key === 'exam-words.html' ||
+         key === 'home-glossary.html' ||
+         key === 'index.html');
+      window.HomeTextBoards.showPanel(panel, isTopLevel ? null : cat);
+      /* 모바일 메뉴 닫기 */
+      document.documentElement.classList.remove('is-nav-open');
+      nav.classList.remove('is-nav-open');
+    });
+  }
+
   function mount() {
     document.documentElement.classList.add('has-site-masthead');
     var base = assetBase();
@@ -952,6 +1103,7 @@
       (document.body.classList.contains('rd-home') &&
         !document.body.classList.contains('fb-page'));
     mountNavbar(base);
+    bindHomePanelNav();
     if (!skipUtilities) {
       /* 자리부터 잡고 → 스크립트가 내용만 채움 */
       ensureUtilityShell();
