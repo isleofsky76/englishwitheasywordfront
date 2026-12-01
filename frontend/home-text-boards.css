@@ -67,15 +67,22 @@
 }
 .htb-filters {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   gap: 6px;
   align-items: center;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  max-width: 100%;
+  padding-bottom: 2px;
 }
+.htb-filters::-webkit-scrollbar { display: none; }
 .htb-filters .filter-label {
   font-size: 12px;
   font-weight: 700;
   color: #5A5F69;
   margin-right: 2px;
+  flex: 0 0 auto;
 }
 .htb-filter-chip {
   border: 1px solid #D9D3C6;
@@ -87,12 +94,19 @@
   font-weight: 600;
   padding: 6px 11px;
   cursor: pointer;
+  flex: 0 0 auto;
+  white-space: nowrap;
 }
 .htb-filter-chip:hover { border-color: #5A5F69; color: #16181D; }
 .htb-filter-chip.is-active {
   background: #B23A0B;
   border-color: #B23A0B;
   color: #fff;
+}
+.htb-filter-chip--home {
+  font-weight: 700;
+  color: #16181D;
+  border-color: #B8B2A6;
 }
 .htb-meta {
   width: 100%;

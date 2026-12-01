@@ -80,7 +80,7 @@
       '<section class="htb-panel' + (active ? ' is-active' : '') + '" id="panel-' + id + '" data-board="' + id + '" aria-label="' + esc(cfg.title) + '">' +
       /* 메뉴와 중복되는 패널 제목·전체 보기 제거 — 필터·목록만 */
       '<div class="htb-toolbar">' +
-      '<div class="htb-filters" data-role="filters" aria-label="분류 필터"></div>' +
+      '<div class="htb-filters" data-role="filters" aria-label="홈 · 섹션 배너"></div>' +
       '<div class="htb-meta" data-role="meta"></div>' +
       '</div>' +
       '<div class="htb-board">' +
@@ -154,14 +154,34 @@
     var sortKey = boardId === 'vocabbuild' ? 'title' : 'cat';
     var sortDir = 'asc';
 
+    function allChipLabel() {
+      if (boardId === 'newsvoc') return '뉴스어휘';
+      if (boardId === 'vocabbuild') return '';
+      if (boardId === 'phrase') return '표현익히기';
+      if (boardId === 'exam') return '수험영어';
+      if (boardId === 'quiz') return '퀴즈';
+      if (boardId === 'glossary') return '용어집';
+      if (boardId === 'read') return '읽을 거리';
+      if (boardId === 'etc') return '기타';
+      return '전체';
+    }
+
     function buildFilterChips() {
       var used = {};
       items.forEach(function (item) { used[normalizeCat(item.cat)] = true; });
       var list = cats.filter(function (c) { return used[c]; });
-      var html = '<span class="filter-label">분류</span>' +
-        '<button type="button" class="htb-filter-chip' + (filterCat === 'all' ? ' is-active' : '') + '" data-cat="all">전체</button>';
+      /* 홈 → 해당 패널 구성 배너만 (단어: 오늘의 단어·연관단어·문장) */
+      var html =
+        '<button type="button" class="htb-filter-chip htb-filter-chip--home" data-action="home">홈</button>';
+      var allLabel = allChipLabel();
+      if (allLabel) {
+        html +=
+          '<button type="button" class="htb-filter-chip' + (filterCat === 'all' ? ' is-active' : '') +
+          '" data-cat="all">' + esc(allLabel) + '</button>';
+      }
       list.forEach(function (c) {
-        html += '<button type="button" class="htb-filter-chip' + (filterCat === c ? ' is-active' : '') +
+        html +=
+          '<button type="button" class="htb-filter-chip' + (filterCat === c ? ' is-active' : '') +
           '" data-cat="' + esc(c) + '">' + esc(c) + '</button>';
       });
       filtersEl.innerHTML = html;
@@ -256,7 +276,7 @@
       }
       listEl.innerHTML = html;
 
-      var filterNote = filterCat === 'all' ? '전체' : filterCat;
+      var filterNote = filterCat === 'all' ? (allChipLabel() || '전체') : filterCat;
       metaEl.textContent = filterNote + ' · ' + total + '건 · ' + page + '/' + pages + '페이지';
 
       if (pages <= 1) {
@@ -279,6 +299,10 @@
     filtersEl.addEventListener('click', function (e) {
       var chip = e.target.closest('.htb-filter-chip');
       if (!chip) return;
+      if (chip.getAttribute('data-action') === 'home') {
+        showPanel('newsvoc', 'all');
+        return;
+      }
       filterCat = chip.getAttribute('data-cat') || 'all';
       filtersEl.querySelectorAll('.htb-filter-chip').forEach(function (c) {
         c.classList.toggle('is-active', c === chip);
@@ -313,8 +337,13 @@
       setFilterCat: function (cat) {
         var target = normalizeCat(cat || 'all');
         if (target === '단어장') target = '오늘의 단어';
+        /* 단어 패널에는 '전체' 칩이 없음 → 기본 오늘의 단어 */
+        if (boardId === 'vocabbuild' && (target === 'all' || !target)) {
+          target = '오늘의 단어';
+        }
         var chip = filtersEl.querySelector('.htb-filter-chip[data-cat="' + target + '"]') ||
-          filtersEl.querySelector('.htb-filter-chip[data-cat="all"]');
+          filtersEl.querySelector('.htb-filter-chip[data-cat="all"]') ||
+          filtersEl.querySelector('.htb-filter-chip[data-cat]:not([data-action])');
         if (!chip) return;
         filterCat = chip.getAttribute('data-cat') || 'all';
         filtersEl.querySelectorAll('.htb-filter-chip').forEach(function (c) {
