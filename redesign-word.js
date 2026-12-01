@@ -8,8 +8,8 @@
 (function (global) {
   'use strict';
 
-  var ASSET_VER = '20261201wotd8';
-  var BOARD_FOOTER_VER = '20261201board3';
+  var ASSET_VER = '20261201wotd9';
+  var BOARD_FOOTER_VER = '20261201board4';
   /** 사용자가 준 예문은 항상 최대 3개까지 표시 (2개로 자르지 않음) */
   var EXAMPLE_LIMIT = 6;
   var COMMENTS_VER = '20261130cmt1';

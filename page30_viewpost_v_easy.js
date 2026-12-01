@@ -552,7 +552,7 @@ function rdLoadScript(src) {
     try {
         if (!window.markViewpostReady) await rdLoadScript(base + 'viewpost-rd-ready.js?v=20261020rd24');
         if (!window.BoardListConfig) await rdLoadScript(base + 'board-list-config.js?v=20261020rd24');
-        if (!window.mountRedesignArticle) await rdLoadScript(base + 'redesign-article.js?v=20261201blog1');
+        if (!window.mountRedesignArticle) await rdLoadScript(base + 'redesign-article.js?v=20261201blog15');
     } catch (e) { console.warn(e); }
     loadPost();
 })();

@@ -596,8 +596,8 @@ function rdLoadScript(src) {
     try {
         if (!window.markViewpostReady) await rdLoadScript(base + 'viewpost-rd-ready.js?v=20261020rd30');
         if (!window.BoardListConfig) await rdLoadScript(base + 'board-list-config.js?v=20261020rd30');
-        if (!window.mountRedesignWord) await rdLoadScript(base + 'redesign-word.js?v=20261201wotd8');
-        if (!window.mountRedesignArticle) await rdLoadScript(base + 'redesign-article.js?v=20261201blog1');
+        if (!window.mountRedesignWord) await rdLoadScript(base + 'redesign-word.js?v=20261201wotd9');
+        if (!window.mountRedesignArticle) await rdLoadScript(base + 'redesign-article.js?v=20261201blog15');
     } catch (e) { console.warn(e); }
     loadPost();
 })();

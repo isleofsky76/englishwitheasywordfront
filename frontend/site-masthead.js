@@ -4,7 +4,8 @@
  * nav-home-menu.js 가 로드함
  */
 (function () {
-    var VERSION = '20261201blog8';
+    var VERSION = '20261201blog15';
+  var BOARD_FOOTER_VER = '20261201board4';
 
   /**
    * SEO 글 경로(/board/slug/)에서도 깨지지 않게 루트 절대경로로 통일.
@@ -1125,6 +1126,12 @@
       ensureScript(base + 'site-stats.js?v=' + VERSION, function () {
         ensureScript(base + 'home-board-preview.js?v=' + VERSION, function () {
           initSearch(base);
+          /* 개별 글 하단 목록표 — 모든 보드 공통 */
+          ensureScript(base + 'article-board-footer.js?v=' + BOARD_FOOTER_VER, function () {
+            if (window.ArticleBoardFooter && typeof window.ArticleBoardFooter.autoBootWithRetry === 'function') {
+              window.ArticleBoardFooter.autoBootWithRetry();
+            }
+          });
         });
       });
     });

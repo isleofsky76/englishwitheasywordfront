@@ -5,8 +5,8 @@
 (function (global) {
   'use strict';
 
-  var ASSET_VER = '20261201blog14';
-  var BOARD_FOOTER_VER = '20261201board3';
+  var ASSET_VER = '20261201blog15';
+  var BOARD_FOOTER_VER = '20261201board4';
   var QUIZ_TRACK_VER = '20261109quiz3';
   var SITE_FOOTER_VER = '20261112dark2';
   /* news-voca.js 등이 구버전 redesign을 덮어쓰지 않도록 */
@@ -2042,6 +2042,7 @@
     } catch (e) { /* ignore */ }
     /* classic: 기존 본문/헤더 유지 (카드형 redesign·chrome 모두 생략) */
     if (cfg && cfg.articleLayout === 'classic') {
+      if (container) mountArticleBoardFooter(container, options.boardKey);
       markArticleReady();
       return false;
     }
@@ -2070,6 +2071,8 @@
         markArticleReady();
         return true;
       }
+      /* header-only라도 개별 글 하단 목록은 항상 표시 */
+      if (container) mountArticleBoardFooter(container, options.boardKey);
       markArticleReady();
       return false;
     }
@@ -2086,7 +2089,10 @@
     if (ok && !related.length) {
       fetchRelatedSidebar(post, options, cfg);
     }
-    if (!ok) markArticleReady();
+    if (!ok) {
+      if (container) mountArticleBoardFooter(container, options.boardKey);
+      markArticleReady();
+    }
     return ok;
   }
 

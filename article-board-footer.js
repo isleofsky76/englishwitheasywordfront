@@ -7,7 +7,7 @@
 
   if (global.ArticleBoardFooter) return;
 
-  var ASSET_VER = '20261201board3';
+  var ASSET_VER = '20261201board4';
   var PAGE_SIZE = 35;
   var FEATURED_WOTD = 'smolder';
 
@@ -23,10 +23,21 @@
     'industry-news': ['/industry-news'],
     'culture-voca': ['/culture-voca'],
     'health-news': ['/health-news'],
+    'weather-news': ['/guestbook'],
+    'retail-news': ['/guestbook'],
+    'literature-news': ['/guestbook'],
+    'politics-news': ['/guestbook'],
+    'ai-news': ['/guestbook'],
+    'incident-news': ['/guestbook'],
+    'ukraine-news': ['/guestbook'],
+    'ranking-news': ['/guestbook'],
+    'cooking-voca': ['/guestbook'],
     'word-of-the-day': ['/wordofday'],
     'english-synonym': ['/vocabulary'],
     'one-sentence': ['/onesentence'],
     'popular-voca': ['/easy-voca'],
+    'daily-english': ['/easy-voca'],
+    'english-writing': ['/easy-voca'],
     'situational-english': ['/situational-english'],
     'pros-cons': ['/pros-cons'],
     'photo-english': ['/photo-english'],
@@ -81,6 +92,16 @@
     'industry-news': { panel: 'newsvoc', cat: '산업' },
     'culture-voca': { panel: 'newsvoc', cat: '컬쳐' },
     'health-news': { panel: 'newsvoc', cat: '건강' },
+    /* 홈 보드에 분류가 없는 뉴스도 뉴스어휘 전체 목록으로 이탈 방지 */
+    'weather-news': { panel: 'newsvoc', cat: 'all' },
+    'retail-news': { panel: 'newsvoc', cat: 'all' },
+    'literature-news': { panel: 'newsvoc', cat: 'all' },
+    'politics-news': { panel: 'newsvoc', cat: 'all' },
+    'ai-news': { panel: 'newsvoc', cat: 'all' },
+    'incident-news': { panel: 'newsvoc', cat: 'all' },
+    'ukraine-news': { panel: 'newsvoc', cat: 'all' },
+    'ranking-news': { panel: 'newsvoc', cat: 'all' },
+    'cooking-voca': { panel: 'newsvoc', cat: 'all' },
     'word-of-the-day': { panel: 'vocabbuild', cat: '오늘의 단어' },
     'english-synonym': { panel: 'vocabbuild', cat: '연관단어' },
     'one-sentence': { panel: 'vocabbuild', cat: '문장' },
@@ -108,6 +129,15 @@
     'industry-news': 'industry-news',
     'culture-voca': 'culture-voca',
     'health-news': 'health-news',
+    'weather-news': 'weather-news',
+    'retail-news': 'retail-news',
+    'literature-news': 'literature-news',
+    'politics-news': 'politics-news',
+    'ai-news': 'ai-news',
+    'incident-news': 'incident-news',
+    'ukraine-news': 'ukraine-news',
+    'ranking-news': 'ranking-news',
+    'cooking-voca': 'cooking-voca',
     'word-of-the-day': 'word-of-the-day',
     'english-synonym': 'english-synonym',
     'popular-voca': 'popular-voca',
@@ -513,9 +543,57 @@
     return mount(host, options);
   }
 
+  function isListOrHomePage() {
+    if (document.getElementById('boards-root')) return true;
+    if (document.body && document.body.classList.contains('rd-home')) return true;
+    var path = String(location.pathname || '').toLowerCase();
+    if (path === '/' || path === '/index.html') return true;
+    if (/-list(\.html)?\/?$/.test(path)) return true;
+    if (/\/(word-of-the-day-list|vocabulary-quiz-list|exam-words|home-glossary|english-directory|dashboard|free-books)(\.html)?\/?$/.test(path)) {
+      return true;
+    }
+    return false;
+  }
+
+  function detailContainer() {
+    return (
+      document.querySelector('#post-container') ||
+      document.querySelector('.rd-word') ||
+      document.querySelector('.rd-article') ||
+      document.querySelector('#post-content') ||
+      document.querySelector('main') ||
+      null
+    );
+  }
+
+  function autoBoot(options) {
+    if (isListOrHomePage()) return Promise.resolve(false);
+    if (document.querySelector('.rd-board-footer')) return Promise.resolve(true);
+    var boardKey = detectBoardKey((options && options.boardKey) || '');
+    if (!boardKey || !BOARD_MAP[boardKey]) return Promise.resolve(false);
+    var container = detailContainer();
+    if (!container) return Promise.resolve(false);
+    return mountForArticle(container, { boardKey: boardKey });
+  }
+
+  function autoBootWithRetry() {
+    autoBoot();
+    setTimeout(function () { autoBoot(); }, 600);
+    setTimeout(function () { autoBoot(); }, 1600);
+    setTimeout(function () { autoBoot(); }, 3200);
+  }
+
   global.ArticleBoardFooter = {
     mount: mount,
     mountForArticle: mountForArticle,
-    ensureHost: ensureHost
+    ensureHost: ensureHost,
+    autoBoot: autoBoot,
+    autoBootWithRetry: autoBootWithRetry
   };
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', autoBootWithRetry);
+  } else {
+    autoBootWithRetry();
+  }
 })(typeof window !== 'undefined' ? window : globalThis);
