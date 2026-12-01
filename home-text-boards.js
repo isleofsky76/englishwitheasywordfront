@@ -132,8 +132,8 @@
     var listEl = root.querySelector('[data-role="list"]');
     var pagerEl = root.querySelector('[data-role="pager"]');
     var page = 1;
-    /* 단어장 패널 기본: 오늘의 단어(단어장) 분류 */
-    var filterCat = boardId === 'vocabbuild' ? '단어장' : 'all';
+    /* 단어장 패널 기본: 오늘의 단어 분류 */
+    var filterCat = boardId === 'vocabbuild' ? '오늘의 단어' : 'all';
     var filterQuery = '';
     var sortKey = boardId === 'vocabbuild' ? 'title' : 'cat';
     var sortDir = 'asc';
@@ -198,8 +198,8 @@
         if (av === bv) return String(a.title).localeCompare(String(b.title), 'ko');
         return sortDir === 'asc' ? (av - bv) : (bv - av);
       });
-      /* 오늘의 단어는 단어장 목록 맨 위 */
-      if (boardId === 'vocabbuild' && (filterCat === 'all' || filterCat === '단어장')) {
+      /* 오늘의 단어는 목록 맨 위 */
+      if (boardId === 'vocabbuild' && (filterCat === 'all' || filterCat === '오늘의 단어')) {
         list = pinFeaturedWotd(list);
       }
       return list;
@@ -337,9 +337,9 @@
       p.classList.toggle('is-active', p.getAttribute('data-board') === id);
     });
     syncMastheadActive(id);
-    /* 단어장 메뉴 → 오늘의 단어(단어장) 분류 기본 */
-    if (id === 'vocabbuild' && (filterCat == null || filterCat === '')) {
-      filterCat = '단어장';
+    /* 단어장 메뉴 → 오늘의 단어 분류 기본 */
+    if (id === 'vocabbuild' && (filterCat == null || filterCat === '' || filterCat === '단어장')) {
+      filterCat = '오늘의 단어';
     }
     if (filterCat && controllers[id]) {
       controllers[id].setFilterCat(filterCat);
@@ -432,7 +432,7 @@
       '산업뉴스': '산업',
       '컬쳐': '컬쳐',
       '건강뉴스': '건강',
-      '단어장': '단어장',
+      '단어장': '오늘의 단어',
       '연관단어': '연관단어',
       '문장': '문장',
       '이럴 땐 영어로?': '이럴 땐 영어로?',

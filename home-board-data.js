@@ -1660,14 +1660,14 @@ window.HOME_BOARD_DATA = {
     "title": "단어장",
     "moreHref": "word-of-the-day-list.html?api=prod",
     "cats": [
-      "단어장",
+      "오늘의 단어",
       "연관단어",
       "문장"
     ],
     "items": [
       {
         "title": "absolve",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/absolve/index.html",
         "views": "",
@@ -1676,7 +1676,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "abstruse",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/abstruse/index.html",
         "views": "",
@@ -1685,7 +1685,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "accolade",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/accolade/index.html",
         "views": "",
@@ -1694,7 +1694,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "acrimonious",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/acrimonious/index.html",
         "views": "",
@@ -1703,7 +1703,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "adverse",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/adverse/index.html",
         "views": "",
@@ -1712,7 +1712,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "affair",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/affair/index.html",
         "views": "",
@@ -1721,7 +1721,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "agitate",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/agitate/index.html",
         "views": "",
@@ -1730,7 +1730,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "animosity",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/animosity/index.html",
         "views": "",
@@ -1739,7 +1739,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "anonymity",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/anonymity/index.html",
         "views": "",
@@ -1748,7 +1748,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "attentive",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/attentive/index.html",
         "views": "",
@@ -1757,7 +1757,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "attrition",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/attrition/index.html",
         "views": "",
@@ -1766,7 +1766,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "awestruck",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/awestruck/index.html",
         "views": "",
@@ -1775,7 +1775,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "befuddle",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/befuddle/index.html",
         "views": "",
@@ -1784,7 +1784,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "bespectacled",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/bespectacled/index.html",
         "views": "",
@@ -1793,7 +1793,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "blindside",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/blindside/index.html",
         "views": "",
@@ -1802,7 +1802,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "bracing",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/bracing/index.html",
         "views": "",
@@ -1811,7 +1811,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "braggadocio",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/braggadocio/index.html",
         "views": "",
@@ -1820,7 +1820,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "candor",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/candor/index.html",
         "views": "",
@@ -1829,7 +1829,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "caparison",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/caparison/index.html",
         "views": "",
@@ -1838,7 +1838,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "captive",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/captive/index.html",
         "views": "",
@@ -1847,7 +1847,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "celibate",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/celibate/index.html",
         "views": "",
@@ -1856,7 +1856,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "chagrin",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/chagrin/index.html",
         "views": "",
@@ -1865,7 +1865,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "chastise",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/chastise/index.html",
         "views": "",
@@ -1874,7 +1874,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "clamour",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/clamour/index.html",
         "views": "",
@@ -1883,7 +1883,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "clandestine",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/clandestine/index.html",
         "views": "",
@@ -1892,7 +1892,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "commit",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/commit/index.html",
         "views": "",
@@ -1901,7 +1901,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "congregate",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/congregate/index.html",
         "views": "",
@@ -1910,7 +1910,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "conjecture",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/conjecture/index.html",
         "views": "",
@@ -1919,7 +1919,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "considerate",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/considerate/index.html",
         "views": "",
@@ -1928,7 +1928,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "conspicuous",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/conspicuous/index.html",
         "views": "",
@@ -1937,7 +1937,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "convene",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/convene/index.html",
         "views": "",
@@ -1946,7 +1946,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "convivial",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/convivial/index.html",
         "views": "",
@@ -1955,7 +1955,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "couch",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/couch/index.html",
         "views": "",
@@ -1964,7 +1964,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "cradle",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/cradle/index.html",
         "views": "",
@@ -1973,7 +1973,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "craggy",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/craggy/index.html",
         "views": "",
@@ -1982,7 +1982,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "crony",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/crony/index.html",
         "views": "",
@@ -1991,7 +1991,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "crush",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/crush/index.html",
         "views": "",
@@ -2000,7 +2000,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "dawn",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/dawn/index.html",
         "views": "",
@@ -2009,7 +2009,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "deliberate",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/deliberate/index.html",
         "views": "",
@@ -2018,7 +2018,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "delineate",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/delineate/index.html",
         "views": "",
@@ -2027,7 +2027,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "deride",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/deride/index.html",
         "views": "",
@@ -2036,7 +2036,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "discernment",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/discernment/index.html",
         "views": "",
@@ -2045,7 +2045,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "discordant",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/discordant/index.html",
         "views": "",
@@ -2054,7 +2054,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "disparity",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/disparity/index.html",
         "views": "",
@@ -2063,7 +2063,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "doodle",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/doodle/index.html",
         "views": "",
@@ -2072,7 +2072,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "elicit",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/elicit/index.html",
         "views": "",
@@ -2081,7 +2081,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "eloquent",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/eloquent/index.html",
         "views": "",
@@ -2090,7 +2090,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "eminence",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/eminence/index.html",
         "views": "",
@@ -2099,7 +2099,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "emissary",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/emissary/index.html",
         "views": "",
@@ -2108,7 +2108,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "enfeeble",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/enfeeble/index.html",
         "views": "",
@@ -2117,7 +2117,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "enmity",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/enmity/index.html",
         "views": "",
@@ -2126,7 +2126,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "epicenter",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/epicenter/index.html",
         "views": "",
@@ -2135,7 +2135,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "equidistant",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/equidistant/index.html",
         "views": "",
@@ -2144,7 +2144,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "evoke",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/evoke/index.html",
         "views": "",
@@ -2153,7 +2153,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "exonerate",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/exonerate/index.html",
         "views": "",
@@ -2162,7 +2162,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "feat",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/feat/index.html",
         "views": "",
@@ -2171,7 +2171,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "fervor",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/fervor/index.html",
         "views": "",
@@ -2180,7 +2180,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "fester",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/fester/index.html",
         "views": "",
@@ -2189,7 +2189,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "fetch",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/fetch/index.html",
         "views": "",
@@ -2198,7 +2198,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "feud",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/feud/index.html",
         "views": "",
@@ -2207,7 +2207,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "fickle",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/fickle/index.html",
         "views": "",
@@ -2216,7 +2216,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "flippant",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/flippant/index.html",
         "views": "",
@@ -2225,7 +2225,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "forlorn",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/forlorn/index.html",
         "views": "",
@@ -2234,7 +2234,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "formative",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/formative/index.html",
         "views": "",
@@ -2243,7 +2243,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "fortitude",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/fortitude/index.html",
         "views": "",
@@ -2252,7 +2252,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "fray",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/fray/index.html",
         "views": "",
@@ -2261,7 +2261,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "frenetic",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/frenetic/index.html",
         "views": "",
@@ -2270,7 +2270,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "froth",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/froth/index.html",
         "views": "",
@@ -2279,7 +2279,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "gaffe",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/gaffe/index.html",
         "views": "",
@@ -2288,7 +2288,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "gallantry",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/gallantry/index.html",
         "views": "",
@@ -2297,7 +2297,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "gallivant",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/gallivant/index.html",
         "views": "",
@@ -2306,7 +2306,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "ghost",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/ghost/index.html",
         "views": "",
@@ -2315,7 +2315,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "gloat",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/gloat/index.html",
         "views": "",
@@ -2324,7 +2324,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "glow",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/glow/index.html",
         "views": "",
@@ -2333,7 +2333,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "heed",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/heed/index.html",
         "views": "",
@@ -2342,7 +2342,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "homily",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/homily/index.html",
         "views": "",
@@ -2351,7 +2351,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "honorifics",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/honorifics/index.html",
         "views": "",
@@ -2360,7 +2360,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "immure",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/immure/index.html",
         "views": "",
@@ -2369,7 +2369,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "impart",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/impart/index.html",
         "views": "",
@@ -2378,7 +2378,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "impartial",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/impartial/index.html",
         "views": "",
@@ -2387,7 +2387,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "impermissible",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/impermissible/index.html",
         "views": "",
@@ -2396,7 +2396,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "incandescent",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/incandescent/index.html",
         "views": "",
@@ -2405,7 +2405,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "infuriate",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/infuriate/index.html",
         "views": "",
@@ -2414,7 +2414,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "inhospitable",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/inhospitable/index.html",
         "views": "",
@@ -2423,7 +2423,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "inkling",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/inkling/index.html",
         "views": "",
@@ -2432,7 +2432,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "intransigent",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/intransigent/index.html",
         "views": "",
@@ -2441,7 +2441,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "jolt",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/jolt/index.html",
         "views": "",
@@ -2450,7 +2450,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "languid",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/languid/index.html",
         "views": "",
@@ -2459,7 +2459,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "lap",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/lap/index.html",
         "views": "",
@@ -2468,7 +2468,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "laudable",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/laudable/index.html",
         "views": "",
@@ -2477,7 +2477,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "leafy",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/leafy/index.html",
         "views": "",
@@ -2486,7 +2486,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "leash",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/leash/index.html",
         "views": "",
@@ -2495,7 +2495,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "lectern",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/lectern/index.html",
         "views": "",
@@ -2504,7 +2504,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "limbo",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/limbo/index.html",
         "views": "",
@@ -2513,7 +2513,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "lining",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/lining/index.html",
         "views": "",
@@ -2522,7 +2522,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "loot",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/loot/index.html",
         "views": "",
@@ -2531,7 +2531,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "lull",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/lull/index.html",
         "views": "",
@@ -2540,7 +2540,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "malleable",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/malleable/index.html",
         "views": "",
@@ -2549,7 +2549,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "mediocre",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/mediocre/index.html",
         "views": "",
@@ -2558,7 +2558,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "missive",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/missive/index.html",
         "views": "",
@@ -2567,7 +2567,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "modulate",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/modulate/index.html",
         "views": "",
@@ -2576,7 +2576,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "moonlight",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/moonlight/index.html",
         "views": "",
@@ -2585,7 +2585,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "novelty",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/novelty/index.html",
         "views": "",
@@ -2594,7 +2594,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "observant",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/observant/index.html",
         "views": "",
@@ -2603,7 +2603,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "ooze",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/ooze/index.html",
         "views": "",
@@ -2612,7 +2612,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "palpable",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/palpable/index.html",
         "views": "",
@@ -2621,7 +2621,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "panache",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/panache/index.html",
         "views": "",
@@ -2630,7 +2630,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "pane",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/pane/index.html",
         "views": "",
@@ -2639,7 +2639,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "panegyric",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/panegyric/index.html",
         "views": "",
@@ -2648,7 +2648,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "parable",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/parable/index.html",
         "views": "",
@@ -2657,7 +2657,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "paragon",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/paragon/index.html",
         "views": "",
@@ -2666,7 +2666,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "patriarchal",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/patriarchal/index.html",
         "views": "",
@@ -2675,7 +2675,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "perfunctory",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/perfunctory/index.html",
         "views": "",
@@ -2684,7 +2684,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "pernicious",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/pernicious/index.html",
         "views": "",
@@ -2693,7 +2693,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "perpetrate",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/perpetrate/index.html",
         "views": "",
@@ -2702,7 +2702,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "perpetual",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/perpetual/index.html",
         "views": "",
@@ -2711,7 +2711,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "philandering",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/philandering/index.html",
         "views": "",
@@ -2720,7 +2720,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "plead",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/plead/index.html",
         "views": "",
@@ -2729,7 +2729,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "plethora",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/plethora/index.html",
         "views": "",
@@ -2738,7 +2738,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "pliant",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/pliant/index.html",
         "views": "",
@@ -2747,7 +2747,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "precarious",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/precarious/index.html",
         "views": "",
@@ -2756,7 +2756,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "precaution",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/precaution/index.html",
         "views": "",
@@ -2765,7 +2765,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "pretense",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/pretense/index.html",
         "views": "",
@@ -2774,7 +2774,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "prettify",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/prettify/index.html",
         "views": "",
@@ -2783,7 +2783,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "prowl",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/prowl/index.html",
         "views": "",
@@ -2792,7 +2792,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "renounce",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/renounce/index.html",
         "views": "",
@@ -2801,7 +2801,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "requite",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/requite/index.html",
         "views": "",
@@ -2810,7 +2810,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "reticent",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/reticent/index.html",
         "views": "",
@@ -2819,7 +2819,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "revelry",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/revelry/index.html",
         "views": "",
@@ -2828,7 +2828,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "run-into",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/run-into/index.html",
         "views": "",
@@ -2837,7 +2837,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "salacious",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/salacious/index.html",
         "views": "",
@@ -2846,7 +2846,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "salve",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/salve/index.html",
         "views": "",
@@ -2855,7 +2855,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "satiate",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/satiate/index.html",
         "views": "",
@@ -2864,7 +2864,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "savoury",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/savoury/index.html",
         "views": "",
@@ -2873,7 +2873,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "savvy",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/savvy/index.html",
         "views": "",
@@ -2882,7 +2882,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "scalp",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/scalp/index.html",
         "views": "",
@@ -2891,7 +2891,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "scrape",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/scrape/index.html",
         "views": "",
@@ -2900,7 +2900,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "scrape-by",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/scrape-by/index.html",
         "views": "",
@@ -2909,7 +2909,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "scrupulous",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/scrupulous/index.html",
         "views": "",
@@ -2918,7 +2918,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "scuffle",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/scuffle/index.html",
         "views": "",
@@ -2927,7 +2927,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "scurry",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/scurry/index.html",
         "views": "",
@@ -2936,7 +2936,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "skulk",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/skulk/index.html",
         "views": "",
@@ -2945,7 +2945,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "sleuthing",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/sleuthing/index.html",
         "views": "",
@@ -2954,7 +2954,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "slink",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/slink/index.html",
         "views": "",
@@ -2963,7 +2963,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "slumber",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/slumber/index.html",
         "views": "",
@@ -2972,7 +2972,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "slur",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/slur/index.html",
         "views": "",
@@ -2981,7 +2981,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "smitten",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/smitten/index.html",
         "views": "",
@@ -2990,7 +2990,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "smolder",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/smolder/index.html",
         "views": "",
@@ -2999,7 +2999,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "sneak",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/sneak/index.html",
         "views": "",
@@ -3008,7 +3008,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "sober",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/sober/index.html",
         "views": "",
@@ -3017,7 +3017,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "specious",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/specious/index.html",
         "views": "",
@@ -3026,7 +3026,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "spool",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/spool/index.html",
         "views": "",
@@ -3035,7 +3035,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "spurious",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/spurious/index.html",
         "views": "",
@@ -3044,7 +3044,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "squabble",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/squabble/index.html",
         "views": "",
@@ -3053,7 +3053,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "squat",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/squat/index.html",
         "views": "",
@@ -3062,7 +3062,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "squint",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/squint/index.html",
         "views": "",
@@ -3071,7 +3071,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "stiffen",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/stiffen/index.html",
         "views": "",
@@ -3080,7 +3080,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "stifle",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/stifle/index.html",
         "views": "",
@@ -3089,7 +3089,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "sting-operation",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/sting-operation/index.html",
         "views": "",
@@ -3098,7 +3098,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "stoke",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/stoke/index.html",
         "views": "",
@@ -3107,7 +3107,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "stride",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/stride/index.html",
         "views": "",
@@ -3116,7 +3116,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "subject",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/subject/index.html",
         "views": "",
@@ -3125,7 +3125,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "surmise",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/surmise/index.html",
         "views": "",
@@ -3134,7 +3134,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "susceptible",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/susceptible/index.html",
         "views": "",
@@ -3143,7 +3143,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "swashbuckling",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/swashbuckling/index.html",
         "views": "",
@@ -3152,7 +3152,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "sweeping",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/sweeping/index.html",
         "views": "",
@@ -3161,7 +3161,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "tackle",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/tackle/index.html",
         "views": "",
@@ -3170,7 +3170,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "tap",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/tap/index.html",
         "views": "",
@@ -3179,7 +3179,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "thwart",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/thwart/index.html",
         "views": "",
@@ -3188,7 +3188,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "tingle",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/tingle/index.html",
         "views": "",
@@ -3197,7 +3197,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "topple",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/topple/index.html",
         "views": "",
@@ -3206,7 +3206,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "tramp",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/tramp/index.html",
         "views": "",
@@ -3215,7 +3215,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "treachery",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/treachery/index.html",
         "views": "",
@@ -3224,7 +3224,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "truculent",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/truculent/index.html",
         "views": "",
@@ -3233,7 +3233,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "truism",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/truism/index.html",
         "views": "",
@@ -3242,7 +3242,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "trundle",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/trundle/index.html",
         "views": "",
@@ -3251,7 +3251,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "unearth",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/unearth/index.html",
         "views": "",
@@ -3260,7 +3260,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "unsavory",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/unsavory/index.html",
         "views": "",
@@ -3269,7 +3269,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "upper-hand",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/upper-hand/index.html",
         "views": "",
@@ -3278,7 +3278,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "vest",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/vest/index.html",
         "views": "",
@@ -3287,7 +3287,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "volition",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/volition/index.html",
         "views": "",
@@ -3296,7 +3296,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "voluptuous",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/voluptuous/index.html",
         "views": "",
@@ -3305,7 +3305,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "weathered",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/weathered/index.html",
         "views": "",
@@ -3314,7 +3314,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "whimper",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/whimper/index.html",
         "views": "",
@@ -3323,7 +3323,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "worldly",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/worldly/index.html",
         "views": "",
@@ -3332,7 +3332,7 @@ window.HOME_BOARD_DATA = {
       },
       {
         "title": "wrench",
-        "cat": "단어장",
+        "cat": "오늘의 단어",
         "date": "",
         "href": "word-of-the-day/wrench/index.html",
         "views": "",

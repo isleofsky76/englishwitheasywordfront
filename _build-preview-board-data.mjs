@@ -73,10 +73,10 @@ const NEWS_DIRS = [
 
 const newsItems = NEWS_DIRS.flatMap(([dir, cat]) => fromDir(dir, cat));
 
-/* —— 단어 다지기: 단어장 / 연관단어 / 문장 —— */
+/* —— 단어 다지기: 오늘의 단어 / 연관단어 / 문장 —— */
 const wotd = titlesFromDir('word-of-the-day')
   .filter((x) => isLemmaSlug(x.slug))
-  .map((x) => item(x.slug, '단어장', x.href));
+  .map((x) => item(x.slug, '오늘의 단어', x.href));
 const synonyms = fromDir('english-synonym', '연관단어');
 
 const onesentenceSrc = fs.readFileSync(path.join(root, 'one-sentence-data.js'), 'utf8');
@@ -152,7 +152,7 @@ const boardData = {
   vocabbuild: {
     title: '단어장',
     moreHref: 'word-of-the-day-list.html?api=prod',
-    cats: ['단어장', '연관단어', '문장'],
+    cats: ['오늘의 단어', '연관단어', '문장'],
     items: [...wotd, ...synonyms, ...sentences],
   },
   phrase: {

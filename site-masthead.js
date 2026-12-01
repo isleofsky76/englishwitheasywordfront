@@ -4,7 +4,7 @@
  * nav-home-menu.js 가 로드함
  */
 (function () {
-    var VERSION = '20261201blog4';
+    var VERSION = '20261201blog6';
 
   /**
    * SEO 글 경로(/board/slug/)에서도 깨지지 않게 루트 절대경로로 통일.
@@ -128,7 +128,7 @@
         'one-sentence.html'
       ],
       children: [
-        { href: 'word-of-the-day-list.html?api=prod', label: '단어장', tone: 'wotd', pages: ['word-of-the-day-list.html', 'word-of-the-day.html'] },
+        { href: 'word-of-the-day-list.html?api=prod', label: '오늘의 단어', tone: 'wotd', pages: ['word-of-the-day-list.html', 'word-of-the-day.html'] },
         { href: 'english-synonym-list.html', label: '연관단어', tone: 'syn', pages: ['english-synonym-list.html', 'english-synonym.html'] },
         { href: 'one-sentence.html', label: '문장', tone: 'osent', pages: ['one-sentence.html'] }
       ]
@@ -1022,8 +1022,8 @@
       'culture-voca.html': '컬쳐',
       'health-news-list.html': '건강',
       'health-news.html': '건강',
-      'word-of-the-day-list.html': '단어장',
-      'word-of-the-day.html': '단어장',
+      'word-of-the-day-list.html': '오늘의 단어',
+      'word-of-the-day.html': '오늘의 단어',
       'english-synonym-list.html': '연관단어',
       'english-synonym.html': '연관단어',
       'one-sentence.html': '문장',
@@ -1077,8 +1077,8 @@
       e.preventDefault();
       var cat = CAT_BY_PATH[key];
       var inSub = !!a.closest('.nav-sub');
-      /* 단어장 패널: 기본·하위 모두 오늘의 단어(단어장) 분류 */
-      if (panel === 'vocabbuild' && !inSub) cat = '단어장';
+      /* 단어장 패널: 기본은 오늘의 단어 분류 */
+      if (panel === 'vocabbuild' && !inSub) cat = '오늘의 단어';
       /* 상위 메뉴(시사 영단어 등)는 전체, 하위 칩만 분류 필터 */
       var isTopLevel = !inSub &&
         (key === 'news-voca-list.html' ||
