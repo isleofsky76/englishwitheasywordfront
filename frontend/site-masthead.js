@@ -4,7 +4,7 @@
  * nav-home-menu.js 가 로드함
  */
 (function () {
-    var VERSION = '20261201blog2';
+    var VERSION = '20261201blog4';
 
   /**
    * SEO 글 경로(/board/slug/)에서도 깨지지 않게 루트 절대경로로 통일.
@@ -1076,10 +1076,12 @@
       }
       e.preventDefault();
       var cat = CAT_BY_PATH[key];
+      var inSub = !!a.closest('.nav-sub');
+      /* 단어장 패널: 기본·하위 모두 오늘의 단어(단어장) 분류 */
+      if (panel === 'vocabbuild' && !inSub) cat = '단어장';
       /* 상위 메뉴(시사 영단어 등)는 전체, 하위 칩만 분류 필터 */
-      var isTopLevel = a.closest('.nav-sub') == null &&
+      var isTopLevel = !inSub &&
         (key === 'news-voca-list.html' ||
-         key === 'word-of-the-day-list.html' ||
          key === 'popular-voca-list.html' ||
          key === 'vocabulary-quiz-list.html' ||
          key === 'exam-words.html' ||

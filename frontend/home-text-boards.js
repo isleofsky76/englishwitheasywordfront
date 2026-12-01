@@ -54,6 +54,15 @@
   function padNum(n) {
     return n < 10 ? '0' + n : String(n);
   }
+  function normalizeKey(href) {
+    return String(href || '')
+      .replace(/^https?:\/\/[^/]+/i, '')
+      .replace(/^\//, '')
+      .replace(/\/index\.html$/i, '/')
+      .replace(/\?.*$/, '')
+      .replace(/#.*$/, '')
+      .toLowerCase();
+  }
   function pageHref(href) {
     var h = String(href || '#').trim();
     if (!h || h === '#') return '#';
@@ -95,9 +104,27 @@
     );
   }
 
+  var FEATURED_WOTD = 'smolder';
+
+  function pinFeaturedWotd(list) {
+    if (!FEATURED_WOTD) return list;
+    var feat = [];
+    var rest = [];
+    list.forEach(function (item) {
+      if (String(item.title || '').toLowerCase() === FEATURED_WOTD ||
+          normalizeKey(item.href).indexOf('/word-of-the-day/' + FEATURED_WOTD) !== -1) {
+        feat.push(item);
+      } else {
+        rest.push(item);
+      }
+    });
+    return feat.concat(rest);
+  }
+
   function initBoard(root, cfg) {
     var items = (cfg.items || []).slice();
     var cats = cfg.cats || [];
+    var boardId = root.getAttribute('data-board') || '';
     var filtersEl = root.querySelector('[data-role="filters"]');
     var searchEl = root.querySelector('[data-role="search"]');
     var metaEl = root.querySelector('[data-role="meta"]');
@@ -105,9 +132,10 @@
     var listEl = root.querySelector('[data-role="list"]');
     var pagerEl = root.querySelector('[data-role="pager"]');
     var page = 1;
-    var filterCat = 'all';
+    /* 단어장 패널 기본: 오늘의 단어(단어장) 분류 */
+    var filterCat = boardId === 'vocabbuild' ? '단어장' : 'all';
     var filterQuery = '';
-    var sortKey = 'cat';
+    var sortKey = boardId === 'vocabbuild' ? 'title' : 'cat';
     var sortDir = 'asc';
 
     function buildFilterChips() {
@@ -115,9 +143,10 @@
       items.forEach(function (item) { used[item.cat] = true; });
       var list = cats.filter(function (c) { return used[c]; });
       var html = '<span class="filter-label">분류</span>' +
-        '<button type="button" class="htb-filter-chip is-active" data-cat="all">전체</button>';
+        '<button type="button" class="htb-filter-chip' + (filterCat === 'all' ? ' is-active' : '') + '" data-cat="all">전체</button>';
       list.forEach(function (c) {
-        html += '<button type="button" class="htb-filter-chip" data-cat="' + esc(c) + '">' + esc(c) + '</button>';
+        html += '<button type="button" class="htb-filter-chip' + (filterCat === c ? ' is-active' : '') +
+          '" data-cat="' + esc(c) + '">' + esc(c) + '</button>';
       });
       filtersEl.innerHTML = html;
     }
@@ -148,6 +177,10 @@
       list.sort(function (a, b) {
         var av;
         var bv;
+        if (sortKey === 'title') {
+          var tcmp = String(a.title).localeCompare(String(b.title), 'en');
+          return sortDir === 'asc' ? tcmp : -tcmp;
+        }
         if (sortKey === 'cat') {
           var cmp = String(a.cat).localeCompare(String(b.cat), 'ko');
           return sortDir === 'asc' ? cmp : -cmp;
@@ -165,6 +198,10 @@
         if (av === bv) return String(a.title).localeCompare(String(b.title), 'ko');
         return sortDir === 'asc' ? (av - bv) : (bv - av);
       });
+      /* 오늘의 단어는 단어장 목록 맨 위 */
+      if (boardId === 'vocabbuild' && (filterCat === 'all' || filterCat === '단어장')) {
+        list = pinFeaturedWotd(list);
+      }
       return list;
     }
 
@@ -185,10 +222,17 @@
       } else {
         slice.forEach(function (item, idx) {
           var n = start + idx + 1;
+          var isToday =
+            boardId === 'vocabbuild' &&
+            FEATURED_WOTD &&
+            (String(item.title || '').toLowerCase() === FEATURED_WOTD ||
+              normalizeKey(item.href).indexOf('/word-of-the-day/' + FEATURED_WOTD) !== -1);
           html +=
-            '<a class="htb-row" href="' + esc(pageHref(item.href)) + '">' +
+            '<a class="htb-row' + (isToday ? ' htb-row--today' : '') + '" href="' + esc(pageHref(item.href)) + '">' +
             '<span class="col-num">' + padNum(n) + '</span>' +
-            '<span class="col-title">' + esc(item.title) + '</span>' +
+            '<span class="col-title">' + esc(item.title) +
+              (isToday ? ' <em class="htb-today-tag">오늘의 단어</em>' : '') +
+            '</span>' +
             '<span class="col-cat"><span class="htb-cat">' + esc(item.cat) + '</span></span>' +
             '<span class="col-date">' + formatDate(item.date) + '</span>' +
             '<span class="col-views">' + formatCount(item.views) + '</span>' +
@@ -293,8 +337,14 @@
       p.classList.toggle('is-active', p.getAttribute('data-board') === id);
     });
     syncMastheadActive(id);
+    /* 단어장 메뉴 → 오늘의 단어(단어장) 분류 기본 */
+    if (id === 'vocabbuild' && (filterCat == null || filterCat === '')) {
+      filterCat = '단어장';
+    }
     if (filterCat && controllers[id]) {
       controllers[id].setFilterCat(filterCat);
+    } else if (controllers[id] && filterCat === null) {
+      controllers[id].setFilterCat('all');
     }
     try {
       var url = new URL(window.location.href);
@@ -367,16 +417,6 @@
   };
 
   /* —— API로 조회/추천/날짜 보강 —— */
-  function normalizeKey(href) {
-    return String(href || '')
-      .replace(/^https?:\/\/[^/]+/i, '')
-      .replace(/^\//, '')
-      .replace(/\/index\.html$/i, '/')
-      .replace(/\?.*$/, '')
-      .replace(/#.*$/, '')
-      .toLowerCase();
-  }
-
   function enrichFromApi() {
     var HBP = window.HomeBoardPreview;
     if (!HBP || typeof HBP.fetchBoardEntries !== 'function') return;
@@ -488,74 +528,11 @@
     void LABEL_TO_CAT;
   }
 
-  function pickLatestWotd(entries) {
-    var list = (entries || []).filter(function (e) {
-      var slug = String((e && e.slug) || '').trim().toLowerCase();
-      if (!slug) return false;
-      /* 기사형 슬러그 제외 — 단어장 lemma만 */
-      if (slug.split('-').length > 2) return false;
-      if (/\d{3}/.test(slug)) return false;
-      return /^[a-z][a-z0-9'-]{0,39}$/.test(slug);
-    });
-    if (!list.length) return null;
-    /* 방금 올린 오늘의 단어 우선 (홈 카드) */
-    var featured = list.filter(function (e) {
-      return String(e.slug || '').toLowerCase() === 'smolder';
-    })[0];
-    if (featured) return featured;
-    list.sort(function (a, b) {
-      var at = new Date(a.date || 0).getTime() || 0;
-      var bt = new Date(b.date || 0).getTime() || 0;
-      if (bt !== at) return bt - at;
-      return String(b.slug || '').localeCompare(String(a.slug || ''));
-    });
-    return list[0];
-  }
-
-  function meaningFromEntry(entry) {
-    var title = String((entry && entry.title) || '');
-    var pipe = title.split('|');
-    if (pipe.length > 1) return pipe.slice(1).join('|').trim();
-    return String((entry && (entry.subtitle || entry.summary || entry.metaDescription)) || '').trim();
-  }
-
-  function renderWotdCard(entry) {
-    var root = document.getElementById('htb-wotd');
-    if (!root || !entry) return;
-    var slug = String(entry.slug || '').trim();
-    var word = slug || String(entry.title || '').split('|')[0].trim();
-    var meaning = meaningFromEntry(entry) || '';
-    var href = '/word-of-the-day/' + encodeURIComponent(slug) + '/';
-    var img = '/resources/' + encodeURIComponent(slug) + '.png';
-    var link = root.querySelector('.htb-wotd-link');
-    var wordEl = root.querySelector('[data-role="word"]');
-    var meaningEl = root.querySelector('[data-role="meaning"]');
-    var media = root.querySelector('[data-role="media"]');
-    if (link) link.setAttribute('href', href);
-    if (wordEl) wordEl.textContent = word;
-    if (meaningEl) meaningEl.textContent = meaning;
-    if (media) {
-      media.classList.remove('is-empty');
-      media.innerHTML =
-        '<img src="' + esc(img) + '" alt="' + esc(word) + '" loading="lazy" decoding="async" ' +
-        'onerror="this.onerror=null;this.parentElement.classList.add(\'is-empty\');this.remove();">';
-    }
-  }
-
-  function loadWotdCard() {
-    var HBP = window.HomeBoardPreview;
-    if (!HBP || typeof HBP.fetchBoardEntries !== 'function') return;
-    HBP.fetchBoardEntries('/wordofday').then(function (entries) {
-      var latest = pickLatestWotd(entries);
-      if (latest) renderWotdCard(latest);
-    }).catch(function () { /* keep static smolder fallback */ });
-  }
-
   if (document.readyState === 'complete') {
-    setTimeout(function () { enrichFromApi(); loadWotdCard(); }, 50);
+    setTimeout(enrichFromApi, 50);
   } else {
     window.addEventListener('load', function () {
-      setTimeout(function () { enrichFromApi(); loadWotdCard(); }, 50);
+      setTimeout(enrichFromApi, 50);
     });
   }
 })();
