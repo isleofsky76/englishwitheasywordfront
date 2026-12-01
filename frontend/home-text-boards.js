@@ -16,6 +16,18 @@
   var controllers = {};
   var panels = [];
   var currentPanel = 'newsvoc';
+  /* hub: 홈 눌러 섹션 이동 배너 / section: 해당 구성(분류) 배너 */
+  var chipMode = 'section';
+  var SECTION_NAV = [
+    { id: 'newsvoc', label: '뉴스어휘' },
+    { id: 'vocabbuild', label: '단어' },
+    { id: 'phrase', label: '표현익히기' },
+    { id: 'exam', label: '수험영어' },
+    { id: 'quiz', label: '퀴즈' },
+    { id: 'glossary', label: '단어한눈에 보기' },
+    { id: 'read', label: '읽을 거리' },
+    { id: 'etc', label: '기타' }
+  ];
 
   function esc(s) {
     return String(s || '')
@@ -167,12 +179,28 @@
     }
 
     function buildFilterChips() {
+      var html =
+        '<button type="button" class="htb-filter-chip htb-filter-chip--home' +
+        (chipMode === 'hub' ? ' is-active' : '') +
+        '" data-action="home">홈</button>';
+
+      if (chipMode === 'hub') {
+        /* 홈: 이동할 섹션 배너를 함께 표시 */
+        SECTION_NAV.forEach(function (s) {
+          if (!boardData[s.id]) return;
+          html +=
+            '<button type="button" class="htb-filter-chip' +
+            (currentPanel === s.id ? ' is-active' : '') +
+            '" data-panel="' + esc(s.id) + '">' + esc(s.label) + '</button>';
+        });
+        filtersEl.innerHTML = html;
+        return;
+      }
+
+      /* 섹션 안: 해당 구성 배너만 (단어 → 오늘의 단어·연관단어·문장) */
       var used = {};
       items.forEach(function (item) { used[normalizeCat(item.cat)] = true; });
       var list = cats.filter(function (c) { return used[c]; });
-      /* 홈 → 해당 패널 구성 배너만 (단어: 오늘의 단어·연관단어·문장) */
-      var html =
-        '<button type="button" class="htb-filter-chip htb-filter-chip--home" data-action="home">홈</button>';
       var allLabel = allChipLabel();
       if (allLabel) {
         html +=
@@ -300,7 +328,13 @@
       var chip = e.target.closest('.htb-filter-chip');
       if (!chip) return;
       if (chip.getAttribute('data-action') === 'home') {
-        showPanel('newsvoc', 'all');
+        showHub();
+        return;
+      }
+      var panelId = chip.getAttribute('data-panel');
+      if (panelId) {
+        var nextCat = panelId === 'vocabbuild' ? '오늘의 단어' : 'all';
+        showPanel(panelId, nextCat);
         return;
       }
       filterCat = chip.getAttribute('data-cat') || 'all';
@@ -341,15 +375,25 @@
         if (boardId === 'vocabbuild' && (target === 'all' || !target)) {
           target = '오늘의 단어';
         }
+        filterCat = target;
+        buildFilterChips();
+        if (chipMode === 'hub') {
+          render(page);
+          return;
+        }
         var chip = filtersEl.querySelector('.htb-filter-chip[data-cat="' + target + '"]') ||
           filtersEl.querySelector('.htb-filter-chip[data-cat="all"]') ||
-          filtersEl.querySelector('.htb-filter-chip[data-cat]:not([data-action])');
-        if (!chip) return;
-        filterCat = chip.getAttribute('data-cat') || 'all';
-        filtersEl.querySelectorAll('.htb-filter-chip').forEach(function (c) {
-          c.classList.toggle('is-active', c === chip);
-        });
+          filtersEl.querySelector('.htb-filter-chip[data-cat]');
+        if (chip) {
+          filterCat = chip.getAttribute('data-cat') || 'all';
+          filtersEl.querySelectorAll('.htb-filter-chip').forEach(function (c) {
+            c.classList.toggle('is-active', c === chip);
+          });
+        }
         render(1);
+      },
+      refreshChips: function () {
+        buildFilterChips();
       },
       updateItems: function (nextItems) {
         if (!Array.isArray(nextItems) || !nextItems.length) return;
@@ -361,11 +405,18 @@
     };
   }
 
-  function showPanel(id, filterCat) {
+  function showHub() {
+    chipMode = 'hub';
+    showPanel('newsvoc', 'all', { keepHub: true });
+  }
+
+  function showPanel(id, filterCat, opts) {
+    opts = opts || {};
     if (id === 'home') {
       id = 'newsvoc';
     }
     if (!boardData[id]) return false;
+    if (!opts.keepHub) chipMode = 'section';
     currentPanel = id;
     panels.forEach(function (p) {
       p.classList.toggle('is-active', p.getAttribute('data-board') === id);
@@ -375,14 +426,23 @@
     if (id === 'vocabbuild' && (filterCat == null || filterCat === '' || filterCat === '단어장')) {
       filterCat = '오늘의 단어';
     }
+    if (controllers[id] && typeof controllers[id].refreshChips === 'function') {
+      controllers[id].refreshChips();
+    }
     if (filterCat && controllers[id]) {
       controllers[id].setFilterCat(filterCat);
     } else if (controllers[id] && filterCat === null) {
       controllers[id].setFilterCat('all');
+    } else if (controllers[id] && opts.keepHub) {
+      controllers[id].refreshChips();
     }
     try {
       var url = new URL(window.location.href);
-      url.hash = 'panel=' + id + (filterCat && filterCat !== 'all' ? '&cat=' + encodeURIComponent(filterCat) : '');
+      if (opts.keepHub) {
+        url.hash = 'panel=home';
+      } else {
+        url.hash = 'panel=' + id + (filterCat && filterCat !== 'all' ? '&cat=' + encodeURIComponent(filterCat) : '');
+      }
       history.replaceState(null, '', url.pathname + url.search + url.hash);
     } catch (e) { /* ignore */ }
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -412,17 +472,20 @@
 
   function parseHash() {
     var hash = String(window.location.hash || '').replace(/^#/, '');
-    if (!hash) return { panel: 'newsvoc', cat: null };
+    if (!hash) return { panel: 'newsvoc', cat: null, hub: false };
     var params = {};
     hash.split('&').forEach(function (part) {
       var kv = part.split('=');
       if (kv[0]) params[kv[0]] = decodeURIComponent(kv[1] || '');
     });
-    if (params.panel && boardData[params.panel]) {
-      return { panel: params.panel, cat: params.cat || null };
+    if (params.panel === 'home') {
+      return { panel: 'newsvoc', cat: 'all', hub: true };
     }
-    if (boardData[hash]) return { panel: hash, cat: null };
-    return { panel: 'newsvoc', cat: null };
+    if (params.panel && boardData[params.panel]) {
+      return { panel: params.panel, cat: params.cat || null, hub: false };
+    }
+    if (boardData[hash]) return { panel: hash, cat: null, hub: false };
+    return { panel: 'newsvoc', cat: null, hub: false };
   }
 
   /* —— mount panels —— */
@@ -446,7 +509,8 @@
   });
 
   var initial = parseHash();
-  showPanel(initial.panel, initial.cat);
+  if (initial.hub) showHub();
+  else showPanel(initial.panel, initial.cat);
 
   window.HomeTextBoards = {
     showPanel: showPanel,
