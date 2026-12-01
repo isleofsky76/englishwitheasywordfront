@@ -78,11 +78,7 @@
   function panelHtml(id, cfg, active) {
     return (
       '<section class="htb-panel' + (active ? ' is-active' : '') + '" id="panel-' + id + '" data-board="' + id + '" aria-label="' + esc(cfg.title) + '">' +
-      '<div class="htb-panel-head">' +
-      '<h1>' + esc(cfg.title) + '</h1>' +
-      '<a class="more" href="' + esc(pageHref(cfg.moreHref || '#')) + '">전체 보기 →</a>' +
-      '</div>' +
-      '<p class="htb-panel-desc">분류 필터 · 검색 · 정렬 · 35개/페이지</p>' +
+      /* 메뉴와 중복되는 패널 제목·전체 보기 제거 — 필터·목록만 */
       '<div class="htb-toolbar">' +
       '<div class="htb-filters" data-role="filters" aria-label="분류 필터"></div>' +
       '<div class="htb-search"><input type="search" data-role="search" placeholder="제목 검색" autocomplete="off"></div>' +
