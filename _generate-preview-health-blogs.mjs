@@ -98,7 +98,6 @@ function render(post) {
     <p class="blog-meta">${esc(post.meta)}</p>
 
     <article class="blog-body">
-      <h2>기사 소개</h2>
       ${paras}
       ${tips ? `<p>기사에서 특히 짚어 볼 포인트는 아래와 같습니다.</p>
       <ol class="tips">
@@ -337,7 +336,6 @@ function renderBuildable(post) {
     <p class="blog-meta">${esc(post.meta)}</p>
 
     <article class="blog-body">
-      <h2>기사 소개</h2>
       ${introParas}
       <p>기사에서 언급되는 방법은 아래와 같습니다.</p>
       <ol class="tips">

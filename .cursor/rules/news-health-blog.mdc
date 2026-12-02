@@ -18,7 +18,7 @@ https://englisheasystudy.com/health-news/buildable-conducive-to-frazzled-distrac
 
 ## 본문 순서 (절대)
 
-1. 기사 소개  
+1. 본문 단락 (`<p>`) — **`h2` 기사 소개 금지**  
 2. tips(선택)  
 3. 마무리 단락  
 4. `blog-source`  
@@ -29,6 +29,7 @@ https://englisheasystudy.com/health-news/buildable-conducive-to-frazzled-distrac
 
 ## 금지
 
+- **`h2` 기사 소개** (intro 제목 없음)
 - 「함께 읽기」 (하단 목차 표가 대체)
 - 유튜브를 주요 표현 **위**에 배치
 - 라이브에 옛 `nv-text` 카드본으로 되돌리기

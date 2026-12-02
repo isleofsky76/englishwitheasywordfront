@@ -14,7 +14,7 @@ https://englisheasystudy.com/health-news/buildable-conducive-to-frazzled-distrac
 
 ## 본문 순서 (고정)
 
-1. `h2` 기사 소개 (+ 본문 단락)
+1. 본문 단락 (`<p>`) — **`h2` 기사 소개 넣지 않음**
 2. (선택) `ol.tips` 방법·포인트 목록
 3. 마무리 단락
 4. `p.blog-source` 참고 기사
@@ -30,7 +30,6 @@ https://englisheasystudy.com/health-news/buildable-conducive-to-frazzled-distrac
 
 ```html
 <article class="blog-body">
-  <h2>기사 소개</h2>
   <p>…</p>
   <ol class="tips">
     <li><strong>제목</strong> – 설명</li>

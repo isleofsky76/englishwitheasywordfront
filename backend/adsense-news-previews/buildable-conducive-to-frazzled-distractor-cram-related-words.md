@@ -3,11 +3,9 @@
 > 고정 양식: [`TEMPLATE.md`](./TEMPLATE.md)  
 > HTML 미리보기: [`../../preview-health-buildable-blog.html`](../../preview-health-buildable-blog.html)  
 > 라이브: https://englisheasystudy.com/health-news/buildable-conducive-to-frazzled-distractor-cram-related-words/  
-> 순서: 기사 소개 → tips → source → 주요 표현(glance) → 유튜브로 듣기 → 하단 액션(가운데) → 보드 목록 (함께 읽기 없음)
+> 순서: 본문 단락(기사 소개 h2 없음) → tips → source → 주요 표현(glance) → 유튜브로 듣기 → 하단 액션(가운데) → 보드 목록 (함께 읽기 없음)
 
 ---
-
-## 기사 소개
 
 책 읽기부터 충분한 수면까지 전문가들이 알려 주는 기억력 높이는 방법을 담은 기사입니다. 기억력 훈련 교육자, 케임브리지대 정신의학과 교수, 기억력 대회 챔피언 등 여러 전문가가 각자의 경험과 연구를 바탕으로 조언을 정리했습니다.
 
