@@ -5,7 +5,7 @@
 (function (global) {
   'use strict';
 
-  var ASSET_VER = '20261202blog2';
+  var ASSET_VER = '20261202blog3';
   var BOARD_FOOTER_VER = '20261201board4';
   var QUIZ_TRACK_VER = '20261109quiz3';
   var SITE_FOOTER_VER = '20261112dark2';
@@ -1907,13 +1907,15 @@
     var blogActions = options.blogBottomActions
       ? buildBlogBottomActions(post)
       : '';
-    var relatedBlock =
-      '<section class="rd-blog-related" aria-label="함께 읽기">' +
+    /* 블로그 양식은 하단 보드 목록(목차 표)이 있으므로 「함께 읽기」 생략 */
+    var relatedBlock = options.hideRelated
+      ? ''
+      : ('<section class="rd-blog-related" aria-label="함께 읽기">' +
         '<h2 class="rd-blog-related-title">함께 읽기</h2>' +
         '<div class="rd-side-related rd-side-related--text">' +
           relatedLinksHtml(options.related || []) +
         '</div>' +
-      '</section>';
+      '</section>');
     container.innerHTML =
       '<div class="rd-article-head">' +
         '<h1 id="post-title">' + escapeHtml(title) + '</h1>' +
@@ -2093,13 +2095,11 @@
       document.body.classList.add('rd-article--blog');
       renderHeaderOnlyWithRelated(container, post, {
         convertedMessage: blogHtml,
-        related: options.related || [],
+        related: [],
         boardKey: options.boardKey,
         blogBottomActions: true,
+        hideRelated: true,
       });
-      if (!(options.related && options.related.length)) {
-        fetchRelatedSidebar(post, options, cfg);
-      }
       ensureSiteFooter();
       markArticleReady();
       return true;

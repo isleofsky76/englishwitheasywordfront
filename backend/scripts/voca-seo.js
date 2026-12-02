@@ -127,13 +127,13 @@ export const BOARD_SEO = {
     cssFile: 'news-voca.css',
     cssVersion: '20261020rd21',
     jsFile: 'health-news.js',
-    jsVersion: '20261202blog2',
+    jsVersion: '20261202blog3',
     listHtml: 'health-news-list.html',
     extraCss: [
       { file: 'redesign-tokens.css', version: '20261020rd27' },
-      { file: 'redesign-article.css', version: '20261202blog2' },
+      { file: 'redesign-article.css', version: '20261202blog3' },
     ],
-    extraJs: [{ file: 'redesign-article.js', version: '20261202blog2' }],
+    extraJs: [{ file: 'redesign-article.js', version: '20261202blog3' }],
   },
   'politics-news': {
     label: '정치뉴스',
@@ -626,7 +626,7 @@ ${(board.extraCss || []).map((c) => `    <link rel="stylesheet" href="../../${c.
     <link rel="stylesheet" href="../../nav-home-menu.css?v=20260617">
     <link rel="stylesheet" href="../../redesign-tokens.css?v=20261020rd27">
     <link rel="stylesheet" href="../../site-masthead.css?v=20261201blog1">
-    <link rel="stylesheet" href="../../redesign-article.css?v=20261202blog2">
+    <link rel="stylesheet" href="../../redesign-article.css?v=20261202blog3">
 ${(board.extraJs || []).some((j) => j.file === 'redesign-article.js') ? `    <link rel="preload" href="../../redesign-article.js?v=${(board.extraJs || []).find((j) => j.file === 'redesign-article.js').version}" as="script">` : ''}
     <style id="rd-fouc-guard">
       /* SEO 구형 본문이 redesign 전에 깜빡이지 않도록 (!important 금지: 키프레임 fallback이 무시됨) */
