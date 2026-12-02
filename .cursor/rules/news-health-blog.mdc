@@ -1,0 +1,42 @@
+---
+description: 뉴스·건강 장문 블로그 양식 고정 (buildable 기억력 글 기준). blog-body · glance 아래 유튜브 · 함께 읽기 금지.
+globs: backend/adsense-news-previews/**,backend/scripts/seed-health-news*.js,backend/scripts/health-news-format.js,_generate-preview-health-blogs.mjs,preview-health-*-blog.html,health-news/**,redesign-article.js,redesign-article.css,frontend/redesign-article.js,frontend/redesign-article.css,frontend/health-news.js,health-news.js
+alwaysApply: true
+---
+
+# 뉴스·건강 — 블로그 장문 양식 (고정)
+
+기준: **기억력을 향상시키는 방법**  
+https://englisheasystudy.com/health-news/buildable-conducive-to-frazzled-distractor-cram-related-words/
+
+정식 템플릿: `backend/adsense-news-previews/TEMPLATE.md`  
+초안: `backend/adsense-news-previews/{slug}.md`  
+미리보기: `preview-health-*-blog.html`
+
+건강/시사 뉴스 **장문·AdSense용** 올리기 → **이 양식만**.  
+카드형(`nv-word-section`)은 사용자가 **카드만/옛 양식**이라고 할 때만.
+
+## 본문 순서 (절대)
+
+1. 기사 소개  
+2. tips(선택)  
+3. 마무리 단락  
+4. `blog-source`  
+5. `기사 속 주요 표현` + `ol.glance`  
+6. **`blog-yt-simple` 유튜브로 듣기** (glance **아래**)  
+7. 본문 맨 아래 가운데: 댓글 · 글쓰기 · 조회 · 추천  
+8. 하단 보드 목록 표 (`ArticleBoardFooter`)
+
+## 금지
+
+- 「함께 읽기」 (하단 목차 표가 대체)
+- 유튜브를 주요 표현 **위**에 배치
+- 라이브에 옛 `nv-text` 카드본으로 되돌리기
+- 동일 slug에 카드본·블로그본 둘 다 남기기 → 삭제 후 블로그만
+
+## 배포
+
+1. message = `.blog-body` HTML (`TEMPLATE.md` 골격)  
+2. API 업로드 (건강 password: `seed_health_news_` + `slug.slice(0, 48)`)  
+3. `applySeoAfterUpload` + `feed.json`  
+4. commit + push `origin main`
