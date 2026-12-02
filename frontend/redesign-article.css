@@ -1032,3 +1032,71 @@ body.rd-article .viewpost-related-row {
     padding: 24px 18px;
   }
 }
+
+/* —— 블로그 양식 template (.blog-body) —— */
+.rd-article--blog .rd-article-fallback.cm-blog,
+.rd-article--blog #post-message.cm-blog {
+  max-width: 720px;
+  margin: 0 auto;
+}
+.blog-body {
+  font-family: var(--font-sans, "IBM Plex Sans KR", "Noto Sans KR", sans-serif);
+  color: var(--ink, #16181D);
+}
+.blog-body h2 {
+  font-family: var(--font-serif, "Noto Serif KR", serif);
+  font-size: 22px;
+  margin: 36px 0 14px;
+  letter-spacing: -0.02em;
+}
+.blog-body h2:first-child { margin-top: 8px; }
+.blog-body h3 {
+  font-size: 18px;
+  margin: 28px 0 10px;
+  font-weight: 700;
+}
+.blog-body p {
+  margin: 0 0 16px;
+  font-size: 16.5px;
+  line-height: 1.75;
+}
+.blog-body ol.tips {
+  margin: 0 0 16px;
+  padding-left: 1.35em;
+  font-size: 16.5px;
+  line-height: 1.7;
+}
+.blog-body ol.tips li { margin: 0 0 8px; }
+.blog-body ol.glance {
+  margin: 0 0 16px;
+  padding-left: 1.35em;
+  font-size: 15.5px;
+  line-height: 1.65;
+  color: var(--ink-muted, #5A5F69);
+}
+.blog-body ol.glance li { margin: 0 0 4px; }
+.blog-source {
+  margin-top: 18px;
+  font-size: 14px;
+  color: var(--ink-muted, #5A5F69);
+  line-height: 1.55;
+}
+.blog-yt-simple {
+  margin: 8px 0 18px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.blog-yt-simple a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--ink-muted, #5A5F69);
+  text-decoration: none;
+}
+.blog-yt-simple a:hover { color: var(--accent, #B23A0B); }
+.blog-yt-simple .rd-btn-yt-icon {
+  width: 22px;
+  height: 16px;
+  flex: 0 0 auto;
+  display: block;
+}

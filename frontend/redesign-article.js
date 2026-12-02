@@ -5,7 +5,7 @@
 (function (global) {
   'use strict';
 
-  var ASSET_VER = '20261201blog15';
+  var ASSET_VER = '20261202blog1';
   var BOARD_FOOTER_VER = '20261201board4';
   var QUIZ_TRACK_VER = '20261109quiz3';
   var SITE_FOOTER_VER = '20261112dark2';
@@ -803,6 +803,11 @@
 
   function wantsExpressionCards(cfg) {
     return !!(cfg && (cfg.articleLayout === 'expression-cards' || cfg.articleLayout === 'auto'));
+  }
+
+  /** 새 블로그 양식 template (.blog-body) */
+  function isBlogBodyMessage(html) {
+    return /\bblog-body\b/.test(String(html || ''));
   }
 
   function cardsHaveContent(cards) {
@@ -2045,6 +2050,27 @@
       if (container) mountArticleBoardFooter(container, options.boardKey);
       markArticleReady();
       return false;
+    }
+    /* 블로그 양식 template: 카드 파싱 없이 본문 유지 + 함께 읽기 */
+    var blogHtml =
+      options.convertedMessage != null
+        ? options.convertedMessage
+        : String((post && post.message) || '');
+    if (isBlogBodyMessage(blogHtml) && container && post) {
+      ensureCss();
+      applyRedesignChrome(options.boardKey);
+      document.body.classList.add('rd-article--blog');
+      renderHeaderOnlyWithRelated(container, post, {
+        convertedMessage: blogHtml,
+        related: options.related || [],
+        boardKey: options.boardKey,
+      });
+      if (!(options.related && options.related.length)) {
+        fetchRelatedSidebar(post, options, cfg);
+      }
+      ensureSiteFooter();
+      markArticleReady();
+      return true;
     }
     /* header-only: 본문 유지 + 함께 읽기 (영어 명언 등) */
     if (!wantsExpressionCards(cfg)) {

@@ -127,8 +127,13 @@ export const BOARD_SEO = {
     cssFile: 'news-voca.css',
     cssVersion: '20261020rd21',
     jsFile: 'health-news.js',
-    jsVersion: '20261201blog1',
+    jsVersion: '20261202blog1',
     listHtml: 'health-news-list.html',
+    extraCss: [
+      { file: 'redesign-tokens.css', version: '20261020rd27' },
+      { file: 'redesign-article.css', version: '20261202blog1' },
+    ],
+    extraJs: [{ file: 'redesign-article.js', version: '20261202blog1' }],
   },
   'politics-news': {
     label: '정치뉴스',
