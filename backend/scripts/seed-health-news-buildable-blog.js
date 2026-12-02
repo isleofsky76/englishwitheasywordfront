@@ -39,7 +39,6 @@ function buildBlogMessage() {
 <p>이 중에서 특히 눈에 띄는 것은 기억력 챔피언이 소개한 기법들입니다. 외워야 할 것을 생생한 장면이나 이야기로 바꾸면 단순히 반복해서 외울 때보다 훨씬 오래 남는다는 것이 핵심입니다. 다만 플래시카드처럼 복습만 하는 도구에 기대기보다, 처음 외울 때 제대로 새겨 두는 과정이 먼저라고 강조합니다.</p>
 <p>기사는 결국 잠으로 마무리됩니다. 낮에 배운 내용은 밤에 자는 동안 기억으로 자리 잡기 때문에, 충분한 수면이 그 어떤 기법보다 기본이라는 것입니다. 시험 전날 밤을 새우는 것은 오히려 손해라는 조언도 덧붙입니다.</p>
 <p class="blog-source">참고 기사: <a href="https://www.theguardian.com/lifeandstyle/2026/nov/01/how-to-improve-your-memory-10-easy-enjoyable-expert-tips-from-reading-a-book-to-getting-more-sleep" target="_blank" rel="noopener noreferrer">The Guardian, Sarah Phillips, "How to improve your memory: 10 easy, enjoyable expert tips – from reading a book to getting more sleep" (2026년 11월 1일)</a></p>
-<p class="blog-yt-simple"><a href="https://www.youtube.com/watch?v=bIKxLCK2Tso" target="_blank" rel="noopener noreferrer">${YT_ICON} 유튜브로 듣기</a></p>
 <h2>기사 속 주요 표현</h2>
 <ol class="glance">
   <li>buildable — 키울 수 있는, 쌓아 올릴 수 있는</li>
@@ -52,6 +51,7 @@ function buildBlogMessage() {
   <li>mnemonics — 기억술, 암기법</li>
   <li>prospective memory — 미래기억(앞으로 할 일을 기억하는 능력)</li>
 </ol>
+<p class="blog-yt-simple"><a href="https://www.youtube.com/watch?v=bIKxLCK2Tso" target="_blank" rel="noopener noreferrer">${YT_ICON} 유튜브로 듣기</a></p>
 </article>`;
 }
 
