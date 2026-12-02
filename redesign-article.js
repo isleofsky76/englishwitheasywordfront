@@ -5,7 +5,7 @@
 (function (global) {
   'use strict';
 
-  var ASSET_VER = '20261202blog1';
+  var ASSET_VER = '20261202blog2';
   var BOARD_FOOTER_VER = '20261201board4';
   var QUIZ_TRACK_VER = '20261109quiz3';
   var SITE_FOOTER_VER = '20261112dark2';
@@ -1869,6 +1869,30 @@
     }).join('');
   }
 
+  /** 블로그 양식 — 본문 맨 아래 가운데: 댓글 · 글쓰기 · 조회 · 추천 */
+  function buildBlogBottomActions(post) {
+    var viewsN = parseInt(post && post.views, 10);
+    if (!Number.isFinite(viewsN) || viewsN < 0) viewsN = 0;
+    var likesN = parseInt(post && post.likes, 10);
+    if (!Number.isFinite(likesN) || likesN < 0) likesN = 0;
+    return (
+      '<div class="rd-article-actions rd-article-actions--blog-bottom">' +
+        '<div class="rd-article-action-tools">' +
+          '<div class="board-comments-root" data-board-comments-root></div>' +
+          '<div class="rd-article-stats" id="rd-engagement-host" aria-label="조회와 추천">' +
+            '<span class="rd-article-stat">조회 <strong class="rd-stat-views" data-rd-views>' +
+              viewsN +
+            '</strong></span>' +
+            '<div class="viewpost-like-row rd-article-stats-like">' +
+              '<div id="viewpost-like-box" class="viewpost-like-box" aria-live="polite"></div>' +
+            '</div>' +
+            '<span class="post-meta-likes-num" hidden>' + likesN + '</span>' +
+          '</div>' +
+        '</div>' +
+      '</div>'
+    );
+  }
+
   /** header-only(영어 명언 등): 본문 유지 + 함께 읽기(본문 아래) */
   function renderHeaderOnlyWithRelated(container, post, options) {
     if (!container || !post) return false;
@@ -1880,6 +1904,9 @@
     var bodyHtml = options.convertedMessage != null
       ? options.convertedMessage
       : String(post.message || '');
+    var blogActions = options.blogBottomActions
+      ? buildBlogBottomActions(post)
+      : '';
     var relatedBlock =
       '<section class="rd-blog-related" aria-label="함께 읽기">' +
         '<h2 class="rd-blog-related-title">함께 읽기</h2>' +
@@ -1897,12 +1924,16 @@
           '<div id="post-message" class="rd-article-fallback post-message-body cm-blog">' +
             (bodyHtml || '<span style="color:#999;">내용이 없습니다.</span>') +
           '</div>' +
+          blogActions +
           relatedBlock +
           '<div id="rd-board-footer-host" class="rd-board-footer-host"></div>' +
           '<div class="rd-blog-promo" id="rd-ad-host"></div>' +
         '</div>' +
       '</div>';
     mountArticleBoardFooter(container, options.boardKey);
+    if (options.blogBottomActions) {
+      mountNewsArticleComments(post, options.boardKey);
+    }
     return true;
   }
 
@@ -2064,6 +2095,7 @@
         convertedMessage: blogHtml,
         related: options.related || [],
         boardKey: options.boardKey,
+        blogBottomActions: true,
       });
       if (!(options.related && options.related.length)) {
         fetchRelatedSidebar(post, options, cfg);
