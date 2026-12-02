@@ -1206,9 +1206,10 @@ async function findEntryBySlug(req, res, Model, label) {
       return res.status(503).json({ error: 'MongoDB 연결이 되지 않았습니다.' });
     }
     /* password 필드는 조회에서 제외 (UX-031) */
-    const entry = await Model.findOne({ slug: req.params.slug }).select(
-      '-password -passwordHash -likedFingerprints'
-    );
+    /* 동일 slug 중복 시 최신 글 우선 (옛 카드본이 블로그본을 가리는 사고 방지) */
+    const entry = await Model.findOne({ slug: req.params.slug })
+      .sort({ _id: -1 })
+      .select('-password -passwordHash -likedFingerprints');
     if (!entry) return res.status(404).json({ error: 'Post not found' });
     res.status(200).json({ entry });
   } catch (error) {

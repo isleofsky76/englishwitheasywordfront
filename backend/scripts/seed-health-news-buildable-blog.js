@@ -14,7 +14,7 @@ const YT_ICON = `<svg class="rd-btn-yt-icon" viewBox="0 0 28 20" aria-hidden="tr
 </svg>`;
 
 const SLUG = 'buildable-conducive-to-frazzled-distractor-cram-related-words';
-const PASSWORD = `seed_health-news_${SLUG}`;
+const PASSWORD = `seed_health_news_${SLUG.slice(0, 48)}`;
 const DATE = '2026-12-02';
 
 function buildBlogMessage() {
