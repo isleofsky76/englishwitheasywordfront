@@ -4364,16 +4364,26 @@ app.post('/economy-news/delete-by-slug', async (req, res) => {
     return res.status(400).json({ error: 'slug and password are required' });
   }
   try {
-    const entry = await EconomyNewsEntry.findOne({ slug });
-    if (!entry) {
+    /* 동일 slug 여러 건일 때 최신부터 비밀번호 맞는 것만 삭제 */
+    const entries = await EconomyNewsEntry.find({ slug }).sort({ _id: -1 });
+    if (!entries.length) {
       return res.json({ deleted: 0 });
     }
-    const isMatch = await safeBcryptCompare(password, entry.password);
-    if (!isMatch) {
+    let deleted = 0;
+    let sawInvalid = false;
+    for (const entry of entries) {
+      const isMatch = await safeBcryptCompare(password, entry.password);
+      if (!isMatch) {
+        sawInvalid = true;
+        continue;
+      }
+      await EconomyNewsEntry.findByIdAndDelete(entry._id);
+      deleted += 1;
+    }
+    if (deleted === 0 && sawInvalid) {
       return res.status(403).json({ error: 'Invalid password' });
     }
-    await EconomyNewsEntry.findByIdAndDelete(entry._id);
-    res.json({ deleted: 1 });
+    res.json({ deleted });
   } catch (error) {
     console.error('economy-news/delete-by-slug 오류:', error);
     res.status(500).json({ error: 'Error deleting economy news entry' });

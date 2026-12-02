@@ -631,6 +631,31 @@ async function loadEconomyStaticFeedEntries() {
     return [];
 }
 
+/** feed.json의 최초·변경일, 그리고 블로그본 message를 API 글에 덮어씀(옛 카드본 가림 방지) */
+async function mergePublishDatesFromFeed(post) {
+    if (!post || !post.slug) return post;
+    try {
+        const entries = await loadEconomyStaticFeedEntries();
+        const feedEntry = entries.find((e) => e && e.slug === post.slug);
+        if (!feedEntry) return post;
+        if (feedEntry.date) post.date = feedEntry.date;
+        if (feedEntry.updatedAt || feedEntry.dateModified) {
+            post.updatedAt = feedEntry.updatedAt || feedEntry.dateModified;
+            post.dateModified = post.updatedAt;
+        }
+        const feedMsg = String(feedEntry.message || '');
+        const apiMsg = String(post.message || '');
+        if (feedMsg.includes('blog-body') && !apiMsg.includes('blog-body')) {
+            post.message = feedEntry.message;
+            if (feedEntry.title) post.title = feedEntry.title;
+            if (feedEntry.metaDescription) post.metaDescription = feedEntry.metaDescription;
+        }
+    } catch (e) {
+        console.warn('feed 병합 스킵:', e.message);
+    }
+    return post;
+}
+
 async function loadPost() {
     const params = new URLSearchParams(window.location.search);
     const slug = window.ViewpostSeo
@@ -725,6 +750,8 @@ async function loadPost() {
         }
 
         if (slug) console.log(`📌 slug "${slug}"로 게시글 로드`);
+
+        post = await mergePublishDatesFromFeed(post);
 
         // 조회수 증가 API 호출
         try {
@@ -1012,7 +1039,7 @@ function rdLoadScript(src) {
         if (!window.BoardListConfig) await rdLoadScript(base + 'board-list-config.js?v=20261020auto2');
                 /* SEO 페이지가 이미 최신 redesign을 넣었으면 구버전을 다시 받지 않음 */
         if (!window.__RD_ARTICLE_TTS3) {
-            await rdLoadScript(base + 'redesign-article.js?v=20261201blog15');
+            await rdLoadScript(base + 'redesign-article.js?v=20261202blog6');
         }
     } catch (e) { console.warn(e); }
     loadPost();
