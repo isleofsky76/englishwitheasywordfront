@@ -5,7 +5,7 @@
 (function (global) {
   'use strict';
 
-  var ASSET_VER = '20261202blog3';
+  var ASSET_VER = '20261202blog6';
   var BOARD_FOOTER_VER = '20261201board4';
   var QUIZ_TRACK_VER = '20261109quiz3';
   var SITE_FOOTER_VER = '20261112dark2';
@@ -117,6 +117,32 @@
     } catch (e) {
       return '';
     }
+  }
+
+  function sameCalendarDay(a, b) {
+    try {
+      var da = new Date(a);
+      var db = new Date(b);
+      if (isNaN(da.getTime()) || isNaN(db.getTime())) return false;
+      return da.getFullYear() === db.getFullYear() &&
+        da.getMonth() === db.getMonth() &&
+        da.getDate() === db.getDate();
+    } catch (e) {
+      return false;
+    }
+  }
+
+  /** 최초 게시일 + 있으면 (변경 YYYY.MM.DD) */
+  function formatPublishedLabel(post) {
+    var published = post && post.date;
+    var updated = post && (post.updatedAt || post.dateModified || post.dateUpdated);
+    var base = formatDate(published);
+    if (!base) return '';
+    var upd = formatDate(updated);
+    if (upd && published && updated && !sameCalendarDay(published, updated)) {
+      return base + ' (변경 ' + upd + ')';
+    }
+    return base;
   }
 
   function stripHtml(html) {
@@ -1619,7 +1645,7 @@
     var title = Config ? Config.cleanTitle(post, cfg && cfg.key) : String(post.title || '제목 없음');
     var sourceFull = extractSourceFull(html);
     var source = resolveSource(post, cfg, html) || shortSourceLabel(sourceFull);
-    var date = formatDate(post.date);
+    var date = formatPublishedLabel(post);
     var newsBoard = !!(cfg && cfg.navGroup === 'news');
     var synonymMode = cfg.key === 'english-synonym';
     /* 뉴스·연관단어: 아래에 예문/단어 카드가 있어 제목·단어 나열 요약은 생략 */

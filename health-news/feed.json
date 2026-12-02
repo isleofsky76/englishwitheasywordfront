@@ -22,7 +22,8 @@
       "views": 0,
       "likes": 0,
       "nickname": "admin",
-      "isSecret": false
+      "isSecret": false,
+      "updatedAt": "2026-12-02T00:00:00.000Z"
     },
     {
       "_id": "static-neuropathy-ischemic-impairment-underlying-clinical-trial-data-related-words",
@@ -34,7 +35,8 @@
       "views": 0,
       "likes": 0,
       "nickname": "admin",
-      "isSecret": false
+      "isSecret": false,
+      "updatedAt": "2026-12-02T00:00:00.000Z"
     }
   ]
 }

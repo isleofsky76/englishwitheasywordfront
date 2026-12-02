@@ -631,6 +631,24 @@ async function loadSportsStaticFeedEntries() {
     return [];
 }
 
+/** feed.json의 최초 게시일·변경일을 API 글에 덮어씀 */
+async function mergePublishDatesFromFeed(post) {
+    if (!post || !post.slug) return post;
+    try {
+        const entries = await loadSportsStaticFeedEntries();
+        const feedEntry = entries.find((e) => e && e.slug === post.slug);
+        if (!feedEntry) return post;
+        if (feedEntry.date) post.date = feedEntry.date;
+        if (feedEntry.updatedAt || feedEntry.dateModified) {
+            post.updatedAt = feedEntry.updatedAt || feedEntry.dateModified;
+            post.dateModified = post.updatedAt;
+        }
+    } catch (e) {
+        console.warn('feed 날짜 병합 스킵:', e.message);
+    }
+    return post;
+}
+
 async function loadPost() {
     const params = new URLSearchParams(window.location.search);
     const slug = window.ViewpostSeo
@@ -725,6 +743,8 @@ async function loadPost() {
         }
 
         if (slug) console.log(`📌 slug "${slug}"로 게시글 로드`);
+
+        post = await mergePublishDatesFromFeed(post);
 
         // 조회수 증가 API 호출
         try {

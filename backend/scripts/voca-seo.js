@@ -127,13 +127,13 @@ export const BOARD_SEO = {
     cssFile: 'news-voca.css',
     cssVersion: '20261020rd21',
     jsFile: 'health-news.js',
-    jsVersion: '20261202blog3',
+    jsVersion: '20261202blog6',
     listHtml: 'health-news-list.html',
     extraCss: [
       { file: 'redesign-tokens.css', version: '20261020rd27' },
-      { file: 'redesign-article.css', version: '20261202blog3' },
+      { file: 'redesign-article.css', version: '20261202blog6' },
     ],
-    extraJs: [{ file: 'redesign-article.js', version: '20261202blog3' }],
+    extraJs: [{ file: 'redesign-article.js', version: '20261202blog6' }],
   },
   'politics-news': {
     label: '정치뉴스',
@@ -331,11 +331,42 @@ const BOARD_STATIC_MESSAGE_CLASS = {
   'calm-mind': 'post-message-body cm-blog',
 };
 
-function formatStaticMetaDateTime(datePublished) {
+function parseSeoDate(raw) {
+  if (!raw) return null;
+  const s = String(raw);
+  const d = new Date(/^\d{4}-\d{2}-\d{2}$/.test(s) ? `${s}T00:00:00` : s);
+  return Number.isNaN(d.getTime()) ? null : d;
+}
+
+function formatSeoDateOnly(dateVal) {
+  const d = parseSeoDate(dateVal);
+  if (!d) return '';
+  const y = d.getFullYear();
+  const m = ('0' + (d.getMonth() + 1)).slice(-2);
+  const day = ('0' + d.getDate()).slice(-2);
+  return `${y}.${m}.${day}`;
+}
+
+function sameSeoCalendarDay(a, b) {
+  const da = parseSeoDate(a);
+  const db = parseSeoDate(b);
+  if (!da || !db) return false;
+  return (
+    da.getFullYear() === db.getFullYear() &&
+    da.getMonth() === db.getMonth() &&
+    da.getDate() === db.getDate()
+  );
+}
+
+function formatStaticMetaDateTime(datePublished, dateModified) {
   if (!datePublished) return '-';
-  const raw = String(datePublished);
-  const d = new Date(/^\d{4}-\d{2}-\d{2}$/.test(raw) ? `${raw}T00:00:00` : raw);
-  if (Number.isNaN(d.getTime())) return raw;
+  const pubOnly = formatSeoDateOnly(datePublished);
+  if (dateModified && pubOnly && !sameSeoCalendarDay(datePublished, dateModified)) {
+    const modOnly = formatSeoDateOnly(dateModified);
+    if (modOnly) return `${pubOnly} (변경 ${modOnly})`;
+  }
+  const d = parseSeoDate(datePublished);
+  if (!d) return String(datePublished);
   const y = d.getFullYear();
   const m = ('0' + (d.getMonth() + 1)).slice(-2);
   const day = ('0' + d.getDate()).slice(-2);
@@ -419,7 +450,8 @@ export function buildStaticPostMainHtml(config, boardPath) {
 
   const title = escapeHtml(config.title || '제목 없음');
   const datePublished = config.datePublished || toIsoDateOnly();
-  const dateTimeStr = formatStaticMetaDateTime(datePublished);
+  const dateModified = config.dateModified || config.updatedAt || '';
+  const dateTimeStr = formatStaticMetaDateTime(datePublished, dateModified);
   const meta = `<p id="post-meta"><time datetime="${escapeHtml(String(datePublished))}">${escapeHtml(dateTimeStr)}</time><span class="post-meta-sep" aria-hidden="true"> · </span><span class="post-meta-part">조회 <span class="post-meta-views-num">0</span></span><span class="post-meta-sep" aria-hidden="true"> · </span><span class="post-meta-part">추천수 <span class="post-meta-likes-num">0</span></span></p>`;
 
   return `        <header id="post-header">
@@ -431,9 +463,10 @@ export function buildStaticPostMainHtml(config, boardPath) {
         </article>`;
 }
 
-export function buildArticleJsonLd({ title, slug, boardPath, metaDescription, datePublished }) {
+export function buildArticleJsonLd({ title, slug, boardPath, metaDescription, datePublished, dateModified }) {
   const headline = String(title || '').replace(/^\[(AP|CNN|BBC)\]\s*/i, '').trim();
   const pageUrl = `${SITE_ORIGIN}/${boardPath}/${slug}/`;
+  const published = datePublished || toIsoDateOnly();
   return {
     '@context': 'https://schema.org',
     '@type': 'Article',
@@ -441,8 +474,8 @@ export function buildArticleJsonLd({ title, slug, boardPath, metaDescription, da
     description: metaDescription,
     author: { '@type': 'Organization', name: '시사영단어', alternateName: 'News English Lab' },
     publisher: { '@type': 'Organization', name: '시사영단어', alternateName: 'News English Lab', url: SITE_ORIGIN },
-    datePublished: datePublished || toIsoDateOnly(),
-    dateModified: datePublished || toIsoDateOnly(),
+    datePublished: published,
+    dateModified: dateModified || published,
     mainEntityOfPage: { '@type': 'WebPage', '@id': pageUrl },
     inLanguage: ['ko', 'en'],
   };
@@ -607,8 +640,9 @@ export function buildSeoPageHtml(boardPath, config) {
   const { title, slug, metaDescription } = config;
   const pageUrl = `${SITE_ORIGIN}/${boardPath}/${slug}/`;
   const datePublished = config.datePublished || toIsoDateOnly();
+  const dateModified = config.dateModified || config.updatedAt || '';
   const docTitle = `${title} | ${board.label} · 시사영단어`;
-  const jsonLd = buildArticleJsonLd({ title, slug, boardPath, metaDescription, datePublished });
+  const jsonLd = buildArticleJsonLd({ title, slug, boardPath, metaDescription, datePublished, dateModified });
   const head = buildSeoHead({ docTitle, title, slug, boardPath, metaDescription, pageUrl, jsonLd });
 
   return `<!DOCTYPE html>
@@ -626,7 +660,7 @@ ${(board.extraCss || []).map((c) => `    <link rel="stylesheet" href="../../${c.
     <link rel="stylesheet" href="../../nav-home-menu.css?v=20260617">
     <link rel="stylesheet" href="../../redesign-tokens.css?v=20261020rd27">
     <link rel="stylesheet" href="../../site-masthead.css?v=20261201blog1">
-    <link rel="stylesheet" href="../../redesign-article.css?v=20261202blog3">
+    <link rel="stylesheet" href="../../redesign-article.css?v=${board.jsVersion}">
 ${(board.extraJs || []).some((j) => j.file === 'redesign-article.js') ? `    <link rel="preload" href="../../redesign-article.js?v=${(board.extraJs || []).find((j) => j.file === 'redesign-article.js').version}" as="script">` : ''}
     <style id="rd-fouc-guard">
       /* SEO 구형 본문이 redesign 전에 깜빡이지 않도록 (!important 금지: 키프레임 fallback이 무시됨) */
@@ -682,7 +716,7 @@ ${buildStaticPostMainHtml(config, boardPath)}
     </main>
     <script src="../../page30-api-config.js"></script>
     <script src="../../viewpost-seo.js?v=20261111date1"></script>
-    <script src="../../viewpost-meta.js?v=20260627"></script>
+    <script src="../../viewpost-meta.js?v=20261202date1"></script>
     <script src="../../viewpost-like.js?v=20261115engage1"></script>
     <script src="../../viewpost-rd-ready.js?v=20261020rd24"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
@@ -962,12 +996,16 @@ export function updateSitemap(slugEntries) {
 
 export function applySeoAfterUpload(boardPath, config) {
   if (!config.slug || !config.metaDescription) return null;
+  const datePublished = config.datePublished || toIsoDateOnly();
+  const dateModified = config.dateModified || config.updatedAt || '';
   const seoPath = BOARD_SEO[boardPath]
     ? writeSeoPage(boardPath, {
         title: config.title,
         slug: config.slug,
         metaDescription: config.metaDescription,
-        datePublished: config.datePublished || toIsoDateOnly(),
+        datePublished,
+        dateModified,
+        updatedAt: dateModified,
         message: config.message,
         pairs: config.pairs,
         trackWords: config.trackWords,
@@ -981,7 +1019,7 @@ export function applySeoAfterUpload(boardPath, config) {
   const sitemapPath = updateSitemap({
     boardPath,
     slug: config.slug,
-    lastmod: config.datePublished || toIsoDateOnly(),
+    lastmod: dateModified || datePublished,
   });
   return { sitemapPath, seoPath, url: sitemapUrlForSlug(boardPath, config.slug) };
 }

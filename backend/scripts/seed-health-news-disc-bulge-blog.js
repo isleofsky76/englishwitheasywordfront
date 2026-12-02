@@ -16,6 +16,7 @@ const YT_ICON = `<svg class="rd-btn-yt-icon" viewBox="0 0 28 20" aria-hidden="tr
 const SLUG = 'disc-bulge-twinge-sedentary-correlate-undulating-related-words';
 const PASSWORD = `seed_health_news_${SLUG.slice(0, 48)}`;
 const DATE = '2026-11-09';
+const UPDATED = '2026-12-02';
 
 function buildBlogMessage() {
   return `<article class="blog-body">
@@ -98,6 +99,7 @@ async function main() {
     slug: SLUG,
     metaDescription: post.metaDescription,
     datePublished: DATE,
+    dateModified: UPDATED,
     message,
   });
   if (seo) {
@@ -112,6 +114,7 @@ async function main() {
     slug: SLUG,
     metaDescription: post.metaDescription,
     date: new Date(DATE).toISOString(),
+    updatedAt: new Date(UPDATED).toISOString(),
     views: 0,
     likes: 0,
     nickname: 'admin',
