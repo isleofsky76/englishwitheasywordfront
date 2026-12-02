@@ -5,7 +5,7 @@
 (function (global) {
   'use strict';
 
-  var ASSET_VER = '20261202blog6';
+  var ASSET_VER = '20261202blog7';
   var BOARD_FOOTER_VER = '20261201board4';
   var QUIZ_TRACK_VER = '20261109quiz3';
   var SITE_FOOTER_VER = '20261112dark2';
@@ -132,7 +132,7 @@
     }
   }
 
-  /** 최초 게시일 + 있으면 (변경 YYYY.MM.DD) */
+  /** 최초 게시일 + 있으면 (updated YYYY.MM.DD) */
   function formatPublishedLabel(post) {
     var published = post && post.date;
     var updated = post && (post.updatedAt || post.dateModified || post.dateUpdated);
@@ -140,7 +140,7 @@
     if (!base) return '';
     var upd = formatDate(updated);
     if (upd && published && updated && !sameCalendarDay(published, updated)) {
-      return base + ' (변경 ' + upd + ')';
+      return base + ' (updated ' + upd + ')';
     }
     return base;
   }
@@ -2185,3 +2185,4 @@
   global.applyRedesignChrome = applyRedesignChrome;
   global.markArticleReady = markArticleReady;
 })(typeof window !== 'undefined' ? window : globalThis);
+

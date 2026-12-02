@@ -70,13 +70,13 @@ export const BOARD_SEO = {
     cssFile: 'news-voca.css',
     cssVersion: '20261020rd21',
     jsFile: 'economy-news.js',
-    jsVersion: '20261202blog6',
+    jsVersion: '20261202blog7',
     listHtml: 'economy-news-list.html',
     extraCss: [
       { file: 'redesign-tokens.css', version: '20261020rd27' },
-      { file: 'redesign-article.css', version: '20261202blog6' },
+      { file: 'redesign-article.css', version: '20261202blog7' },
     ],
-    extraJs: [{ file: 'redesign-article.js', version: '20261202blog6' }],
+    extraJs: [{ file: 'redesign-article.js', version: '20261202blog7' }],
   },
   'travel-news': {
     label: '여행뉴스',
@@ -132,13 +132,13 @@ export const BOARD_SEO = {
     cssFile: 'news-voca.css',
     cssVersion: '20261020rd21',
     jsFile: 'health-news.js',
-    jsVersion: '20261202blog6',
+    jsVersion: '20261202blog7',
     listHtml: 'health-news-list.html',
     extraCss: [
       { file: 'redesign-tokens.css', version: '20261020rd27' },
-      { file: 'redesign-article.css', version: '20261202blog6' },
+      { file: 'redesign-article.css', version: '20261202blog7' },
     ],
-    extraJs: [{ file: 'redesign-article.js', version: '20261202blog6' }],
+    extraJs: [{ file: 'redesign-article.js', version: '20261202blog7' }],
   },
   'politics-news': {
     label: '정치뉴스',
@@ -368,7 +368,7 @@ function formatStaticMetaDateTime(datePublished, dateModified) {
   const pubOnly = formatSeoDateOnly(datePublished);
   if (dateModified && pubOnly && !sameSeoCalendarDay(datePublished, dateModified)) {
     const modOnly = formatSeoDateOnly(dateModified);
-    if (modOnly) return `${pubOnly} (변경 ${modOnly})`;
+    if (modOnly) return `${pubOnly} (updated ${modOnly})`;
   }
   const d = parseSeoDate(datePublished);
   if (!d) return String(datePublished);
@@ -721,7 +721,7 @@ ${buildStaticPostMainHtml(config, boardPath)}
     </main>
     <script src="../../page30-api-config.js"></script>
     <script src="../../viewpost-seo.js?v=20261111date1"></script>
-    <script src="../../viewpost-meta.js?v=20261202date1"></script>
+    <script src="../../viewpost-meta.js?v=20261202date2"></script>
     <script src="../../viewpost-like.js?v=20261115engage1"></script>
     <script src="../../viewpost-rd-ready.js?v=20261020rd24"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
@@ -1028,3 +1028,4 @@ export function applySeoAfterUpload(boardPath, config) {
   });
   return { sitemapPath, seoPath, url: sitemapUrlForSlug(boardPath, config.slug) };
 }
+

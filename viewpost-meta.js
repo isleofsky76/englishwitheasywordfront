@@ -1,6 +1,6 @@
 /**
  * 글 상세 — 제목 아래 메타 (날짜 · 조회 · 추천수)
- * 변경일이 있으면: 최초게시일 (변경 YYYY.MM.DD)
+ * 업데이트일이 있으면: 최초게시일 (updated YYYY.MM.DD)
  */
 (function () {
     function escapeMetaHtml(text) {
@@ -66,7 +66,7 @@
         if (published && updated && !sameCalendarDay(published, updated)) {
             const pub = formatPostMetaDateOnly(published);
             const upd = formatPostMetaDateOnly(updated);
-            if (pub && upd) return pub + ' (변경 ' + upd + ')';
+            if (pub && upd) return pub + ' (updated ' + upd + ')';
         }
         return formatPostMetaDateTime(published);
     }
