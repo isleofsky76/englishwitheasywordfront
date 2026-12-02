@@ -48,6 +48,8 @@ https://englisheasystudy.com/health-news/buildable-conducive-to-frazzled-distrac
 
 ## 렌더 / 배포 규칙
 
+- **먼저** `{slug}.md` + `preview-health-*-blog.html` → **사용자와 미리보기**  
+- API·SEO·push는 사용자가 **올려줘/배포**라고 할 때만
 - `redesign-article.js`: message에 `blog-body` 있으면 블로그 모드  
   - `blogBottomActions: true` · `hideRelated: true`
 - CSS: `redesign-article.css` 의 `.blog-body` / `.rd-article--blog`

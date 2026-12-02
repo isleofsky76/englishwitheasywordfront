@@ -35,7 +35,14 @@ https://englisheasystudy.com/health-news/buildable-conducive-to-frazzled-distrac
 - 라이브에 옛 `nv-text` 카드본으로 되돌리기
 - 동일 slug에 카드본·블로그본 둘 다 남기기 → 삭제 후 블로그만
 
-## 배포
+## 작업 순서 (필수)
+
+1. `{slug}.md` 초안 + `preview-health-*-blog.html` 생성  
+2. **사용자와 미리보기 검토** — 수정 반영  
+3. 사용자가 **올려줘 / 배포** 할 때만 아래 배포 진행  
+   → 미리보기 전 API·SEO·push **금지**
+
+## 배포 (확인 후만)
 
 1. message = `.blog-body` HTML (`TEMPLATE.md` 골격)  
 2. API 업로드 (건강 password: `seed_health_news_` + `slug.slice(0, 48)`)  
