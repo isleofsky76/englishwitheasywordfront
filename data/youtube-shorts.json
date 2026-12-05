@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T20:35:32.259Z",
+  "updatedAt": "2026-12-05T20:11:28.803Z",
   "channelId": "UC4LbF7X56QIHL3Oejt8kuyw",
   "handle": "@istudyeng",
   "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4LbF7X56QIHL3Oejt8kuyw",
@@ -8,6 +8,58 @@
   "todayOnly": false,
   "categorizedOnly": true,
   "items": [
+    {
+      "videoId": "dSCNR96bP1A",
+      "category": "연관단어",
+      "label": "연관단어",
+      "href": "english-synonym-list.html",
+      "title": "워렌버핏",
+      "rawTitle": "연관단어 | 워렌버핏",
+      "publishedAt": "2026-12-05T12:00:15+00:00",
+      "publishedKst": "2026-12-05",
+      "thumbnail": "https://i.ytimg.com/vi/dSCNR96bP1A/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/dSCNR96bP1A",
+      "watchUrl": "https://www.youtube.com/watch?v=dSCNR96bP1A"
+    },
+    {
+      "videoId": "t5yv7IQimWs",
+      "category": "국제",
+      "label": "국제",
+      "href": "news-voca-list.html",
+      "title": "워렌버핏",
+      "rawTitle": "영어작문 | 워렌버핏",
+      "publishedAt": "2026-12-05T12:00:03+00:00",
+      "publishedKst": "2026-12-05",
+      "thumbnail": "https://i.ytimg.com/vi/t5yv7IQimWs/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/t5yv7IQimWs",
+      "watchUrl": "https://www.youtube.com/watch?v=t5yv7IQimWs"
+    },
+    {
+      "videoId": "uQi9caQMKYw",
+      "category": "연관단어",
+      "label": "연관단어",
+      "href": "english-synonym-list.html",
+      "title": "AI의 군사적 활용",
+      "rawTitle": "연관단어 | AI의 군사적 활용",
+      "publishedAt": "2026-12-05T01:00:26+00:00",
+      "publishedKst": "2026-12-05",
+      "thumbnail": "https://i.ytimg.com/vi/uQi9caQMKYw/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/uQi9caQMKYw",
+      "watchUrl": "https://www.youtube.com/watch?v=uQi9caQMKYw"
+    },
+    {
+      "videoId": "wT-DQIBwrQM",
+      "category": "연관단어",
+      "label": "연관단어",
+      "href": "english-synonym-list.html",
+      "title": "AI  위험과 통제 불능",
+      "rawTitle": "연관단어 | AI  위험과 통제 불능",
+      "publishedAt": "2026-12-05T01:00:08+00:00",
+      "publishedKst": "2026-12-05",
+      "thumbnail": "https://i.ytimg.com/vi/wT-DQIBwrQM/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/wT-DQIBwrQM",
+      "watchUrl": "https://www.youtube.com/watch?v=wT-DQIBwrQM"
+    },
     {
       "videoId": "RtZvEMgrc6I",
       "category": "연관단어",
@@ -33,58 +85,6 @@
       "thumbnail": "https://i.ytimg.com/vi/V_7kgoiDr90/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/V_7kgoiDr90",
       "watchUrl": "https://www.youtube.com/watch?v=V_7kgoiDr90"
-    },
-    {
-      "videoId": "Lo1-zWMaIgs",
-      "category": "국제",
-      "label": "국제",
-      "href": "news-voca-list.html",
-      "title": "이코노미스트 올해의 맥싱",
-      "rawTitle": "국제 | 이코노미스트 올해의 맥싱",
-      "publishedAt": "2026-12-04T12:00:05+00:00",
-      "publishedKst": "2026-12-04",
-      "thumbnail": "https://i.ytimg.com/vi/Lo1-zWMaIgs/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/Lo1-zWMaIgs",
-      "watchUrl": "https://www.youtube.com/watch?v=Lo1-zWMaIgs"
-    },
-    {
-      "videoId": "FFrgXoQhHXU",
-      "category": "미국",
-      "label": "미국",
-      "href": "us-news-list.html",
-      "title": "젠슨 황 청문회",
-      "rawTitle": "미국 | 젠슨 황 청문회",
-      "publishedAt": "2026-12-04T01:05:54+00:00",
-      "publishedKst": "2026-12-04",
-      "thumbnail": "https://i.ytimg.com/vi/FFrgXoQhHXU/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/FFrgXoQhHXU",
-      "watchUrl": "https://www.youtube.com/watch?v=FFrgXoQhHXU"
-    },
-    {
-      "videoId": "-wckbBgmLf8",
-      "category": "연관단어",
-      "label": "연관단어",
-      "href": "english-synonym-list.html",
-      "title": "청문회",
-      "rawTitle": "연관단어 | 청문회",
-      "publishedAt": "2026-12-04T01:00:38+00:00",
-      "publishedKst": "2026-12-04",
-      "thumbnail": "https://i.ytimg.com/vi/-wckbBgmLf8/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/-wckbBgmLf8",
-      "watchUrl": "https://www.youtube.com/watch?v=-wckbBgmLf8"
-    },
-    {
-      "videoId": "bFONlDfso4E",
-      "category": "산업",
-      "label": "산업",
-      "href": "industry-news-list.html",
-      "title": "앤트로픽 투자 설명서 초안",
-      "rawTitle": "산업 | 앤트로픽 투자 설명서 초안",
-      "publishedAt": "2026-12-03T12:00:36+00:00",
-      "publishedKst": "2026-12-03",
-      "thumbnail": "https://i.ytimg.com/vi/bFONlDfso4E/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/bFONlDfso4E",
-      "watchUrl": "https://www.youtube.com/watch?v=bFONlDfso4E"
     }
   ]
 }
