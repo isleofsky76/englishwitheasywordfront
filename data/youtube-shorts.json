@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T01:41:39.093Z",
+  "updatedAt": "2026-12-08T23:23:52.480Z",
   "channelId": "UC4LbF7X56QIHL3Oejt8kuyw",
   "handle": "@istudyeng",
   "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4LbF7X56QIHL3Oejt8kuyw",
@@ -8,6 +8,32 @@
   "todayOnly": false,
   "categorizedOnly": true,
   "items": [
+    {
+      "videoId": "qjmOmfhL2rM",
+      "category": "산업",
+      "label": "산업",
+      "href": "industry-news-list.html",
+      "title": "테슬라 스페이스 X 합병 무산",
+      "rawTitle": "산업 | 테슬라 스페이스 X 합병 무산",
+      "publishedAt": "2026-12-08T12:00:31+00:00",
+      "publishedKst": "2026-12-08",
+      "thumbnail": "https://i.ytimg.com/vi/qjmOmfhL2rM/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/qjmOmfhL2rM",
+      "watchUrl": "https://www.youtube.com/watch?v=qjmOmfhL2rM"
+    },
+    {
+      "videoId": "GGhUXza5TtI",
+      "category": "국제",
+      "label": "국제",
+      "href": "news-voca-list.html",
+      "title": "테슬라 스페이스 X합병 중단",
+      "rawTitle": "영어작문 | 테슬라 스페이스 X합병 중단",
+      "publishedAt": "2026-12-08T12:00:02+00:00",
+      "publishedKst": "2026-12-08",
+      "thumbnail": "https://i.ytimg.com/vi/GGhUXza5TtI/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/GGhUXza5TtI",
+      "watchUrl": "https://www.youtube.com/watch?v=GGhUXza5TtI"
+    },
     {
       "videoId": "HhGzc4a1yOo",
       "category": "연관단어",
@@ -59,32 +85,6 @@
       "thumbnail": "https://i.ytimg.com/vi/3XKxaiubuxg/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/3XKxaiubuxg",
       "watchUrl": "https://www.youtube.com/watch?v=3XKxaiubuxg"
-    },
-    {
-      "videoId": "NsKK7Nr5QlE",
-      "category": "국제",
-      "label": "국제",
-      "href": "news-voca-list.html",
-      "title": "이스라엘 야당, 네타냐후 축출할 정부 구성에 합의",
-      "rawTitle": "국제 | 이스라엘 야당, 네타냐후 축출할 정부 구성에 합의",
-      "publishedAt": "2026-12-07T12:00:01+00:00",
-      "publishedKst": "2026-12-07",
-      "thumbnail": "https://i.ytimg.com/vi/NsKK7Nr5QlE/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/NsKK7Nr5QlE",
-      "watchUrl": "https://www.youtube.com/watch?v=NsKK7Nr5QlE"
-    },
-    {
-      "videoId": "XQ67ioZ1Vb0",
-      "category": "연관단어",
-      "label": "연관단어",
-      "href": "english-synonym-list.html",
-      "title": "AI 시대 노동시장",
-      "rawTitle": "연관단어 | AI 시대 노동시장",
-      "publishedAt": "2026-12-07T01:00:31+00:00",
-      "publishedKst": "2026-12-07",
-      "thumbnail": "https://i.ytimg.com/vi/XQ67ioZ1Vb0/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/XQ67ioZ1Vb0",
-      "watchUrl": "https://www.youtube.com/watch?v=XQ67ioZ1Vb0"
     }
   ]
 }
