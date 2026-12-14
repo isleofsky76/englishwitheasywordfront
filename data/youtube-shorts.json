@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T04:10:34.664Z",
+  "updatedAt": "2026-12-14T03:35:49.821Z",
   "channelId": "UC4LbF7X56QIHL3Oejt8kuyw",
   "handle": "@istudyeng",
   "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4LbF7X56QIHL3Oejt8kuyw",
@@ -8,6 +8,58 @@
   "todayOnly": false,
   "categorizedOnly": true,
   "items": [
+    {
+      "videoId": "4Fr3_cIr1i8",
+      "category": "연관단어",
+      "label": "연관단어",
+      "href": "english-synonym-list.html",
+      "title": "G20 정상회의",
+      "rawTitle": "연관단어 | G20 정상회의",
+      "publishedAt": "2026-12-14T01:00:22+00:00",
+      "publishedKst": "2026-12-14",
+      "thumbnail": "https://i.ytimg.com/vi/4Fr3_cIr1i8/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/4Fr3_cIr1i8",
+      "watchUrl": "https://www.youtube.com/watch?v=4Fr3_cIr1i8"
+    },
+    {
+      "videoId": "94fNvAgKfpg",
+      "category": "연관단어",
+      "label": "연관단어",
+      "href": "english-synonym-list.html",
+      "title": "배경",
+      "rawTitle": "연관단어 | 배경",
+      "publishedAt": "2026-12-14T01:00:13+00:00",
+      "publishedKst": "2026-12-14",
+      "thumbnail": "https://i.ytimg.com/vi/94fNvAgKfpg/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/94fNvAgKfpg",
+      "watchUrl": "https://www.youtube.com/watch?v=94fNvAgKfpg"
+    },
+    {
+      "videoId": "e-WneCOAbkk",
+      "category": "산업",
+      "label": "산업",
+      "href": "industry-news-list.html",
+      "title": "인간형 로봇이 생각보다 훨씬 빨리 다가오고 있습니다.",
+      "rawTitle": "산업 | 인간형 로봇이 생각보다 훨씬 빨리 다가오고 있습니다.",
+      "publishedAt": "2026-12-13T12:00:37+00:00",
+      "publishedKst": "2026-12-13",
+      "thumbnail": "https://i.ytimg.com/vi/e-WneCOAbkk/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/e-WneCOAbkk",
+      "watchUrl": "https://www.youtube.com/watch?v=e-WneCOAbkk"
+    },
+    {
+      "videoId": "LkUVkEs0PHQ",
+      "category": "연관단어",
+      "label": "연관단어",
+      "href": "english-synonym-list.html",
+      "title": "인간형 로봇",
+      "rawTitle": "연관단어 | 인간형 로봇",
+      "publishedAt": "2026-12-13T12:00:34+00:00",
+      "publishedKst": "2026-12-13",
+      "thumbnail": "https://i.ytimg.com/vi/LkUVkEs0PHQ/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/LkUVkEs0PHQ",
+      "watchUrl": "https://www.youtube.com/watch?v=LkUVkEs0PHQ"
+    },
     {
       "videoId": "BzK8i78ECbQ",
       "category": "연관단어",
@@ -33,58 +85,6 @@
       "thumbnail": "https://i.ytimg.com/vi/_DhU3854mno/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/_DhU3854mno",
       "watchUrl": "https://www.youtube.com/watch?v=_DhU3854mno"
-    },
-    {
-      "videoId": "3LHd64wP4dA",
-      "category": "국제",
-      "label": "국제",
-      "href": "news-voca-list.html",
-      "title": "세르비아 폭발물 공장에서 발생한 대규모 폭발",
-      "rawTitle": "핵심어휘 | 세르비아 폭발물 공장에서 발생한 대규모 폭발",
-      "publishedAt": "2026-12-12T13:00:05+00:00",
-      "publishedKst": "2026-12-12",
-      "thumbnail": "https://i.ytimg.com/vi/3LHd64wP4dA/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/3LHd64wP4dA",
-      "watchUrl": "https://www.youtube.com/watch?v=3LHd64wP4dA"
-    },
-    {
-      "videoId": "OybPD8K8Ulc",
-      "category": "연관단어",
-      "label": "연관단어",
-      "href": "english-synonym-list.html",
-      "title": "해안선",
-      "rawTitle": "연관단어 | 해안선",
-      "publishedAt": "2026-12-12T12:00:30+00:00",
-      "publishedKst": "2026-12-12",
-      "thumbnail": "https://i.ytimg.com/vi/OybPD8K8Ulc/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/OybPD8K8Ulc",
-      "watchUrl": "https://www.youtube.com/watch?v=OybPD8K8Ulc"
-    },
-    {
-      "videoId": "hfB06OQDSfI",
-      "category": "연관단어",
-      "label": "연관단어",
-      "href": "english-synonym-list.html",
-      "title": "외교",
-      "rawTitle": "연관단어 | 외교",
-      "publishedAt": "2026-12-12T12:00:25+00:00",
-      "publishedKst": "2026-12-12",
-      "thumbnail": "https://i.ytimg.com/vi/hfB06OQDSfI/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/hfB06OQDSfI",
-      "watchUrl": "https://www.youtube.com/watch?v=hfB06OQDSfI"
-    },
-    {
-      "videoId": "ugdYCUlfNrI",
-      "category": "연관단어",
-      "label": "연관단어",
-      "href": "english-synonym-list.html",
-      "title": "부동산",
-      "rawTitle": "연관단어 | 부동산",
-      "publishedAt": "2026-12-12T12:00:06+00:00",
-      "publishedKst": "2026-12-12",
-      "thumbnail": "https://i.ytimg.com/vi/ugdYCUlfNrI/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/ugdYCUlfNrI",
-      "watchUrl": "https://www.youtube.com/watch?v=ugdYCUlfNrI"
     }
   ]
 }
