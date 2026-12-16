@@ -38,9 +38,9 @@ body.rd-article.rd-article--header-only #post-container,
 body.rd-article.rd-article--header-only main#post-container,
 body.rd-article #post-container:not(:has(.rd-article-layout)),
 body.rd-article main#post-container:not(:has(.rd-article-layout)) {
-  max-width: 900px;
+  max-width: 980px;
   margin: 0 auto;
-  padding: 30px 24px;
+  padding: 28px 16px;
   background: #fff;
   border-radius: 12px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
@@ -48,9 +48,9 @@ body.rd-article main#post-container:not(:has(.rd-article-layout)) {
 }
 
 .rd-article-head {
-  max-width: 860px;
+  max-width: 920px;
   margin: 0 auto;
-  padding: 48px 24px 32px;
+  padding: 40px 14px 28px;
   display: flex;
   flex-direction: column;
   gap: 18px;
@@ -106,14 +106,14 @@ body.rd-article main#post-container:not(:has(.rd-article-layout)) {
 }
 
 .rd-article-layout {
-  max-width: 720px;
+  max-width: 920px;
   margin: 0 auto;
-  padding: 0 20px 72px;
+  padding: 0 14px 72px;
   display: block;
 }
 
 .rd-article-main {
-  max-width: 720px;
+  max-width: 920px;
   width: 100%;
   min-width: 0;
   display: flex;
@@ -1005,18 +1005,18 @@ body.rd-article .viewpost-related-row {
   body.rd-article main#post-container:not(:has(.rd-article-layout)) {
     max-width: 100%;
     margin: 12px 0 0;
-    padding: 22px 20px 28px;
+    padding: 18px 12px 24px;
     border-radius: 0;
     box-shadow: none;
   }
 
   .rd-article-layout {
-    padding: 0 16px 56px;
+    padding: 0 12px 56px;
     gap: 36px;
   }
 
   .rd-article-head {
-    padding: 36px 16px 24px;
+    padding: 28px 12px 20px;
   }
 
   .rd-article-summary {
@@ -1036,11 +1036,11 @@ body.rd-article .viewpost-related-row {
 /* —— 블로그 양식 template (.blog-body) —— */
 .rd-article--blog .rd-article-fallback.cm-blog,
 .rd-article--blog #post-message.cm-blog {
-  max-width: 720px;
+  max-width: 920px;
   margin: 0 auto;
 }
 .rd-article--blog .rd-article-actions--blog-bottom {
-  max-width: 720px;
+  max-width: 920px;
   width: 100%;
   margin: 28px auto 8px;
   padding: 24px 0 8px;
