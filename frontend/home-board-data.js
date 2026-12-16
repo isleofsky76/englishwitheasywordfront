@@ -55,7 +55,7 @@ window.HOME_BOARD_DATA = {
       {
         "title": "AI로 개인 신상 파악에 단돈 100달러… 인터넷 익명성(anonymity)의 시대 끝나나",
         "cat": "국제",
-        "date": "2026-12-14",
+        "date": "",
         "href": "news-voca/anonymity-derive-scammer-breadcrumbs-finish-off-related-words/index.html",
         "views": "",
         "likes": "",
@@ -561,6 +561,15 @@ window.HOME_BOARD_DATA = {
         "cat": "국제",
         "date": "",
         "href": "news-voca/romantasy-deterrent-bespoke-intrigue-consort-related-words/index.html",
+        "views": "",
+        "likes": "",
+        "neu": false
+      },
+      {
+        "title": "직원들은 AI를 쓰는데, 기업은 왜 투자 성과를 거두지 못할까?",
+        "cat": "국제",
+        "date": "2026-12-13",
+        "href": "news-voca/slop-roi-frontier-bottleneck-babysitter-related-words/index.html",
         "views": "",
         "likes": "",
         "neu": false
