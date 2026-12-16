@@ -53,6 +53,15 @@ window.HOME_BOARD_DATA = {
         "neu": false
       },
       {
+        "title": "AI로 개인 신상 파악에 단돈 100달러… 인터넷 익명성(anonymity)의 시대 끝나나",
+        "cat": "국제",
+        "date": "2026-12-14",
+        "href": "news-voca/anonymity-derive-scammer-breadcrumbs-finish-off-related-words/index.html",
+        "views": "",
+        "likes": "",
+        "neu": false
+      },
+      {
         "title": "중국에서 가장 성공한 애스트로터프 작전: 풀뿌리 축구",
         "cat": "국제",
         "date": "",
@@ -1558,7 +1567,7 @@ window.HOME_BOARD_DATA = {
       {
         "title": "이코노미스트가 고른 2026년 최고의 영화들",
         "cat": "컬쳐",
-        "date": "2026-12-10",
+        "date": "",
         "href": "culture-voca/forge-diptych-taut-chilling-grisly-ostensibly-related-words/index.html",
         "views": "",
         "likes": "",
