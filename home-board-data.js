@@ -1558,7 +1558,7 @@ window.HOME_BOARD_DATA = {
       {
         "title": "이코노미스트가 고른 2026년 최고의 영화들",
         "cat": "컬쳐",
-        "date": "",
+        "date": "2026-12-10",
         "href": "culture-voca/forge-diptych-taut-chilling-grisly-ostensibly-related-words/index.html",
         "views": "",
         "likes": "",

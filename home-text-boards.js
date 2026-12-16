@@ -176,8 +176,9 @@
     var page = 1;
     /* 단어장 패널 기본: 오늘의 단어 분류 */
     var filterCat = boardId === 'vocabbuild' ? '오늘의 단어' : 'all';
-    var sortKey = boardId === 'vocabbuild' ? 'title' : 'cat';
-    var sortDir = 'asc';
+    /* 뉴스어휘는 최신글이 위에 오도록 날짜 내림차순 (빈 날짜는 맨 아래) */
+    var sortKey = boardId === 'vocabbuild' ? 'title' : (boardId === 'newsvoc' ? 'date' : 'cat');
+    var sortDir = boardId === 'newsvoc' ? 'desc' : 'asc';
 
     function allChipLabel() {
       if (boardId === 'newsvoc') return '뉴스어휘';
