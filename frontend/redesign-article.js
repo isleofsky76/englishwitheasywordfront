@@ -5,7 +5,7 @@
 (function (global) {
   'use strict';
 
-  var ASSET_VER = '20261216margin1';
+  var ASSET_VER = '20261216header1';
   var BOARD_FOOTER_VER = '20261201board4';
   var QUIZ_TRACK_VER = '20261109quiz3';
   var SITE_FOOTER_VER = '20261112dark2';

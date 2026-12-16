@@ -257,7 +257,7 @@
         return '';
     }
 
-    var MASTHEAD_CSS_VER = '20261108wx4';
+    var MASTHEAD_CSS_VER = '20261216header1';
     var MASTHEAD_JS_VER = '20261201blog15';
 
     /** FOUC 방지: 파싱 즉시 클래스·CSS 선적용 (DOMContentLoaded 기다리지 않음) */

@@ -4,7 +4,7 @@
  * nav-home-menu.js 가 로드함
  */
 (function () {
-    var VERSION = '20261201blog15';
+    var VERSION = '20261216header1';
   var BOARD_FOOTER_VER = '20261201board4';
 
   /**
