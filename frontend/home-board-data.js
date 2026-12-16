@@ -1556,6 +1556,15 @@ window.HOME_BOARD_DATA = {
         "neu": false
       },
       {
+        "title": "이코노미스트가 고른 2026년 최고의 영화들",
+        "cat": "컬쳐",
+        "date": "",
+        "href": "culture-voca/forge-diptych-taut-chilling-grisly-ostensibly-related-words/index.html",
+        "views": "",
+        "likes": "",
+        "neu": false
+      },
+      {
         "title": "킴 카다시안 148달러 캘린더 환불",
         "cat": "컬쳐",
         "date": "",
