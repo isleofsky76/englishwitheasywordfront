@@ -736,13 +736,13 @@ html.has-site-masthead .se-page .se-section-nav {
 .site-masthead-menu {
   width: 100%;
   background: #fff;
-  border-top: 1px solid #E8E4DC;
-  border-bottom: 1px solid #E8E4DC;
+  border-top: none;
+  border-bottom: none;
 }
 .site-masthead-menu-inner {
   max-width: var(--max-width);
   margin: 0 auto;
-  padding: 10px 20px 12px;
+  padding: 8px 20px 10px;
   display: flex;
   flex-wrap: wrap;
   gap: 8px 10px;
@@ -811,8 +811,19 @@ html.has-site-masthead .se-page .se-section-nav {
 }
 
 @media (max-width: 900px) {
+  /* 닫힌 메뉴는 선·여백 없이 접기 (검색↔칩 사이 빈 줄 제거) */
+  .site-masthead-menu {
+    border: none;
+    min-height: 0;
+  }
   .site-masthead-menu-inner {
-    padding: 8px 16px 10px;
+    padding: 0;
+    min-height: 0;
+    gap: 0;
+  }
+  .site-masthead-bar {
+    padding-bottom: 6px;
+    gap: 8px;
   }
   .site-masthead-menu-label {
     display: none;

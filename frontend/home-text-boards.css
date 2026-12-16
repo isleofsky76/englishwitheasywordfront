@@ -3,7 +3,7 @@
 #rd-home.rd-home-boards {
   max-width: 1100px;
   margin: 0 auto;
-  padding: 16px 16px 80px;
+  padding: 8px 16px 80px;
   background: #fff;
   min-height: 60vh;
 }
@@ -63,7 +63,7 @@
   gap: 10px 12px;
   align-items: center;
   justify-content: space-between;
-  margin: 0 0 12px;
+  margin: 0 0 8px;
 }
 .htb-filters-wrap {
   position: relative;
@@ -316,15 +316,15 @@
 /* 모바일: 제목 · 분류만 — 가로 스크롤 없이 본문 목록이 바로 이어짐 */
 @media (max-width: 899px) {
   #rd-home.rd-home-boards {
-    padding: 10px 12px 64px;
+    padding: 2px 12px 64px;
   }
   #rd-home.rd-home-boards .rd-datebar {
-    margin-bottom: 12px;
+    margin-bottom: 8px;
   }
   .htb-panel-head {
-    margin-bottom: 8px;
-    padding-bottom: 8px;
-    border-bottom: 1px solid #D9D3C6;
+    margin-bottom: 6px;
+    padding-bottom: 0;
+    border-bottom: none;
   }
   .htb-panel-head h1 {
     font-size: 22px;
@@ -333,8 +333,8 @@
     display: none;
   }
   .htb-toolbar {
-    margin: 0 0 8px;
-    gap: 8px;
+    margin: 0 0 6px;
+    gap: 6px;
   }
   .htb-meta {
     font-size: 11px;
