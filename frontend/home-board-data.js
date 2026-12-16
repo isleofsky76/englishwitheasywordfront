@@ -568,7 +568,7 @@ window.HOME_BOARD_DATA = {
       {
         "title": "직원들은 AI를 쓰는데, 기업은 왜 투자 성과를 거두지 못할까?",
         "cat": "국제",
-        "date": "2026-12-13",
+        "date": "",
         "href": "news-voca/slop-roi-frontier-bottleneck-babysitter-related-words/index.html",
         "views": "",
         "likes": "",
@@ -1092,6 +1092,15 @@ window.HOME_BOARD_DATA = {
         "cat": "경제",
         "date": "",
         "href": "economy-news/covenant-sovereign-debt-demographics-statutory-rite-related-words/index.html",
+        "views": "",
+        "likes": "",
+        "neu": false
+      },
+      {
+        "title": "2027년, 국가부채가 금융시장의 뇌관이 될까?",
+        "cat": "경제",
+        "date": "2026-11-18",
+        "href": "economy-news/fiscal-angst-deficit-bond-yields-catalysts-price-in-related-words/index.html",
         "views": "",
         "likes": "",
         "neu": false
