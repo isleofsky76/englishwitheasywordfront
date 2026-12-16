@@ -92,7 +92,10 @@
       '<section class="htb-panel' + (active ? ' is-active' : '') + '" id="panel-' + id + '" data-board="' + id + '" aria-label="' + esc(cfg.title) + '">' +
       /* 메뉴와 중복되는 패널 제목·전체 보기 제거 — 필터·목록만 */
       '<div class="htb-toolbar">' +
+      '<div class="htb-filters-wrap" data-role="filters-wrap">' +
       '<div class="htb-filters" data-role="filters" aria-label="홈 · 섹션 배너"></div>' +
+      '<span class="htb-scroll-cue" aria-hidden="true">›</span>' +
+      '</div>' +
       '<div class="htb-meta" data-role="meta"></div>' +
       '</div>' +
       '<div class="htb-board">' +
@@ -156,7 +159,17 @@
     });
     var boardId = root.getAttribute('data-board') || '';
     var filtersEl = root.querySelector('[data-role="filters"]');
+    var filtersWrap = root.querySelector('[data-role="filters-wrap"]') ||
+      (filtersEl && filtersEl.parentElement);
     var metaEl = root.querySelector('[data-role="meta"]');
+
+    function updateFiltersScrollHint() {
+      if (!filtersEl || !filtersWrap) return;
+      var maxScroll = filtersEl.scrollWidth - filtersEl.clientWidth;
+      var left = filtersEl.scrollLeft;
+      filtersWrap.classList.toggle('has-more-right', maxScroll > 4 && left < maxScroll - 4);
+      filtersWrap.classList.toggle('has-more-left', maxScroll > 4 && left > 4);
+    }
     var headEl = root.querySelector('[data-role="head"]');
     var listEl = root.querySelector('[data-role="list"]');
     var pagerEl = root.querySelector('[data-role="pager"]');
@@ -194,6 +207,7 @@
             '" data-panel="' + esc(s.id) + '">' + esc(s.label) + '</button>';
         });
         filtersEl.innerHTML = html;
+        requestAnimationFrame(updateFiltersScrollHint);
         return;
       }
 
@@ -213,6 +227,7 @@
           '" data-cat="' + esc(c) + '">' + esc(c) + '</button>';
       });
       filtersEl.innerHTML = html;
+      requestAnimationFrame(updateFiltersScrollHint);
     }
 
     function updateSortButtons() {
@@ -364,8 +379,12 @@
       listEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
 
+    filtersEl.addEventListener('scroll', updateFiltersScrollHint, { passive: true });
+    window.addEventListener('resize', updateFiltersScrollHint);
+
     buildFilterChips();
     render(1);
+    requestAnimationFrame(updateFiltersScrollHint);
 
     return {
       setFilterCat: function (cat) {
@@ -394,6 +413,9 @@
       },
       refreshChips: function () {
         buildFilterChips();
+      },
+      refreshScrollHint: function () {
+        requestAnimationFrame(updateFiltersScrollHint);
       },
       updateItems: function (nextItems) {
         if (!Array.isArray(nextItems) || !nextItems.length) return;
@@ -435,6 +457,9 @@
       controllers[id].setFilterCat('all');
     } else if (controllers[id] && opts.keepHub) {
       controllers[id].refreshChips();
+    }
+    if (controllers[id] && typeof controllers[id].refreshScrollHint === 'function') {
+      controllers[id].refreshScrollHint();
     }
     try {
       var url = new URL(window.location.href);
