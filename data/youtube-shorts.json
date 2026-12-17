@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T20:55:52.212Z",
+  "updatedAt": "2026-12-17T17:49:42.377Z",
   "channelId": "UC4LbF7X56QIHL3Oejt8kuyw",
   "handle": "@istudyeng",
   "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4LbF7X56QIHL3Oejt8kuyw",
@@ -8,6 +8,71 @@
   "todayOnly": false,
   "categorizedOnly": true,
   "items": [
+    {
+      "videoId": "7GztyVJ3X6Q",
+      "category": "산업",
+      "label": "산업",
+      "href": "industry-news-list.html",
+      "title": "중국 하루 12시간 근무 , 독일 주간 35시간 근무",
+      "rawTitle": "산업 | 중국 하루 12시간 근무 , 독일 주간 35시간 근무",
+      "publishedAt": "2026-12-17T14:00:27+00:00",
+      "publishedKst": "2026-12-17",
+      "thumbnail": "https://i.ytimg.com/vi/7GztyVJ3X6Q/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/7GztyVJ3X6Q",
+      "watchUrl": "https://www.youtube.com/watch?v=7GztyVJ3X6Q"
+    },
+    {
+      "videoId": "nfUIDMHfl48",
+      "category": "산업",
+      "label": "산업",
+      "href": "industry-news-list.html",
+      "title": "데이터 센터에 세금 부과 법안 공개",
+      "rawTitle": "산업 | 데이터 센터에 세금 부과 법안 공개",
+      "publishedAt": "2026-12-17T12:00:31+00:00",
+      "publishedKst": "2026-12-17",
+      "thumbnail": "https://i.ytimg.com/vi/nfUIDMHfl48/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/nfUIDMHfl48",
+      "watchUrl": "https://www.youtube.com/watch?v=nfUIDMHfl48"
+    },
+    {
+      "videoId": "AsnSTmeApug",
+      "category": "국제",
+      "label": "국제",
+      "href": "news-voca-list.html",
+      "title": "TV를 안봐도 수신료? BBC 생존위기",
+      "rawTitle": "국제 | TV를 안봐도 수신료? BBC 생존위기",
+      "publishedAt": "2026-12-17T12:00:24+00:00",
+      "publishedKst": "2026-12-17",
+      "thumbnail": "https://i.ytimg.com/vi/AsnSTmeApug/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/AsnSTmeApug",
+      "watchUrl": "https://www.youtube.com/watch?v=AsnSTmeApug"
+    },
+    {
+      "videoId": "m0gHivfxj14",
+      "category": "산업",
+      "label": "산업",
+      "href": "industry-news-list.html",
+      "title": "테슬라 미래는 자율주행에 달렸다.",
+      "rawTitle": "산업 | 테슬라 미래는 자율주행에 달렸다.",
+      "publishedAt": "2026-12-17T01:00:10+00:00",
+      "publishedKst": "2026-12-17",
+      "thumbnail": "https://i.ytimg.com/vi/m0gHivfxj14/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/m0gHivfxj14",
+      "watchUrl": "https://www.youtube.com/watch?v=m0gHivfxj14"
+    },
+    {
+      "videoId": "CIxzuWGQI9Y",
+      "category": "미국",
+      "label": "미국",
+      "href": "us-news-list.html",
+      "title": "401K를 꺼내 쓰는 미국인들",
+      "rawTitle": "미국 | 401K를 꺼내 쓰는 미국인들",
+      "publishedAt": "2026-12-17T01:00:04+00:00",
+      "publishedKst": "2026-12-17",
+      "thumbnail": "https://i.ytimg.com/vi/CIxzuWGQI9Y/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/CIxzuWGQI9Y",
+      "watchUrl": "https://www.youtube.com/watch?v=CIxzuWGQI9Y"
+    },
     {
       "videoId": "ICIp29zZFS0",
       "category": "국제",
@@ -20,71 +85,6 @@
       "thumbnail": "https://i.ytimg.com/vi/ICIp29zZFS0/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/ICIp29zZFS0",
       "watchUrl": "https://www.youtube.com/watch?v=ICIp29zZFS0"
-    },
-    {
-      "videoId": "NmV7pZj42G8",
-      "category": "건강",
-      "label": "건강",
-      "href": "health-news-list.html",
-      "title": "FDA 혈액 채취 이용한 최초의 암 검진 승인",
-      "rawTitle": "건강 | FDA 혈액 채취 이용한 최초의 암 검진 승인",
-      "publishedAt": "2026-12-16T12:00:28+00:00",
-      "publishedKst": "2026-12-16",
-      "thumbnail": "https://i.ytimg.com/vi/NmV7pZj42G8/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/NmV7pZj42G8",
-      "watchUrl": "https://www.youtube.com/watch?v=NmV7pZj42G8"
-    },
-    {
-      "videoId": "KCN4a9mOMWQ",
-      "category": "산업",
-      "label": "산업",
-      "href": "industry-news-list.html",
-      "title": "스마트폰 왕좌에 도전하는 AI 기기",
-      "rawTitle": "산업 | 스마트폰 왕좌에 도전하는 AI 기기",
-      "publishedAt": "2026-12-16T12:00:24+00:00",
-      "publishedKst": "2026-12-16",
-      "thumbnail": "https://i.ytimg.com/vi/KCN4a9mOMWQ/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/KCN4a9mOMWQ",
-      "watchUrl": "https://www.youtube.com/watch?v=KCN4a9mOMWQ"
-    },
-    {
-      "videoId": "OrCUy9dy3S8",
-      "category": "산업",
-      "label": "산업",
-      "href": "industry-news-list.html",
-      "title": "AI가 일자리를 없애는 조용한 방법, 채용 동결",
-      "rawTitle": "산업 | AI가 일자리를 없애는 조용한 방법, 채용 동결",
-      "publishedAt": "2026-12-16T12:00:17+00:00",
-      "publishedKst": "2026-12-16",
-      "thumbnail": "https://i.ytimg.com/vi/OrCUy9dy3S8/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/OrCUy9dy3S8",
-      "watchUrl": "https://www.youtube.com/watch?v=OrCUy9dy3S8"
-    },
-    {
-      "videoId": "7Qg7mZ-HkA4",
-      "category": "연관단어",
-      "label": "연관단어",
-      "href": "english-synonym-list.html",
-      "title": "규정하다",
-      "rawTitle": "연관단어 | 규정하다",
-      "publishedAt": "2026-12-16T01:01:03+00:00",
-      "publishedKst": "2026-12-16",
-      "thumbnail": "https://i.ytimg.com/vi/7Qg7mZ-HkA4/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/7Qg7mZ-HkA4",
-      "watchUrl": "https://www.youtube.com/watch?v=7Qg7mZ-HkA4"
-    },
-    {
-      "videoId": "ssI8p1mzVbE",
-      "category": "연관단어",
-      "label": "연관단어",
-      "href": "english-synonym-list.html",
-      "title": "소름끼치는",
-      "rawTitle": "연관단어 | 소름끼치는",
-      "publishedAt": "2026-12-16T01:00:21+00:00",
-      "publishedKst": "2026-12-16",
-      "thumbnail": "https://i.ytimg.com/vi/ssI8p1mzVbE/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/ssI8p1mzVbE",
-      "watchUrl": "https://www.youtube.com/watch?v=ssI8p1mzVbE"
     }
   ]
 }
