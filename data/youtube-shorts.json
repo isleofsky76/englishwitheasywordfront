@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T17:49:42.377Z",
+  "updatedAt": "2026-12-18T17:34:41.034Z",
   "channelId": "UC4LbF7X56QIHL3Oejt8kuyw",
   "handle": "@istudyeng",
   "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4LbF7X56QIHL3Oejt8kuyw",
@@ -9,17 +9,69 @@
   "categorizedOnly": true,
   "items": [
     {
-      "videoId": "7GztyVJ3X6Q",
+      "videoId": "h1_DtaSyrBU",
+      "category": "미국",
+      "label": "미국",
+      "href": "us-news-list.html",
+      "title": "재키 리앙 폭행 사건 용의자 15세 소녀 조건부 석방",
+      "rawTitle": "미국 | 재키 리앙 폭행 사건 용의자 15세 소녀 조건부 석방",
+      "publishedAt": "2026-12-18T12:00:25+00:00",
+      "publishedKst": "2026-12-18",
+      "thumbnail": "https://i.ytimg.com/vi/h1_DtaSyrBU/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/h1_DtaSyrBU",
+      "watchUrl": "https://www.youtube.com/watch?v=h1_DtaSyrBU"
+    },
+    {
+      "videoId": "5QjoyPbBz84",
+      "category": "미국",
+      "label": "미국",
+      "href": "us-news-list.html",
+      "title": "저스틴 팀버레이크 다큐 어린 시절 트라우마 고백",
+      "rawTitle": "미국 | 저스틴 팀버레이크 다큐 어린 시절 트라우마 고백",
+      "publishedAt": "2026-12-18T12:00:10+00:00",
+      "publishedKst": "2026-12-18",
+      "thumbnail": "https://i.ytimg.com/vi/5QjoyPbBz84/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/5QjoyPbBz84",
+      "watchUrl": "https://www.youtube.com/watch?v=5QjoyPbBz84"
+    },
+    {
+      "videoId": "7_4CTVxRKK4",
+      "category": "국제",
+      "label": "국제",
+      "href": "news-voca-list.html",
+      "title": "이코노미스트가 선정한 2026년 올해의 국가",
+      "rawTitle": "국제 | 이코노미스트가 선정한 2026년 올해의 국가",
+      "publishedAt": "2026-12-18T12:00:09+00:00",
+      "publishedKst": "2026-12-18",
+      "thumbnail": "https://i.ytimg.com/vi/7_4CTVxRKK4/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/7_4CTVxRKK4",
+      "watchUrl": "https://www.youtube.com/watch?v=7_4CTVxRKK4"
+    },
+    {
+      "videoId": "QdOlQvcSXjs",
+      "category": "미국",
+      "label": "미국",
+      "href": "us-news-list.html",
+      "title": "뉴욕시 의회, 아마존 겨냥 배송 보호법 통과",
+      "rawTitle": "미국 | 뉴욕시 의회, 아마존 겨냥 배송 보호법 통과",
+      "publishedAt": "2026-12-18T03:00:36+00:00",
+      "publishedKst": "2026-12-18",
+      "thumbnail": "https://i.ytimg.com/vi/QdOlQvcSXjs/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/QdOlQvcSXjs",
+      "watchUrl": "https://www.youtube.com/watch?v=QdOlQvcSXjs"
+    },
+    {
+      "videoId": "kizFW49NDU8",
       "category": "산업",
       "label": "산업",
       "href": "industry-news-list.html",
-      "title": "중국 하루 12시간 근무 , 독일 주간 35시간 근무",
-      "rawTitle": "산업 | 중국 하루 12시간 근무 , 독일 주간 35시간 근무",
-      "publishedAt": "2026-12-17T14:00:27+00:00",
-      "publishedKst": "2026-12-17",
-      "thumbnail": "https://i.ytimg.com/vi/7GztyVJ3X6Q/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/7GztyVJ3X6Q",
-      "watchUrl": "https://www.youtube.com/watch?v=7GztyVJ3X6Q"
+      "title": "중국은 하루 12시간 근무제를 시행하는 반면, 독일은 주 35시간 근무제를 유지하기 위해 고군분투하고 있다.",
+      "rawTitle": "산업 | 중국은 하루 12시간 근무제를 시행하는 반면, 독일은 주 35시간 근무제를 유지하기 위해 고군분투하고 있다.",
+      "publishedAt": "2026-12-18T01:00:14+00:00",
+      "publishedKst": "2026-12-18",
+      "thumbnail": "https://i.ytimg.com/vi/kizFW49NDU8/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/kizFW49NDU8",
+      "watchUrl": "https://www.youtube.com/watch?v=kizFW49NDU8"
     },
     {
       "videoId": "nfUIDMHfl48",
@@ -33,58 +85,6 @@
       "thumbnail": "https://i.ytimg.com/vi/nfUIDMHfl48/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/nfUIDMHfl48",
       "watchUrl": "https://www.youtube.com/watch?v=nfUIDMHfl48"
-    },
-    {
-      "videoId": "AsnSTmeApug",
-      "category": "국제",
-      "label": "국제",
-      "href": "news-voca-list.html",
-      "title": "TV를 안봐도 수신료? BBC 생존위기",
-      "rawTitle": "국제 | TV를 안봐도 수신료? BBC 생존위기",
-      "publishedAt": "2026-12-17T12:00:24+00:00",
-      "publishedKst": "2026-12-17",
-      "thumbnail": "https://i.ytimg.com/vi/AsnSTmeApug/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/AsnSTmeApug",
-      "watchUrl": "https://www.youtube.com/watch?v=AsnSTmeApug"
-    },
-    {
-      "videoId": "m0gHivfxj14",
-      "category": "산업",
-      "label": "산업",
-      "href": "industry-news-list.html",
-      "title": "테슬라 미래는 자율주행에 달렸다.",
-      "rawTitle": "산업 | 테슬라 미래는 자율주행에 달렸다.",
-      "publishedAt": "2026-12-17T01:00:10+00:00",
-      "publishedKst": "2026-12-17",
-      "thumbnail": "https://i.ytimg.com/vi/m0gHivfxj14/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/m0gHivfxj14",
-      "watchUrl": "https://www.youtube.com/watch?v=m0gHivfxj14"
-    },
-    {
-      "videoId": "CIxzuWGQI9Y",
-      "category": "미국",
-      "label": "미국",
-      "href": "us-news-list.html",
-      "title": "401K를 꺼내 쓰는 미국인들",
-      "rawTitle": "미국 | 401K를 꺼내 쓰는 미국인들",
-      "publishedAt": "2026-12-17T01:00:04+00:00",
-      "publishedKst": "2026-12-17",
-      "thumbnail": "https://i.ytimg.com/vi/CIxzuWGQI9Y/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/CIxzuWGQI9Y",
-      "watchUrl": "https://www.youtube.com/watch?v=CIxzuWGQI9Y"
-    },
-    {
-      "videoId": "ICIp29zZFS0",
-      "category": "국제",
-      "label": "국제",
-      "href": "news-voca-list.html",
-      "title": "버핏의 유언장에는 친구, 가족 그리고 CNBC 앵커가 등장합니다.",
-      "rawTitle": "국제 | 버핏의 유언장에는 친구, 가족 그리고 CNBC 앵커가 등장합니다.",
-      "publishedAt": "2026-12-16T12:00:33+00:00",
-      "publishedKst": "2026-12-16",
-      "thumbnail": "https://i.ytimg.com/vi/ICIp29zZFS0/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/ICIp29zZFS0",
-      "watchUrl": "https://www.youtube.com/watch?v=ICIp29zZFS0"
     }
   ]
 }
