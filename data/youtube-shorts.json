@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T16:49:20.449Z",
+  "updatedAt": "2026-12-20T17:04:46.467Z",
   "channelId": "UC4LbF7X56QIHL3Oejt8kuyw",
   "handle": "@istudyeng",
   "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4LbF7X56QIHL3Oejt8kuyw",
@@ -8,6 +8,71 @@
   "todayOnly": false,
   "categorizedOnly": true,
   "items": [
+    {
+      "videoId": "KDX_feKOKDI",
+      "category": "미국",
+      "label": "미국",
+      "href": "us-news-list.html",
+      "title": "쿠바 관타나모만으로 미 해병대 파견 예정",
+      "rawTitle": "미국 | 쿠바 관타나모만으로 미 해병대 파견 예정",
+      "publishedAt": "2026-12-20T12:00:35+00:00",
+      "publishedKst": "2026-12-20",
+      "thumbnail": "https://i.ytimg.com/vi/KDX_feKOKDI/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/KDX_feKOKDI",
+      "watchUrl": "https://www.youtube.com/watch?v=KDX_feKOKDI"
+    },
+    {
+      "videoId": "AVTkQVJZFIM",
+      "category": "건강",
+      "label": "건강",
+      "href": "health-news-list.html",
+      "title": "백신 접종률 왜 낮을까?",
+      "rawTitle": "건강 | 백신 접종률 왜 낮을까?",
+      "publishedAt": "2026-12-20T12:00:18+00:00",
+      "publishedKst": "2026-12-20",
+      "thumbnail": "https://i.ytimg.com/vi/AVTkQVJZFIM/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/AVTkQVJZFIM",
+      "watchUrl": "https://www.youtube.com/watch?v=AVTkQVJZFIM"
+    },
+    {
+      "videoId": "admafswcGnM",
+      "category": "국제",
+      "label": "국제",
+      "href": "news-voca-list.html",
+      "title": "우크라이나 영국 대사 사임",
+      "rawTitle": "국제 | 우크라이나 영국 대사 사임",
+      "publishedAt": "2026-12-20T12:00:10+00:00",
+      "publishedKst": "2026-12-20",
+      "thumbnail": "https://i.ytimg.com/vi/admafswcGnM/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/admafswcGnM",
+      "watchUrl": "https://www.youtube.com/watch?v=admafswcGnM"
+    },
+    {
+      "videoId": "T-bTaj2bgro",
+      "category": "국제",
+      "label": "국제",
+      "href": "news-voca-list.html",
+      "title": "이란 전쟁 여파, 두바이까지 날아간 크리스마스트리",
+      "rawTitle": "국제 | 이란 전쟁 여파, 두바이까지 날아간 크리스마스트리",
+      "publishedAt": "2026-12-20T04:00:09+00:00",
+      "publishedKst": "2026-12-20",
+      "thumbnail": "https://i.ytimg.com/vi/T-bTaj2bgro/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/T-bTaj2bgro",
+      "watchUrl": "https://www.youtube.com/watch?v=T-bTaj2bgro"
+    },
+    {
+      "videoId": "Mdi7747jfn0",
+      "category": "미국",
+      "label": "미국",
+      "href": "us-news-list.html",
+      "title": "보수 진영 행사에서 스 부통령 야유 받아",
+      "rawTitle": "미국 | 보수 진영 행사에서 스 부통령 야유 받아",
+      "publishedAt": "2026-12-20T03:30:30+00:00",
+      "publishedKst": "2026-12-20",
+      "thumbnail": "https://i.ytimg.com/vi/Mdi7747jfn0/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/Mdi7747jfn0",
+      "watchUrl": "https://www.youtube.com/watch?v=Mdi7747jfn0"
+    },
     {
       "videoId": "s474VMtFYM8",
       "category": "국제",
@@ -20,71 +85,6 @@
       "thumbnail": "https://i.ytimg.com/vi/s474VMtFYM8/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/s474VMtFYM8",
       "watchUrl": "https://www.youtube.com/watch?v=s474VMtFYM8"
-    },
-    {
-      "videoId": "QcFnYp_jROc",
-      "category": "국제",
-      "label": "국제",
-      "href": "news-voca-list.html",
-      "title": "AI 해킹 공포에 빠진 글로벌 기업 CEO들",
-      "rawTitle": "국제 | AI 해킹 공포에 빠진 글로벌 기업 CEO들",
-      "publishedAt": "2026-12-19T12:00:22+00:00",
-      "publishedKst": "2026-12-19",
-      "thumbnail": "https://i.ytimg.com/vi/QcFnYp_jROc/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/QcFnYp_jROc",
-      "watchUrl": "https://www.youtube.com/watch?v=QcFnYp_jROc"
-    },
-    {
-      "videoId": "b5qUU5mIBAU",
-      "category": "연관단어",
-      "label": "연관단어",
-      "href": "english-synonym-list.html",
-      "title": "변덕스러운",
-      "rawTitle": "연관단어 | 변덕스러운",
-      "publishedAt": "2026-12-19T12:00:16+00:00",
-      "publishedKst": "2026-12-19",
-      "thumbnail": "https://i.ytimg.com/vi/b5qUU5mIBAU/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/b5qUU5mIBAU",
-      "watchUrl": "https://www.youtube.com/watch?v=b5qUU5mIBAU"
-    },
-    {
-      "videoId": "QpbkSpTATqw",
-      "category": "연관단어",
-      "label": "연관단어",
-      "href": "english-synonym-list.html",
-      "title": "옹기종기 모이다",
-      "rawTitle": "연관단어 | 옹기종기 모이다",
-      "publishedAt": "2026-12-19T12:00:12+00:00",
-      "publishedKst": "2026-12-19",
-      "thumbnail": "https://i.ytimg.com/vi/QpbkSpTATqw/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/QpbkSpTATqw",
-      "watchUrl": "https://www.youtube.com/watch?v=QpbkSpTATqw"
-    },
-    {
-      "videoId": "7k8kG7UEf6w",
-      "category": "미국",
-      "label": "미국",
-      "href": "us-news-list.html",
-      "title": "올해 미국 성장률 2.6% 상향, 미 의회예산국 전망",
-      "rawTitle": "미국 | 올해 미국 성장률 2.6% 상향, 미 의회예산국 전망",
-      "publishedAt": "2026-12-19T02:00:22+00:00",
-      "publishedKst": "2026-12-19",
-      "thumbnail": "https://i.ytimg.com/vi/7k8kG7UEf6w/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/7k8kG7UEf6w",
-      "watchUrl": "https://www.youtube.com/watch?v=7k8kG7UEf6w"
-    },
-    {
-      "videoId": "-sXAHNYEJY4",
-      "category": "미국",
-      "label": "미국",
-      "href": "us-news-list.html",
-      "title": "낙엽 송풍기 갈등",
-      "rawTitle": "미국 | 낙엽 송풍기 갈등",
-      "publishedAt": "2026-12-19T01:00:21+00:00",
-      "publishedKst": "2026-12-19",
-      "thumbnail": "https://i.ytimg.com/vi/-sXAHNYEJY4/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/-sXAHNYEJY4",
-      "watchUrl": "https://www.youtube.com/watch?v=-sXAHNYEJY4"
     }
   ]
 }
