@@ -854,3 +854,9 @@ html.has-site-masthead .se-page .se-section-nav {
     color: #B23A0B;
   }
 }
+
+@media (min-width: 901px) {
+  body.rd-home .site-masthead-menu {
+    display: none !important;
+  }
+}
