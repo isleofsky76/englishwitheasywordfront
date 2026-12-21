@@ -1403,6 +1403,15 @@ window.HOME_BOARD_DATA = {
         "neu": false
       },
       {
+        "title": "AI 통제 목소리는 커지는데, 방법은 엇갈린다",
+        "cat": "산업",
+        "date": "2026-12-20",
+        "href": "industry-news/plaintive-red-tape-anticompetitive-related-words/index.html",
+        "views": "",
+        "likes": "",
+        "neu": false
+      },
+      {
         "title": "파산했던 토이저러스, 어른들의 장난감 소비로 부활하다",
         "cat": "산업",
         "date": "2026-12-20",
