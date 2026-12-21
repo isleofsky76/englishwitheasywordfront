@@ -1034,15 +1034,6 @@ window.PREVIEW_BOARD_DATA = {
         "neu": false
       },
       {
-        "title": "[BBC 국제영어]",
-        "cat": "국방",
-        "date": "",
-        "href": "defense-news/substantially-related-words/index.html",
-        "views": "",
-        "likes": "",
-        "neu": false
-      },
-      {
         "title": "트럼프의 한미 연합군사훈련 축소 방침과 북한·이란 전쟁",
         "cat": "국방",
         "date": "",
