@@ -1,8 +1,8 @@
 # 파산했던 토이저러스, 어른들의 장난감 소비로 부활하다
 
 > 상태: **업로드됨**  
-> 보드: `economy-news` (경제)  
-> 라이브: https://englisheasystudy.com/economy-news/succumb-moribund-collectible-related-words/  
+> 보드: `industry-news` (산업)  
+> 라이브: https://englisheasystudy.com/industry-news/succumb-moribund-collectible-related-words/  
 > 고정 양식: [`TEMPLATE.md`](./TEMPLATE.md)  
 > 원문: https://www.wsj.com/business/retail/how-toys-r-us-rose-from-the-ashes-of-the-zombie-retailers-6fc05ba3  
 > 순서: 본문 단락(기사 소개 h2 없음) → tips → 마무리 → source → 주요 표현(glance) → 유튜브로 듣기  
