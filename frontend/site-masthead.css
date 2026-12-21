@@ -738,8 +738,8 @@ html.has-site-masthead .se-page .se-section-nav {
 }
 
 .site-masthead-bar {
-  max-width: none;
-  padding: 10px 20px 8px;
+  max-width: var(--max-width);
+  padding: 10px 24px 8px;
   min-height: 56px;
   background: #fff;
 }
