@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T20:57:19.746Z",
+  "updatedAt": "2026-12-22T18:59:52.431Z",
   "channelId": "UC4LbF7X56QIHL3Oejt8kuyw",
   "handle": "@istudyeng",
   "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4LbF7X56QIHL3Oejt8kuyw",
@@ -8,6 +8,71 @@
   "todayOnly": false,
   "categorizedOnly": true,
   "items": [
+    {
+      "videoId": "YAPonJVJG4c",
+      "category": "미국",
+      "label": "미국",
+      "href": "us-news-list.html",
+      "title": "미국 최대 전력망 PJM 내년 여름 정전 가능성 경고",
+      "rawTitle": "미국 | 미국 최대 전력망 PJM 내년 여름 정전 가능성 경고",
+      "publishedAt": "2026-12-22T12:00:35+00:00",
+      "publishedKst": "2026-12-22",
+      "thumbnail": "https://i.ytimg.com/vi/YAPonJVJG4c/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/YAPonJVJG4c",
+      "watchUrl": "https://www.youtube.com/watch?v=YAPonJVJG4c"
+    },
+    {
+      "videoId": "1u_4aegQZQQ",
+      "category": "국제",
+      "label": "국제",
+      "href": "news-voca-list.html",
+      "title": "중국에 대한 인식 개선될 것",
+      "rawTitle": "국제 | 중국에 대한 인식 개선될 것",
+      "publishedAt": "2026-12-22T12:00:27+00:00",
+      "publishedKst": "2026-12-22",
+      "thumbnail": "https://i.ytimg.com/vi/1u_4aegQZQQ/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/1u_4aegQZQQ",
+      "watchUrl": "https://www.youtube.com/watch?v=1u_4aegQZQQ"
+    },
+    {
+      "videoId": "G_u5Ab55KLQ",
+      "category": "미국",
+      "label": "미국",
+      "href": "us-news-list.html",
+      "title": "미국 하원 반도체 수출 규제 331대 0으로 만장일치 통과",
+      "rawTitle": "미국 | 미국 하원 반도체 수출 규제 331대 0으로 만장일치 통과",
+      "publishedAt": "2026-12-22T12:00:19+00:00",
+      "publishedKst": "2026-12-22",
+      "thumbnail": "https://i.ytimg.com/vi/G_u5Ab55KLQ/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/G_u5Ab55KLQ",
+      "watchUrl": "https://www.youtube.com/watch?v=G_u5Ab55KLQ"
+    },
+    {
+      "videoId": "puEx1VA6MDA",
+      "category": "국제",
+      "label": "국제",
+      "href": "news-voca-list.html",
+      "title": "전 세계 정부들 시민들에게 비상 키트 마련하라고 권고",
+      "rawTitle": "국제 | 전 세계 정부들 시민들에게 비상 키트 마련하라고 권고",
+      "publishedAt": "2026-12-22T02:00:21+00:00",
+      "publishedKst": "2026-12-22",
+      "thumbnail": "https://i.ytimg.com/vi/puEx1VA6MDA/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/puEx1VA6MDA",
+      "watchUrl": "https://www.youtube.com/watch?v=puEx1VA6MDA"
+    },
+    {
+      "videoId": "8oE5TKTqxvc",
+      "category": "컬쳐",
+      "label": "컬쳐",
+      "href": "culture-voca-list.html",
+      "title": "가디언이 소개한 색다른 크리스마스 영화",
+      "rawTitle": "컬쳐 | 가디언이 소개한 색다른 크리스마스 영화",
+      "publishedAt": "2026-12-22T01:00:13+00:00",
+      "publishedKst": "2026-12-22",
+      "thumbnail": "https://i.ytimg.com/vi/8oE5TKTqxvc/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/8oE5TKTqxvc",
+      "watchUrl": "https://www.youtube.com/watch?v=8oE5TKTqxvc"
+    },
     {
       "videoId": "fAwi8ysjW80",
       "category": "산업",
@@ -20,71 +85,6 @@
       "thumbnail": "https://i.ytimg.com/vi/fAwi8ysjW80/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/fAwi8ysjW80",
       "watchUrl": "https://www.youtube.com/watch?v=fAwi8ysjW80"
-    },
-    {
-      "videoId": "uKM-cJA6AIU",
-      "category": "연관단어",
-      "label": "연관단어",
-      "href": "english-synonym-list.html",
-      "title": "불필요한 행정 절차",
-      "rawTitle": "연관단어 | 불필요한 행정 절차",
-      "publishedAt": "2026-12-21T12:00:17+00:00",
-      "publishedKst": "2026-12-21",
-      "thumbnail": "https://i.ytimg.com/vi/uKM-cJA6AIU/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/uKM-cJA6AIU",
-      "watchUrl": "https://www.youtube.com/watch?v=uKM-cJA6AIU"
-    },
-    {
-      "videoId": "zQc2nmf86V0",
-      "category": "산업",
-      "label": "산업",
-      "href": "industry-news-list.html",
-      "title": "인공지능 규제 방법에 대해 의견이 분분하다",
-      "rawTitle": "산업 | 인공지능 규제 방법에 대해 의견이 분분하다",
-      "publishedAt": "2026-12-21T12:00:07+00:00",
-      "publishedKst": "2026-12-21",
-      "thumbnail": "https://i.ytimg.com/vi/zQc2nmf86V0/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/zQc2nmf86V0",
-      "watchUrl": "https://www.youtube.com/watch?v=zQc2nmf86V0"
-    },
-    {
-      "videoId": "5Mn9IWOV2Hw",
-      "category": "국제",
-      "label": "국제",
-      "href": "news-voca-list.html",
-      "title": "트럼프의 우크라이나 종전 구상, 푸틴은 환영, 유럽은 긴장",
-      "rawTitle": "국제 | 트럼프의 우크라이나 종전 구상, 푸틴은 환영, 유럽은 긴장",
-      "publishedAt": "2026-12-21T03:00:01+00:00",
-      "publishedKst": "2026-12-21",
-      "thumbnail": "https://i.ytimg.com/vi/5Mn9IWOV2Hw/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/5Mn9IWOV2Hw",
-      "watchUrl": "https://www.youtube.com/watch?v=5Mn9IWOV2Hw"
-    },
-    {
-      "videoId": "0pEpCopq3xg",
-      "category": "연관단어",
-      "label": "연관단어",
-      "href": "english-synonym-list.html",
-      "title": "조금 손보다",
-      "rawTitle": "연관단어 | 조금 손보다",
-      "publishedAt": "2026-12-21T01:00:38+00:00",
-      "publishedKst": "2026-12-21",
-      "thumbnail": "https://i.ytimg.com/vi/0pEpCopq3xg/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/0pEpCopq3xg",
-      "watchUrl": "https://www.youtube.com/watch?v=0pEpCopq3xg"
-    },
-    {
-      "videoId": "xVVZFpIoDMI",
-      "category": "산업",
-      "label": "산업",
-      "href": "industry-news-list.html",
-      "title": "AI 에이전트가 월가를 능가할 수 있을까?",
-      "rawTitle": "산업 | AI 에이전트가 월가를 능가할 수 있을까?",
-      "publishedAt": "2026-12-21T01:00:18+00:00",
-      "publishedKst": "2026-12-21",
-      "thumbnail": "https://i.ytimg.com/vi/xVVZFpIoDMI/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/xVVZFpIoDMI",
-      "watchUrl": "https://www.youtube.com/watch?v=xVVZFpIoDMI"
     }
   ]
 }
