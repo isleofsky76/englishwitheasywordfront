@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T18:59:52.431Z",
+  "updatedAt": "2026-12-23T18:52:07.895Z",
   "channelId": "UC4LbF7X56QIHL3Oejt8kuyw",
   "handle": "@istudyeng",
   "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4LbF7X56QIHL3Oejt8kuyw",
@@ -8,6 +8,71 @@
   "todayOnly": false,
   "categorizedOnly": true,
   "items": [
+    {
+      "videoId": "HondFk6ub0Q",
+      "category": "컬쳐",
+      "label": "컬쳐",
+      "href": "culture-voca-list.html",
+      "title": "클린트 이스트우드 별세",
+      "rawTitle": "컬쳐 | 클린트 이스트우드 별세",
+      "publishedAt": "2026-12-23T13:30:17+00:00",
+      "publishedKst": "2026-12-23",
+      "thumbnail": "https://i.ytimg.com/vi/HondFk6ub0Q/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/HondFk6ub0Q",
+      "watchUrl": "https://www.youtube.com/watch?v=HondFk6ub0Q"
+    },
+    {
+      "videoId": "3rIVl1JsZ8k",
+      "category": "산업",
+      "label": "산업",
+      "href": "industry-news-list.html",
+      "title": "맞춤형 AI 개발하기 위해 경쟁하는 이유",
+      "rawTitle": "산업 | 맞춤형 AI 개발하기 위해 경쟁하는 이유",
+      "publishedAt": "2026-12-23T13:00:01+00:00",
+      "publishedKst": "2026-12-23",
+      "thumbnail": "https://i.ytimg.com/vi/3rIVl1JsZ8k/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/3rIVl1JsZ8k",
+      "watchUrl": "https://www.youtube.com/watch?v=3rIVl1JsZ8k"
+    },
+    {
+      "videoId": "kIJnpsmyQmo",
+      "category": "국제",
+      "label": "국제",
+      "href": "news-voca-list.html",
+      "title": "페르시아만 일대 공격 확산",
+      "rawTitle": "국제 | 페르시아만 일대 공격 확산",
+      "publishedAt": "2026-12-23T12:00:36+00:00",
+      "publishedKst": "2026-12-23",
+      "thumbnail": "https://i.ytimg.com/vi/kIJnpsmyQmo/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/kIJnpsmyQmo",
+      "watchUrl": "https://www.youtube.com/watch?v=kIJnpsmyQmo"
+    },
+    {
+      "videoId": "_0XdQKjr57M",
+      "category": "국제",
+      "label": "국제",
+      "href": "news-voca-list.html",
+      "title": "대만은 어떻게 맨땅에서 시작해 잠수함을 만들었나",
+      "rawTitle": "국제 | 대만은 어떻게 맨땅에서 시작해 잠수함을 만들었나",
+      "publishedAt": "2026-12-23T12:00:13+00:00",
+      "publishedKst": "2026-12-23",
+      "thumbnail": "https://i.ytimg.com/vi/_0XdQKjr57M/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/_0XdQKjr57M",
+      "watchUrl": "https://www.youtube.com/watch?v=_0XdQKjr57M"
+    },
+    {
+      "videoId": "FPLhMlMalG8",
+      "category": "미국",
+      "label": "미국",
+      "href": "us-news-list.html",
+      "title": "미국 네바다주 집 지을 곳이 없다",
+      "rawTitle": "미국 | 미국 네바다주 집 지을 곳이 없다",
+      "publishedAt": "2026-12-23T12:00:00+00:00",
+      "publishedKst": "2026-12-23",
+      "thumbnail": "https://i.ytimg.com/vi/FPLhMlMalG8/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/FPLhMlMalG8",
+      "watchUrl": "https://www.youtube.com/watch?v=FPLhMlMalG8"
+    },
     {
       "videoId": "YAPonJVJG4c",
       "category": "미국",
@@ -20,71 +85,6 @@
       "thumbnail": "https://i.ytimg.com/vi/YAPonJVJG4c/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/YAPonJVJG4c",
       "watchUrl": "https://www.youtube.com/watch?v=YAPonJVJG4c"
-    },
-    {
-      "videoId": "1u_4aegQZQQ",
-      "category": "국제",
-      "label": "국제",
-      "href": "news-voca-list.html",
-      "title": "중국에 대한 인식 개선될 것",
-      "rawTitle": "국제 | 중국에 대한 인식 개선될 것",
-      "publishedAt": "2026-12-22T12:00:27+00:00",
-      "publishedKst": "2026-12-22",
-      "thumbnail": "https://i.ytimg.com/vi/1u_4aegQZQQ/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/1u_4aegQZQQ",
-      "watchUrl": "https://www.youtube.com/watch?v=1u_4aegQZQQ"
-    },
-    {
-      "videoId": "G_u5Ab55KLQ",
-      "category": "미국",
-      "label": "미국",
-      "href": "us-news-list.html",
-      "title": "미국 하원 반도체 수출 규제 331대 0으로 만장일치 통과",
-      "rawTitle": "미국 | 미국 하원 반도체 수출 규제 331대 0으로 만장일치 통과",
-      "publishedAt": "2026-12-22T12:00:19+00:00",
-      "publishedKst": "2026-12-22",
-      "thumbnail": "https://i.ytimg.com/vi/G_u5Ab55KLQ/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/G_u5Ab55KLQ",
-      "watchUrl": "https://www.youtube.com/watch?v=G_u5Ab55KLQ"
-    },
-    {
-      "videoId": "puEx1VA6MDA",
-      "category": "국제",
-      "label": "국제",
-      "href": "news-voca-list.html",
-      "title": "전 세계 정부들 시민들에게 비상 키트 마련하라고 권고",
-      "rawTitle": "국제 | 전 세계 정부들 시민들에게 비상 키트 마련하라고 권고",
-      "publishedAt": "2026-12-22T02:00:21+00:00",
-      "publishedKst": "2026-12-22",
-      "thumbnail": "https://i.ytimg.com/vi/puEx1VA6MDA/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/puEx1VA6MDA",
-      "watchUrl": "https://www.youtube.com/watch?v=puEx1VA6MDA"
-    },
-    {
-      "videoId": "8oE5TKTqxvc",
-      "category": "컬쳐",
-      "label": "컬쳐",
-      "href": "culture-voca-list.html",
-      "title": "가디언이 소개한 색다른 크리스마스 영화",
-      "rawTitle": "컬쳐 | 가디언이 소개한 색다른 크리스마스 영화",
-      "publishedAt": "2026-12-22T01:00:13+00:00",
-      "publishedKst": "2026-12-22",
-      "thumbnail": "https://i.ytimg.com/vi/8oE5TKTqxvc/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/8oE5TKTqxvc",
-      "watchUrl": "https://www.youtube.com/watch?v=8oE5TKTqxvc"
-    },
-    {
-      "videoId": "fAwi8ysjW80",
-      "category": "산업",
-      "label": "산업",
-      "href": "industry-news-list.html",
-      "title": "한 때 쇠퇴했던 토이저러스의 부활",
-      "rawTitle": "산업 | 한 때 쇠퇴했던 토이저러스의 부활",
-      "publishedAt": "2026-12-21T12:00:18+00:00",
-      "publishedKst": "2026-12-21",
-      "thumbnail": "https://i.ytimg.com/vi/fAwi8ysjW80/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/fAwi8ysjW80",
-      "watchUrl": "https://www.youtube.com/watch?v=fAwi8ysjW80"
     }
   ]
 }
