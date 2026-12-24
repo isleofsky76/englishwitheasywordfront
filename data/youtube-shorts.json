@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T18:52:07.895Z",
+  "updatedAt": "2026-12-24T18:33:07.829Z",
   "channelId": "UC4LbF7X56QIHL3Oejt8kuyw",
   "handle": "@istudyeng",
   "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4LbF7X56QIHL3Oejt8kuyw",
@@ -8,6 +8,32 @@
   "todayOnly": false,
   "categorizedOnly": true,
   "items": [
+    {
+      "videoId": "DgG1PL5yzXY",
+      "category": "미국",
+      "label": "미국",
+      "href": "us-news-list.html",
+      "title": "캘리포니아 해안선이 후퇴하고 있다",
+      "rawTitle": "미국 | 캘리포니아 해안선이 후퇴하고 있다",
+      "publishedAt": "2026-12-24T13:30:32+00:00",
+      "publishedKst": "2026-12-24",
+      "thumbnail": "https://i.ytimg.com/vi/DgG1PL5yzXY/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/DgG1PL5yzXY",
+      "watchUrl": "https://www.youtube.com/watch?v=DgG1PL5yzXY"
+    },
+    {
+      "videoId": "fKy9uZ8UAHQ",
+      "category": "산업",
+      "label": "산업",
+      "href": "industry-news-list.html",
+      "title": "2026년 최고의 CEO는 누구였을까요?",
+      "rawTitle": "산업 | 2026년 최고의 CEO는 누구였을까요?",
+      "publishedAt": "2026-12-24T13:00:16+00:00",
+      "publishedKst": "2026-12-24",
+      "thumbnail": "https://i.ytimg.com/vi/fKy9uZ8UAHQ/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/fKy9uZ8UAHQ",
+      "watchUrl": "https://www.youtube.com/watch?v=fKy9uZ8UAHQ"
+    },
     {
       "videoId": "HondFk6ub0Q",
       "category": "컬쳐",
@@ -59,32 +85,6 @@
       "thumbnail": "https://i.ytimg.com/vi/_0XdQKjr57M/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/_0XdQKjr57M",
       "watchUrl": "https://www.youtube.com/watch?v=_0XdQKjr57M"
-    },
-    {
-      "videoId": "FPLhMlMalG8",
-      "category": "미국",
-      "label": "미국",
-      "href": "us-news-list.html",
-      "title": "미국 네바다주 집 지을 곳이 없다",
-      "rawTitle": "미국 | 미국 네바다주 집 지을 곳이 없다",
-      "publishedAt": "2026-12-23T12:00:00+00:00",
-      "publishedKst": "2026-12-23",
-      "thumbnail": "https://i.ytimg.com/vi/FPLhMlMalG8/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/FPLhMlMalG8",
-      "watchUrl": "https://www.youtube.com/watch?v=FPLhMlMalG8"
-    },
-    {
-      "videoId": "YAPonJVJG4c",
-      "category": "미국",
-      "label": "미국",
-      "href": "us-news-list.html",
-      "title": "미국 최대 전력망 PJM 내년 여름 정전 가능성 경고",
-      "rawTitle": "미국 | 미국 최대 전력망 PJM 내년 여름 정전 가능성 경고",
-      "publishedAt": "2026-12-22T12:00:35+00:00",
-      "publishedKst": "2026-12-22",
-      "thumbnail": "https://i.ytimg.com/vi/YAPonJVJG4c/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/YAPonJVJG4c",
-      "watchUrl": "https://www.youtube.com/watch?v=YAPonJVJG4c"
     }
   ]
 }
