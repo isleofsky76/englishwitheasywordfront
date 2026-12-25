@@ -462,6 +462,10 @@
   function injectYoutubeBar() {
     var inFlow = document.querySelector('main .yt-billboard');
     if (inFlow) inFlow.remove();
+    /* 상단 YouTube로 공부하기 검은 바 제거 */
+    var slot = document.getElementById('yt-billboard-slot');
+    if (slot) slot.remove();
+    return;
     if (document.getElementById('yt-billboard-bar')) return;
     var bar = document.createElement('a');
     bar.id = 'yt-billboard-bar';

@@ -672,16 +672,21 @@ html.has-site-masthead .world-clock-bar__city {
   color: var(--ink-muted, #5A5F69) !important;
 }
 
+/* YouTube로 공부하기 상단 검은 바 제거 */
+#yt-billboard-slot,
+#yt-billboard-bar,
+.yt-billboard,
 html.has-site-masthead #yt-billboard-bar,
 html.has-site-masthead .yt-billboard {
-  min-height: 52px;
-  margin-top: 8px;
+  display: none !important;
+  min-height: 0 !important;
+  margin: 0 !important;
 }
 
 html.has-site-masthead #post-container,
 html.has-site-masthead .guestbook-container,
 html.has-site-masthead main#main-content {
-  padding-top: 12px !important;
+  padding-top: 4px !important;
   margin-top: 0 !important;
 }
 
@@ -862,8 +867,9 @@ html.has-site-masthead .se-page .se-section-nav {
     gap: 0;
   }
   .site-masthead-bar {
-    /* 상단 불필요한 여백 최소화 (safe-area만 유지) */
-    padding: max(6px, env(safe-area-inset-top, 0px)) 16px 6px;
+    /* 상단 불필요한 여백 최소화 */
+    min-height: 0;
+    padding: 4px 16px 6px;
     gap: 8px;
   }
   .site-masthead-menu-label {

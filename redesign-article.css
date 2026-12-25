@@ -50,10 +50,10 @@ body.rd-article main#post-container:not(:has(.rd-article-layout)) {
 .rd-article-head {
   max-width: 920px;
   margin: 0 auto;
-  padding: 40px 14px 28px;
+  padding: 10px 14px 18px;
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  gap: 12px;
 }
 
 .rd-article-crumb {
