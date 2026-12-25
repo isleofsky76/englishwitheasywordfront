@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T18:33:07.829Z",
+  "updatedAt": "2026-12-25T18:34:21.594Z",
   "channelId": "UC4LbF7X56QIHL3Oejt8kuyw",
   "handle": "@istudyeng",
   "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4LbF7X56QIHL3Oejt8kuyw",
@@ -8,6 +8,71 @@
   "todayOnly": false,
   "categorizedOnly": true,
   "items": [
+    {
+      "videoId": "-99LKVO7r0c",
+      "category": "연관단어",
+      "label": "연관단어",
+      "href": "english-synonym-list.html",
+      "title": "소멸되다, 소멸시키다",
+      "rawTitle": "연관단어 | 소멸되다, 소멸시키다",
+      "publishedAt": "2026-12-25T12:00:39+00:00",
+      "publishedKst": "2026-12-25",
+      "thumbnail": "https://i.ytimg.com/vi/-99LKVO7r0c/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/-99LKVO7r0c",
+      "watchUrl": "https://www.youtube.com/watch?v=-99LKVO7r0c"
+    },
+    {
+      "videoId": "Zr6AtN-8l3c",
+      "category": "연관단어",
+      "label": "연관단어",
+      "href": "english-synonym-list.html",
+      "title": "직무 태만 방치",
+      "rawTitle": "연관단어 | 직무 태만 방치",
+      "publishedAt": "2026-12-25T12:00:19+00:00",
+      "publishedKst": "2026-12-25",
+      "thumbnail": "https://i.ytimg.com/vi/Zr6AtN-8l3c/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/Zr6AtN-8l3c",
+      "watchUrl": "https://www.youtube.com/watch?v=Zr6AtN-8l3c"
+    },
+    {
+      "videoId": "nW5aYFOKOgI",
+      "category": "미국",
+      "label": "미국",
+      "href": "us-news-list.html",
+      "title": "트럼프 대통령 칩 법안, 무역 전쟁 촉발할 가능성이 높다고 밝혀",
+      "rawTitle": "미국 | 트럼프 대통령 칩 법안, 무역 전쟁 촉발할 가능성이 높다고 밝혀",
+      "publishedAt": "2026-12-25T12:00:18+00:00",
+      "publishedKst": "2026-12-25",
+      "thumbnail": "https://i.ytimg.com/vi/nW5aYFOKOgI/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/nW5aYFOKOgI",
+      "watchUrl": "https://www.youtube.com/watch?v=nW5aYFOKOgI"
+    },
+    {
+      "videoId": "S9H5Oy44WO8",
+      "category": "미국",
+      "label": "미국",
+      "href": "us-news-list.html",
+      "title": "미국인 기대 수명 79.3세로 역대 최고치 기록",
+      "rawTitle": "미국 | 미국인 기대 수명 79.3세로 역대 최고치 기록",
+      "publishedAt": "2026-12-25T12:00:06+00:00",
+      "publishedKst": "2026-12-25",
+      "thumbnail": "https://i.ytimg.com/vi/S9H5Oy44WO8/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/S9H5Oy44WO8",
+      "watchUrl": "https://www.youtube.com/watch?v=S9H5Oy44WO8"
+    },
+    {
+      "videoId": "eENd2eU2LYk",
+      "category": "미국",
+      "label": "미국",
+      "href": "us-news-list.html",
+      "title": "미 의회 국방 수권법 무산",
+      "rawTitle": "미국 | 미 의회 국방 수권법 무산",
+      "publishedAt": "2026-12-25T12:00:03+00:00",
+      "publishedKst": "2026-12-25",
+      "thumbnail": "https://i.ytimg.com/vi/eENd2eU2LYk/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/eENd2eU2LYk",
+      "watchUrl": "https://www.youtube.com/watch?v=eENd2eU2LYk"
+    },
     {
       "videoId": "DgG1PL5yzXY",
       "category": "미국",
@@ -20,71 +85,6 @@
       "thumbnail": "https://i.ytimg.com/vi/DgG1PL5yzXY/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/DgG1PL5yzXY",
       "watchUrl": "https://www.youtube.com/watch?v=DgG1PL5yzXY"
-    },
-    {
-      "videoId": "fKy9uZ8UAHQ",
-      "category": "산업",
-      "label": "산업",
-      "href": "industry-news-list.html",
-      "title": "2026년 최고의 CEO는 누구였을까요?",
-      "rawTitle": "산업 | 2026년 최고의 CEO는 누구였을까요?",
-      "publishedAt": "2026-12-24T13:00:16+00:00",
-      "publishedKst": "2026-12-24",
-      "thumbnail": "https://i.ytimg.com/vi/fKy9uZ8UAHQ/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/fKy9uZ8UAHQ",
-      "watchUrl": "https://www.youtube.com/watch?v=fKy9uZ8UAHQ"
-    },
-    {
-      "videoId": "HondFk6ub0Q",
-      "category": "컬쳐",
-      "label": "컬쳐",
-      "href": "culture-voca-list.html",
-      "title": "클린트 이스트우드 별세",
-      "rawTitle": "컬쳐 | 클린트 이스트우드 별세",
-      "publishedAt": "2026-12-23T13:30:17+00:00",
-      "publishedKst": "2026-12-23",
-      "thumbnail": "https://i.ytimg.com/vi/HondFk6ub0Q/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/HondFk6ub0Q",
-      "watchUrl": "https://www.youtube.com/watch?v=HondFk6ub0Q"
-    },
-    {
-      "videoId": "3rIVl1JsZ8k",
-      "category": "산업",
-      "label": "산업",
-      "href": "industry-news-list.html",
-      "title": "맞춤형 AI 개발하기 위해 경쟁하는 이유",
-      "rawTitle": "산업 | 맞춤형 AI 개발하기 위해 경쟁하는 이유",
-      "publishedAt": "2026-12-23T13:00:01+00:00",
-      "publishedKst": "2026-12-23",
-      "thumbnail": "https://i.ytimg.com/vi/3rIVl1JsZ8k/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/3rIVl1JsZ8k",
-      "watchUrl": "https://www.youtube.com/watch?v=3rIVl1JsZ8k"
-    },
-    {
-      "videoId": "kIJnpsmyQmo",
-      "category": "국제",
-      "label": "국제",
-      "href": "news-voca-list.html",
-      "title": "페르시아만 일대 공격 확산",
-      "rawTitle": "국제 | 페르시아만 일대 공격 확산",
-      "publishedAt": "2026-12-23T12:00:36+00:00",
-      "publishedKst": "2026-12-23",
-      "thumbnail": "https://i.ytimg.com/vi/kIJnpsmyQmo/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/kIJnpsmyQmo",
-      "watchUrl": "https://www.youtube.com/watch?v=kIJnpsmyQmo"
-    },
-    {
-      "videoId": "_0XdQKjr57M",
-      "category": "국제",
-      "label": "국제",
-      "href": "news-voca-list.html",
-      "title": "대만은 어떻게 맨땅에서 시작해 잠수함을 만들었나",
-      "rawTitle": "국제 | 대만은 어떻게 맨땅에서 시작해 잠수함을 만들었나",
-      "publishedAt": "2026-12-23T12:00:13+00:00",
-      "publishedKst": "2026-12-23",
-      "thumbnail": "https://i.ytimg.com/vi/_0XdQKjr57M/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/_0XdQKjr57M",
-      "watchUrl": "https://www.youtube.com/watch?v=_0XdQKjr57M"
     }
   ]
 }
