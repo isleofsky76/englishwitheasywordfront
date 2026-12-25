@@ -6,7 +6,7 @@
   'use strict';
 
   var ASSET_VER = '20261216header1';
-  var BOARD_FOOTER_VER = '20261225nav2';
+  var BOARD_FOOTER_VER = '20261225nav3';
   var QUIZ_TRACK_VER = '20261109quiz3';
   var SITE_FOOTER_VER = '20261112dark2';
   /* news-voca.js 등이 구버전 redesign을 덮어쓰지 않도록 */
@@ -1694,7 +1694,8 @@
     /* 모든 redesign 글: 댓글·글쓰기 + 조회·추천 */
     var showComments = options.enableComments !== false;
     var showSaveTools = synonymMode || studyMode;
-    var showWordQuiz = (newsBoard || synonymMode || studyMode) && cards.length >= 2;
+    // Phase 2-E: 단어퀴즈 버튼 숨김 (되돌릴 때 아래 원래 조건으로 교체)
+    var showWordQuiz = false; /* (newsBoard || synonymMode || studyMode) && cards.length >= 2 */
     var actions = '<div class="rd-article-actions">';
     if (yt || showWordQuiz) {
       actions += '<div class="rd-article-actions-primary">';

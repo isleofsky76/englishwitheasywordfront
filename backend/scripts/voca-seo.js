@@ -28,7 +28,7 @@ export const BOARD_SEO = {
     ],
     extraJs: [
       { file: 'board-comments.js', version: '20261108pw25' },
-      { file: 'redesign-article.js', version: '20261225nav2' },
+      { file: 'redesign-article.js', version: '20261225nav3' },
     ],
   },
   'cooking-voca': {
@@ -42,7 +42,7 @@ export const BOARD_SEO = {
       { file: 'cooking-voca.css', version: '20260616b' },
       { file: 'redesign-article.css', version: '20261201blog1' },
     ],
-    extraJs: [{ file: 'redesign-article.js', version: '20261225nav2' }],
+    extraJs: [{ file: 'redesign-article.js', version: '20261225nav3' }],
   },
   'culture-voca': {
     label: 'Culture Voca',
@@ -101,7 +101,7 @@ export const BOARD_SEO = {
     cssVersion: '20261020rd21',
     jsFile: 'us-news.js',
     jsVersion: '20261201blog1',
-    extraJs: [{ file: 'redesign-article.js', version: '20261225nav2' }],
+    extraJs: [{ file: 'redesign-article.js', version: '20261225nav3' }],
     listHtml: 'us-news-list.html',
   },
   'weather-news': {
@@ -157,7 +157,7 @@ export const BOARD_SEO = {
     jsVersion: '20261201blog1',
     listHtml: 'industry-news-list.html',
     extraCss: [{ file: 'redesign-article.css', version: '20261201blog1' }],
-    extraJs: [{ file: 'redesign-article.js', version: '20261225nav2' }],
+    extraJs: [{ file: 'redesign-article.js', version: '20261225nav3' }],
   },
   'ai-news': {
     label: '인공지능뉴스',
@@ -219,7 +219,7 @@ export const BOARD_SEO = {
       { file: 'news-voca.css', version: '20260926barun' },
       { file: 'redesign-article.css', version: '20261201blog1' },
     ],
-    extraJs: [{ file: 'redesign-article.js', version: '20261225nav2' }],
+    extraJs: [{ file: 'redesign-article.js', version: '20261225nav3' }],
   },
   'english-opinions': {
     label: '오피니언',
@@ -247,7 +247,7 @@ export const BOARD_SEO = {
     listHtml: 'english-quotes-list.html',
     articleLayout: 'header-only',
     extraCss: [{ file: 'redesign-article.css', version: '20261201blog1' }],
-    extraJs: [{ file: 'redesign-article.js', version: '20261225nav2' }],
+    extraJs: [{ file: 'redesign-article.js', version: '20261225nav3' }],
   },
   'popular-voca': {
     label: '이럴 땐 영어로?',

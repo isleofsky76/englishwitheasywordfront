@@ -72,7 +72,7 @@
     s.setAttribute('data-dict-lookup', '1');
     document.body.appendChild(s);
   }
-  /* PC 홈 메뉴 순서: 홈 → 뉴스로 배우기 → 단어 → 상황 → Pros & Cons → 수험영어 → 퀴즈 → 단어한눈에 보기 → 읽을 거리 → 기타 */
+  /* PC 홈 메뉴 순서: 홈 → 뉴스로 배우기 → 단어 (상황·Pros & Cons·수험영어·퀴즈·단어한눈에 보기·읽을 거리·기타는 Phase 2-E에서 주석 숨김) */
   var PRIMARY_NAV_ITEMS = [
     {
       href: 'index.html',
@@ -132,77 +132,77 @@
         { href: 'one-sentence.html', label: '문장', tone: 'osent', pages: ['one-sentence.html'] }
       ]
     },
-    {
-      href: 'situational-english-list.html',
-      label: '상황',
-      tone: 'sit',
-      pages: ['situational-english-list.html', 'situational-english.html']
-    },
-    {
-      href: 'pros-cons-list.html',
-      label: 'Pros & Cons',
-      tone: 'pros',
-      pages: ['pros-cons-list.html', 'pros-cons.html']
-    },
-    {
-      href: 'exam-words.html',
-      label: '수험영어',
-      tone: 'exam',
-      pages: ['exam-words.html'],
-      children: [
-        { href: 'exam-words.html#elem', label: '초등', tone: 'exam', pages: ['exam-words.html'] },
-        { href: 'exam-words.html#middle', label: '중등', tone: 'exam', pages: ['exam-words.html'] },
-        { href: 'exam-words.html#high', label: '고등', tone: 'exam', pages: ['exam-words.html'] },
-        { href: 'exam-words.html#all', label: '랜덤', tone: 'exam', pages: ['exam-words.html'] }
-      ]
-    },
-    {
-      href: 'vocabulary-quiz-list.html',
-      label: '퀴즈',
-      tone: 'quiz',
-      pages: ['vocabulary-quiz-list.html', 'vocabulary-quiz.html'],
-      children: [
-        { href: 'vocabulary-quiz-list.html', label: '시사 어휘 퀴즈', tone: 'quiz', pages: ['vocabulary-quiz-list.html', 'vocabulary-quiz.html'] }
-      ]
-    },
-    {
-      href: 'home-glossary.html',
-      label: '단어한눈에 보기',
-      tone: 'gloss',
-      pages: ['home-glossary.html'],
-      children: [
-        { href: 'home-glossary.html', label: '용어집', tone: 'gloss', pages: ['home-glossary.html'] },
-        { href: 'home-glossary.html#rd-gloss-search', label: '검색', tone: 'gloss', pages: ['home-glossary.html'] }
-      ]
-    },
-    {
-      href: 'english-opinions-list.html',
-      label: '읽을 거리',
-      tone: 'read',
-      pages: [
-        'shorts-bg-image-list.html', 'shorts-bg-image.html',
-        'english-opinions-list.html', 'english-opinions.html',
-        'calm-mind-list.html', 'calm-mind.html',
-        'english-quotes-list.html', 'english-quotes.html'
-      ],
-      children: [
-        { href: 'shorts-bg-image-list.html', label: '신문읽는 이미지', tone: 'sbgi', pages: ['shorts-bg-image-list.html', 'shorts-bg-image.html'] },
-        { href: 'english-opinions-list.html', label: '오피니언', tone: 'opine', pages: ['english-opinions-list.html', 'english-opinions.html'] },
-        { href: 'calm-mind-list.html', label: '마음글', tone: 'calm', pages: ['calm-mind-list.html', 'calm-mind.html'] },
-        { href: 'english-quotes-list.html', label: '영어 명언', tone: 'quote', pages: ['english-quotes-list.html', 'english-quotes.html'] }
-      ]
-    },
-    {
-      href: 'english-directory.html',
-      label: '기타',
-      tone: 'etc',
-      pages: ['english-directory.html', 'dashboard.html', 'word-ranking.html', 'free-books.html'],
-      children: [
-        { href: 'english-directory.html', label: '학습사이트', tone: 'dir', pages: ['english-directory.html'] },
-        { href: 'dashboard.html', label: '대시보드', tone: 'dash', pages: ['dashboard.html', 'word-ranking.html'] },
-        { href: 'free-books.html', label: '무료 영어 원서', tone: 'books', pages: ['free-books.html'] }
-      ]
-    }
+//     {
+//       href: 'situational-english-list.html',
+//       label: '상황',
+//       tone: 'sit',
+//       pages: ['situational-english-list.html', 'situational-english.html']
+//     },
+//     {
+//       href: 'pros-cons-list.html',
+//       label: 'Pros & Cons',
+//       tone: 'pros',
+//       pages: ['pros-cons-list.html', 'pros-cons.html']
+//     },
+//     {
+//       href: 'exam-words.html',
+//       label: '수험영어',
+//       tone: 'exam',
+//       pages: ['exam-words.html'],
+//       children: [
+//         { href: 'exam-words.html#elem', label: '초등', tone: 'exam', pages: ['exam-words.html'] },
+//         { href: 'exam-words.html#middle', label: '중등', tone: 'exam', pages: ['exam-words.html'] },
+//         { href: 'exam-words.html#high', label: '고등', tone: 'exam', pages: ['exam-words.html'] },
+//         { href: 'exam-words.html#all', label: '랜덤', tone: 'exam', pages: ['exam-words.html'] }
+//       ]
+//     },
+//     {
+//       href: 'vocabulary-quiz-list.html',
+//       label: '퀴즈',
+//       tone: 'quiz',
+//       pages: ['vocabulary-quiz-list.html', 'vocabulary-quiz.html'],
+//       children: [
+//         { href: 'vocabulary-quiz-list.html', label: '시사 어휘 퀴즈', tone: 'quiz', pages: ['vocabulary-quiz-list.html', 'vocabulary-quiz.html'] }
+//       ]
+//     },
+//     {
+//       href: 'home-glossary.html',
+//       label: '단어한눈에 보기',
+//       tone: 'gloss',
+//       pages: ['home-glossary.html'],
+//       children: [
+//         { href: 'home-glossary.html', label: '용어집', tone: 'gloss', pages: ['home-glossary.html'] },
+//         { href: 'home-glossary.html#rd-gloss-search', label: '검색', tone: 'gloss', pages: ['home-glossary.html'] }
+//       ]
+//     },
+//     {
+//       href: 'english-opinions-list.html',
+//       label: '읽을 거리',
+//       tone: 'read',
+//       pages: [
+//         'shorts-bg-image-list.html', 'shorts-bg-image.html',
+//         'english-opinions-list.html', 'english-opinions.html',
+//         'calm-mind-list.html', 'calm-mind.html',
+//         'english-quotes-list.html', 'english-quotes.html'
+//       ],
+//       children: [
+//         { href: 'shorts-bg-image-list.html', label: '신문읽는 이미지', tone: 'sbgi', pages: ['shorts-bg-image-list.html', 'shorts-bg-image.html'] },
+//         { href: 'english-opinions-list.html', label: '오피니언', tone: 'opine', pages: ['english-opinions-list.html', 'english-opinions.html'] },
+//         { href: 'calm-mind-list.html', label: '마음글', tone: 'calm', pages: ['calm-mind-list.html', 'calm-mind.html'] },
+//         { href: 'english-quotes-list.html', label: '영어 명언', tone: 'quote', pages: ['english-quotes-list.html', 'english-quotes.html'] }
+//       ]
+//     },
+//     {
+//       href: 'english-directory.html',
+//       label: '기타',
+//       tone: 'etc',
+//       pages: ['english-directory.html', 'dashboard.html', 'word-ranking.html', 'free-books.html'],
+//       children: [
+//         { href: 'english-directory.html', label: '학습사이트', tone: 'dir', pages: ['english-directory.html'] },
+//         { href: 'dashboard.html', label: '대시보드', tone: 'dash', pages: ['dashboard.html', 'word-ranking.html'] },
+//         { href: 'free-books.html', label: '무료 영어 원서', tone: 'books', pages: ['free-books.html'] }
+//       ]
+//     }
   ];
   /* 더보기 — PRIMARY에 이미 반영 */
   var EXTRA_NAV_ITEMS = [];

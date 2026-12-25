@@ -21,13 +21,13 @@
   var SECTION_NAV = [
     { id: 'newsvoc', label: '뉴스어휘' },
     { id: 'vocabbuild', label: '단어' },
-    { id: 'situational', label: '상황' },
-    { id: 'proscons', label: 'Pros & Cons' },
-    { id: 'exam', label: '수험영어' },
-    { id: 'quiz', label: '퀴즈' },
-    { id: 'glossary', label: '단어한눈에 보기' },
-    { id: 'read', label: '읽을 거리' },
-    { id: 'etc', label: '기타' }
+//     { id: 'situational', label: '상황' },
+//     { id: 'proscons', label: 'Pros & Cons' },
+//     { id: 'exam', label: '수험영어' },
+//     { id: 'quiz', label: '퀴즈' },
+//     { id: 'glossary', label: '단어한눈에 보기' },
+//     { id: 'read', label: '읽을 거리' },
+//     { id: 'etc', label: '기타' }
   ];
 
   function esc(s) {
