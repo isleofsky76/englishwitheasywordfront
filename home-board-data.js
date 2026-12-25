@@ -17,6 +17,15 @@ window.HOME_BOARD_DATA = {
     ],
     "items": [
       {
+        "title": "미국인 기대수명 79.3세, 역대 최고… 약물 사망 감소가 한몫",
+        "cat": "건강",
+        "date": "2026-12-21",
+        "href": "health-news/life-expectancy-overdose-decriminalization-related-words/index.html",
+        "views": "",
+        "likes": "",
+        "neu": false
+      },
+      {
         "title": "트럼프 “칩 수출 막으면 대규모 무역전쟁 부른다”",
         "cat": "국제",
         "date": "2026-12-23",
