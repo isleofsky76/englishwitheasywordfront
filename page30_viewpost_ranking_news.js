@@ -890,7 +890,7 @@ function rdLoadScript(src) {
     const base = rdAssetBase();
     try {
         if (!window.BoardListConfig) await rdLoadScript(base + 'board-list-config.js?v=20261225nav1');
-        if (!window.mountRedesignArticle) await rdLoadScript(base + 'redesign-article.js?v=20261225nav3');
+        if (!window.mountRedesignArticle) await rdLoadScript(base + 'redesign-article.js?v=20261225nav4');
     } catch (e) { console.warn(e); }
     loadPost();
 })();

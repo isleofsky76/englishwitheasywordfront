@@ -9,7 +9,7 @@
 
   var ASSET_VER = '20261201board4';
   /* home-board-data.js 버전 — index.html의 ?v=와 맞춤 (Phase 2 필터 데이터 강제) */
-  var DATA_VER = '20261225noindex6';
+  var DATA_VER = '20261225noindex7';
   var PAGE_SIZE = 35;
   var FEATURED_WOTD = 'smolder';
 

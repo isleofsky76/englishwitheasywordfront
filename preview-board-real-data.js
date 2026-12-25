@@ -17,6 +17,15 @@ window.PREVIEW_BOARD_DATA = {
     ],
     "items": [
       {
+        "title": "트럼프 “칩 수출 막으면 대규모 무역전쟁 부른다”",
+        "cat": "국제",
+        "date": "2026-12-23",
+        "href": "news-voca/imperil-veto-adversary-related-words/index.html",
+        "views": "",
+        "likes": "",
+        "neu": false
+      },
+      {
         "title": "트럼프의 평화 구상에 푸틴은 웃고, 유럽은 불안해하는 이유",
         "cat": "국제",
         "date": "2026-12-21",
