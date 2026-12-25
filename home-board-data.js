@@ -1659,133 +1659,13 @@ window.HOME_BOARD_DATA = {
   },
   "phrase": {
     "title": "표현익히기",
-    "moreHref": "popular-voca-list.html",
+    "moreHref": "situational-english-list.html",
     "cats": [
-      "이럴 땐 영어로?",
-      "생활 영어 한 줄",
-      "영작",
       "상황",
-      "Pros & Cons",
-      "포토"
+      "Pros & Cons"
+      // "이럴 땐 영어로?", "생활 영어 한 줄", "영작", "포토" — AdSense Phase 2-B 숨김
     ],
     "items": [
-      {
-        "title": "무심코 말하다 영어로?",
-        "cat": "이럴 땐 영어로?",
-        "date": "",
-        "href": "popular-voca/blurt-out/index.html",
-        "views": "",
-        "likes": "",
-        "neu": false
-      },
-      {
-        "title": "가식적인 눈물을 흘리다 영어로?",
-        "cat": "이럴 땐 영어로?",
-        "date": "",
-        "href": "popular-voca/crocodile-tears/index.html",
-        "views": "",
-        "likes": "",
-        "neu": false
-      },
-      {
-        "title": "속지 마세요 영어로?",
-        "cat": "이럴 땐 영어로?",
-        "date": "",
-        "href": "popular-voca/dont-fall-for-it/index.html",
-        "views": "",
-        "likes": "",
-        "neu": false
-      },
-      {
-        "title": "급할수록 돌아가세요 영어로?",
-        "cat": "이럴 땐 영어로?",
-        "date": "",
-        "href": "popular-voca/haste-makes-waste/index.html",
-        "views": "",
-        "likes": "",
-        "neu": false
-      },
-      {
-        "title": "당신이 그렇다면 그렇겠지요 영어로?",
-        "cat": "이럴 땐 영어로?",
-        "date": "",
-        "href": "popular-voca/if-you-say-so/index.html",
-        "views": "",
-        "likes": "",
-        "neu": false
-      },
-      {
-        "title": "책임을 떠넘기다 영어로?",
-        "cat": "이럴 땐 영어로?",
-        "date": "",
-        "href": "popular-voca/pass-the-buck/index.html",
-        "views": "",
-        "likes": "",
-        "neu": false
-      },
-      {
-        "title": "본색을 드러내다 영어로?",
-        "cat": "이럴 땐 영어로?",
-        "date": "",
-        "href": "popular-voca/true-colours/index.html",
-        "views": "",
-        "likes": "",
-        "neu": false
-      },
-      {
-        "title": "말이 쉽지",
-        "cat": "생활 영어 한 줄",
-        "date": "",
-        "href": "daily-english.html?q=Easier%20said%20than%20done.",
-        "views": "",
-        "likes": "",
-        "neu": false
-      },
-      {
-        "title": "내 말이 그 말이야",
-        "cat": "생활 영어 한 줄",
-        "date": "",
-        "href": "daily-english.html?q=That%27s%20what%20I%27m%20saying!",
-        "views": "",
-        "likes": "",
-        "neu": false
-      },
-      {
-        "title": "그럴 줄 알았어",
-        "cat": "생활 영어 한 줄",
-        "date": "",
-        "href": "daily-english.html?q=I%20knew%20it.",
-        "views": "",
-        "likes": "",
-        "neu": false
-      },
-      {
-        "title": "너무 무리하지 마",
-        "cat": "생활 영어 한 줄",
-        "date": "",
-        "href": "daily-english.html?q=Don%27t%20push%20yourself%20too%20hard.",
-        "views": "",
-        "likes": "",
-        "neu": false
-      },
-      {
-        "title": "별말씀을요",
-        "cat": "생활 영어 한 줄",
-        "date": "",
-        "href": "daily-english.html?q=You%27re%20welcome.",
-        "views": "",
-        "likes": "",
-        "neu": false
-      },
-      {
-        "title": "영작",
-        "cat": "영작",
-        "date": "",
-        "href": "english-writing.html",
-        "views": "",
-        "likes": "",
-        "neu": false
-      },
       {
         "title": "집안에서",
         "cat": "상황",
