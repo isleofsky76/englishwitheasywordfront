@@ -17,6 +17,14 @@ window.PREVIEW_BOARD_DATA = {
     ],
     "items": [
       {
+        "title": "상원, 국방예산안 진전 못 시켜… 65년 만에 처음",
+        "href": "/news-voca/ndaa-deterrence-continuing-resolution-related-words/",
+        "cat": "국제",
+        "date": "12.25",
+        "views": 0,
+        "likes": 0
+      },
+      {
         "title": "미국인 기대수명 79.3세, 역대 최고… 약물 사망 감소가 한몫",
         "cat": "건강",
         "date": "2026-12-21",
