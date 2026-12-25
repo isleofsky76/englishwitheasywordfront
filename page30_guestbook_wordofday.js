@@ -1005,6 +1005,16 @@ document.addEventListener('DOMContentLoaded', () => {
                 normalizedMessages = { entries: [] };
             }
             
+            /** AdSense Phase 2-A: 목록에는 장문(longform)만 노출. DB·상세 페이지는 그대로, ?admin=1이면 전체 */
+            const WOTD_LONGFORM_SLUGS = ['animosity', 'limbo', 'plead', 'slur', 'smitten', 'swashbuckling'];
+            if (urlParams.get('admin') !== '1' && Array.isArray(normalizedMessages.entries)) {
+                normalizedMessages.entries = normalizedMessages.entries.filter(function (entry) {
+                    const slug = String((entry && entry.slug) || '').trim().toLowerCase();
+                    const titleSlug = String((entry && entry.title) || '').trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+                    return WOTD_LONGFORM_SLUGS.indexOf(slug) >= 0 || WOTD_LONGFORM_SLUGS.indexOf(titleSlug) >= 0;
+                });
+            }
+
             // 캐시 업데이트
             cache.messages = normalizedMessages;
             cache.lastFetch = Date.now();

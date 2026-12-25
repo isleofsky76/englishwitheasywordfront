@@ -24,6 +24,7 @@
 | 2026-12-16 | 빈 껍데기 재검증 | **24개 `noindex, follow` 적용·배포** · `eloquent` 본문 복구 |
 | 2026-12-25 | Phase 1 noindex 실행 | 퀴즈 100 + 뉴스 500자 미만 15 + 포토 1 + 목록 2 = **118개** noindex·sitemap 제외·홈 데이터 제거 → `ADSENSE_NOINDEX_LOG_2026-12-25.md` |
 | 2026-12-25 | Phase 2 noindex 실행 | 오늘의 단어 195 + 연관단어 78 = **273개** noindex·sitemap 제외(203) / 홈 `단어` 탭에서 `연관단어`·`문장` `//` 숨김(장문 WOTD 6개만 노출) → `ADSENSE_NOINDEX_LOG_2026-12-25_PHASE2.md` |
+| 2026-12-25 | 단어장 목록 필터 (Method A) | `/word-of-the-day-list` API 186건 → 장문 6개만 노출 (DB 무변경, `?admin=1` 전체) → `page30_guestbook_wordofday.js?v=20261225wotdlist1` |
 
 ---
 
@@ -40,6 +41,7 @@
 - [x] **완료 (2026-12-25)** — **[1순위]** 어휘 퀴즈(`vocabulary-quiz`) **100개** — 전체 `noindex, follow` + 사이트맵 제외 + 홈 데이터 제거 → `ADSENSE_NOINDEX_LOG_2026-12-25.md`
 - [x] **완료 (2026-12-25)** — **[1순위]** 오늘의 단어(`word-of-the-day`) — 1,000자 미만 **195개** `noindex`·사이트맵 제외·홈 숨김 (장문 6개 `animosity·limbo·plead·slur·smitten·swashbuckling`만 노출) → `ADSENSE_NOINDEX_LOG_2026-12-25_PHASE2.md`
 - [x] **완료 (2026-12-25)** — **[2순위]** 유의어(`english-synonym`) — 1,000자 미만 **78개** `noindex`·사이트맵 제외, 홈 `단어` 탭에서 `연관단어`·`문장` `//` 숨김 → `ADSENSE_NOINDEX_LOG_2026-12-25_PHASE2.md`
+- [x] **완료 (2026-12-25)** — **[1순위]** `/word-of-the-day-list` 목록 필터 (Method A) — DB 무변경, 목록 JS에서 장문 6개(`animosity·limbo·plead·slur·smitten·swashbuckling`)만 노출, `?admin=1`이면 전체 → `page30_guestbook_wordofday.js?v=20261225wotdlist1`
 - [ ] **[2순위]** 뉴스 어휘 게시판(뉴스 어휘·한국·미국·산업·국방·문화·경제·여행·건강) **300개 중 165개** 1,000자 미만
 - [ ] **[3순위]** 영어 명언 5개(442~565자), 많이 쓰는 표현 7개(520~940자), 쇼츠 배경 이미지 17개(580~1,138자), 포토 영어 1개(693자), 마음 다스리는 글 ‘고생을 많이 하면…’(581자)
 
