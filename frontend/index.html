@@ -75,7 +75,9 @@
     
     <style>
         /* 홈 리디자인 — 레거시 preview / 파란 네비 오버라이드 제거 */
-        body.rd-home { background: #FFFFFF; }
+        html,
+        body.rd-home,
+        html.has-site-masthead body.rd-home { background: #FFFFFF; }
         /* CSS 도착 전 구형 마크업·미스타일 깜빡임 방지 */
         html.rd-home-pending body.rd-home .rd-wrap {
           visibility: hidden;
