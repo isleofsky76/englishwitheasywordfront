@@ -8,6 +8,8 @@
   if (global.ArticleBoardFooter) return;
 
   var ASSET_VER = '20261201board4';
+  /* home-board-data.js 버전 — index.html의 ?v=와 맞춤 (Phase 2 필터 데이터 강제) */
+  var DATA_VER = '20261225noindex2';
   var PAGE_SIZE = 35;
   var FEATURED_WOTD = 'smolder';
 
@@ -261,7 +263,7 @@
     if (global.HOME_BOARD_DATA && Object.keys(global.HOME_BOARD_DATA).length) {
       return Promise.resolve(global.HOME_BOARD_DATA);
     }
-    return loadScript(base + 'home-board-data.js?v=' + ASSET_VER).then(function () {
+    return loadScript(base + 'home-board-data.js?v=' + DATA_VER).then(function () {
       return global.HOME_BOARD_DATA || null;
     });
   }
@@ -332,6 +334,24 @@
           };
         });
       });
+    });
+  }
+
+  /* AdSense Phase 2-A: 오늘의 단어 하단 목차는 장문 6개만 (오래된 캐시 데이터여도 동일 적용) */
+  var WOTD_LONGFORM_SLUGS = ['animosity', 'limbo', 'plead', 'slur', 'smitten', 'swashbuckling'];
+  function wotdSlugFromItem(item) {
+    var href = String((item && item.href) || '');
+    var m = href.match(/word-of-the-day\/([^/?#]+)/i);
+    if (m) return decodeURIComponent(m[1]).toLowerCase();
+    var t = String((item && item.title) || '').trim().toLowerCase();
+    var w = t.match(/[a-z0-9][a-z0-9-]*/);
+    return w ? w[0] : '';
+  }
+  function filterWotdLongform(items, boardKey) {
+    if (boardKey !== 'word-of-the-day') return items;
+    return items.filter(function (item) {
+      return String(item.cat || '') === '오늘의 단어' &&
+        WOTD_LONGFORM_SLUGS.indexOf(wotdSlugFromItem(item)) !== -1;
     });
   }
 
@@ -512,6 +532,7 @@
     return ensureData(base).then(function (data) {
       if (!data || !data[mapped.panel]) return false;
       var items = (data[mapped.panel].items || []).slice();
+      items = filterWotdLongform(items, boardKey);
       render(host, mapped.panel, mapped.cat, items, currentKey, 1);
       /* 홈과 같이 API로 날짜·조회수·추천 보강 후 다시 그림 */
       return enrichItems(items, boardKey, mapped.panel, base).then(function (enriched) {
