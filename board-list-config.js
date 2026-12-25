@@ -53,14 +53,10 @@
     { key: 'vocabulary-quiz', label: '시사 어휘 퀴즈', href: 'vocabulary-quiz-list.html' }
   ];
 
-  /* index 03「표현 익히기」·마스트헤드 children과 동일 */
+  /* 상황·Pros & Cons 독립 탭 (Phase 2-C) */
   var EXPRESS_TABS = [
-    { key: 'popular-voca', label: '이럴 땐 영어로?', href: 'popular-voca-list.html' },
-    { key: 'daily-english', label: '생활 영어 한 줄', href: 'daily-english.html' },
-    { key: 'english-writing', label: '영작', href: 'english-writing.html' },
     { key: 'situational-english', label: '상황', href: 'situational-english-list.html' },
-    { key: 'pros-cons', label: 'Pros & Cons', href: 'pros-cons-list.html' },
-    { key: 'photo-english', label: '포토', href: 'photo-english-list.html' }
+    { key: 'pros-cons', label: 'Pros & Cons', href: 'pros-cons-list.html' }
   ];
 
   var BOARDS = {

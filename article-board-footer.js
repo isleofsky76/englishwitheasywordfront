@@ -9,7 +9,7 @@
 
   var ASSET_VER = '20261201board4';
   /* home-board-data.js 버전 — index.html의 ?v=와 맞춤 (Phase 2 필터 데이터 강제) */
-  var DATA_VER = '20261225noindex3';
+  var DATA_VER = '20261225noindex4';
   var PAGE_SIZE = 35;
   var FEATURED_WOTD = 'smolder';
 
@@ -55,7 +55,8 @@
       '/sports-news', '/us-news', '/industry-news', '/culture-voca', '/health-news'
     ],
     vocabbuild: ['/wordofday', '/vocabulary', '/onesentence'],
-    phrase: ['/easy-voca', '/situational-english', '/pros-cons', '/photo-english'],
+    situational: ['/situational-english'],
+    proscons: ['/pros-cons'],
     quiz: ['/vocabulary-quiz'],
     read: ['/shorts-bg-image', '/opinions', '/calm-mind', '/english-quotes']
   };
@@ -110,8 +111,8 @@
     'popular-voca': { panel: 'phrase', cat: '이럴 땐 영어로?' },
     'daily-english': { panel: 'phrase', cat: '생활 영어 한 줄' },
     'english-writing': { panel: 'phrase', cat: '영작' },
-    'situational-english': { panel: 'phrase', cat: '상황' },
-    'pros-cons': { panel: 'phrase', cat: 'Pros & Cons' },
+    'situational-english': { panel: 'situational', cat: '상황' },
+    'pros-cons': { panel: 'proscons', cat: 'Pros & Cons' },
     'photo-english': { panel: 'phrase', cat: '포토' },
     'vocabulary-quiz': { panel: 'quiz', cat: '시사 어휘 퀴즈' },
     'shorts-bg-image': { panel: 'read', cat: '신문읽는 이미지' },

@@ -21,7 +21,8 @@
   var SECTION_NAV = [
     { id: 'newsvoc', label: '뉴스어휘' },
     { id: 'vocabbuild', label: '단어' },
-    { id: 'phrase', label: '표현익히기' },
+    { id: 'situational', label: '상황' },
+    { id: 'proscons', label: 'Pros & Cons' },
     { id: 'exam', label: '수험영어' },
     { id: 'quiz', label: '퀴즈' },
     { id: 'glossary', label: '단어한눈에 보기' },
@@ -183,7 +184,7 @@
     function allChipLabel() {
       if (boardId === 'newsvoc') return '뉴스어휘';
       if (boardId === 'vocabbuild') return '';
-      if (boardId === 'phrase') return '표현익히기';
+      if (boardId === 'situational' || boardId === 'proscons') return '';
       if (boardId === 'exam') return '수험영어';
       if (boardId === 'quiz') return '퀴즈';
       if (boardId === 'glossary') return '용어집';
@@ -479,7 +480,8 @@
     var map = {
       newsvoc: ['뉴스로 배우기'],
       vocabbuild: ['단어'],
-      phrase: ['표현익히기'],
+      situational: ['상황'],
+      proscons: ['Pros & Cons'],
       exam: ['수험영어'],
       quiz: ['퀴즈'],
       glossary: ['단어한눈에 보기'],

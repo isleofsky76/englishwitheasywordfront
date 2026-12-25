@@ -555,9 +555,9 @@ function eqLoadScript(src) {
 (async function eqBoot() {
     const base = eqAssetBase();
     try {
-        if (!window.BoardListConfig) await eqLoadScript(base + 'board-list-config.js?v=20261020auto2');
+        if (!window.BoardListConfig) await eqLoadScript(base + 'board-list-config.js?v=20261225nav1');
         if (typeof mountRedesignArticle !== 'function') {
-            await eqLoadScript(base + 'redesign-article.js?v=20261201blog15');
+            await eqLoadScript(base + 'redesign-article.js?v=20261225nav1');
         }
     } catch (e) {
         console.warn(e);

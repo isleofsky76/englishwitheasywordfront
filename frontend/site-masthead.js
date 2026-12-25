@@ -72,7 +72,7 @@
     s.setAttribute('data-dict-lookup', '1');
     document.body.appendChild(s);
   }
-  /* PC 홈 메뉴 순서: 홈 → 뉴스로 배우기 → 단어 → 표현익히기 → 수험영어 → 퀴즈 → 단어한눈에 보기 → 읽을 거리 → 기타 */
+  /* PC 홈 메뉴 순서: 홈 → 뉴스로 배우기 → 단어 → 상황 → Pros & Cons → 수험영어 → 퀴즈 → 단어한눈에 보기 → 읽을 거리 → 기타 */
   var PRIMARY_NAV_ITEMS = [
     {
       href: 'index.html',
@@ -133,25 +133,16 @@
       ]
     },
     {
-      href: 'popular-voca-list.html',
-      label: '표현익히기',
-      tone: 'popular',
-      pages: [
-        'popular-voca-list.html', 'popular-voca.html',
-        'daily-english.html',
-        'english-writing.html',
-        'situational-english-list.html', 'situational-english.html',
-        'pros-cons-list.html', 'pros-cons.html',
-        'photo-english-list.html', 'photo-english.html'
-      ],
-      children: [
-        { href: 'popular-voca-list.html', label: '이럴 땐 영어로?', tone: 'popular', pages: ['popular-voca-list.html', 'popular-voca.html'] },
-        { href: 'daily-english.html', label: '생활 영어 한 줄', tone: 'daily', pages: ['daily-english.html'] },
-        { href: 'english-writing.html', label: '영작', tone: 'daily', pages: ['english-writing.html'] },
-        { href: 'situational-english-list.html', label: '상황', tone: 'sit', pages: ['situational-english-list.html', 'situational-english.html'] },
-        { href: 'pros-cons-list.html', label: 'Pros & Cons', tone: 'pros', pages: ['pros-cons-list.html', 'pros-cons.html'] },
-        { href: 'photo-english-list.html', label: '포토', tone: 'photo', pages: ['photo-english-list.html', 'photo-english.html'] }
-      ]
+      href: 'situational-english-list.html',
+      label: '상황',
+      tone: 'sit',
+      pages: ['situational-english-list.html', 'situational-english.html']
+    },
+    {
+      href: 'pros-cons-list.html',
+      label: 'Pros & Cons',
+      tone: 'pros',
+      pages: ['pros-cons-list.html', 'pros-cons.html']
     },
     {
       href: 'exam-words.html',

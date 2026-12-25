@@ -604,8 +604,8 @@ function rdLoadScript(src) {
 (async function rdBoot() {
     const base = rdAssetBase();
     try {
-        if (!window.BoardListConfig) await rdLoadScript(base + 'board-list-config.js?v=20261020auto2');
-        await rdLoadScript(base + 'redesign-article.js?v=20261201blog15');
+        if (!window.BoardListConfig) await rdLoadScript(base + 'board-list-config.js?v=20261225nav1');
+        await rdLoadScript(base + 'redesign-article.js?v=20261225nav1');
     } catch (e) { console.warn(e); }
     loadPost();
 })();

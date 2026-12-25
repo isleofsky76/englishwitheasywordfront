@@ -1657,13 +1657,11 @@ window.HOME_BOARD_DATA = {
       }
     ]
   },
-  "phrase": {
-    "title": "표현익히기",
+  "situational": {
+    "title": "상황",
     "moreHref": "situational-english-list.html",
     "cats": [
-      "상황",
-      "Pros & Cons"
-      // "이럴 땐 영어로?", "생활 영어 한 줄", "영작", "포토" — AdSense Phase 2-B 숨김
+      "상황"
     ],
     "items": [
       {
@@ -1764,7 +1762,16 @@ window.HOME_BOARD_DATA = {
         "views": "",
         "likes": "",
         "neu": false
-      },
+      }
+    ]
+  },
+  "proscons": {
+    "title": "Pros & Cons",
+    "moreHref": "pros-cons-list.html",
+    "cats": [
+      "Pros & Cons"
+    ],
+    "items": [
       {
         "title": "AI가 생성한 창작물도 저작권으로 보호해야 할까?",
         "cat": "Pros & Cons",
@@ -2445,8 +2452,12 @@ window.HOME_BOARD_TOC = [
     "label": "단어"
   },
   {
-    "id": "phrase",
-    "label": "표현익히기"
+    "id": "situational",
+    "label": "상황"
+  },
+  {
+    "id": "proscons",
+    "label": "Pros & Cons"
   },
   {
     "id": "exam",

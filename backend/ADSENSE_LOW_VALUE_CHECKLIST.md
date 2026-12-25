@@ -27,6 +27,7 @@
 | 2026-12-25 | 단어장 목록 필터 (Method A) + noindex | `/word-of-the-day-list` 장문 6개만 노출(`?admin=1` 전체) + `noindex, follow`·sitemap 제외 (홈 `오늘의 단어` 탭과 중복 정리) |
 | 2026-12-25 | WOTD 게시글 하단 목차 필터 | 하단 목차가 옛 캐시 데이터(186건) 노출 → 푸터 JS 장문 6개 필터 + `DATA_VER=20261225noindex2` 고정, 버전 체인 `20261225wotdfoot1` |
 | 2026-12-25 | 표현익히기 3탭 정리 (Phase 2-B) | `이럴 땐 영어로?`(7)·`생활 영어 한 줄`·`영작` = 13개 HTML `noindex, follow` + sitemap 10블록 제거 + 홈 `표현익히기` 33→20건(`상황` 11 + `Pros & Cons` 9만 유지) → `?v=20261225noindex3` |
+| 2026-12-25 | 표현익히기 평탄화 (Phase 2-C) | 마스트헤드·홈 탭·목록 형제 탭에서 `표현익히기` 제거 → `상황`·`Pros & Cons` 독립 항목/패널(`phrase`→`situational`/`proscons`), 푸터 매핑 갱신, 버전 `20261225nav1`·데이터 `noindex4` |
 
 ---
 
