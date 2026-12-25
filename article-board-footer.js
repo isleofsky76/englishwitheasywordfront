@@ -434,7 +434,7 @@
       rows = '<div class="htb-row htb-empty">목록이 없습니다.</div>';
     } else {
       slice.forEach(function (item, idx) {
-        var n = start + idx + 1;
+        var n = total - (start + idx);
         var href = pageHref(item.href);
         var key = normalizeKey(item.href);
         var isCurrent = currentKey && (key === currentKey || key.indexOf(currentKey) !== -1 || currentKey.indexOf(key) !== -1);

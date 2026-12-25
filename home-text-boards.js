@@ -300,7 +300,7 @@
         html = '<div class="htb-row htb-empty">조건에 맞는 글이 없습니다.</div>';
       } else {
         slice.forEach(function (item, idx) {
-          var n = start + idx + 1;
+          var n = filtered.length - (start + idx);
           var isToday =
             boardId === 'vocabbuild' &&
             FEATURED_WOTD &&
