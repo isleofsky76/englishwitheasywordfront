@@ -1113,3 +1113,21 @@ body.rd-article .viewpost-related-row {
   flex: 0 0 auto;
   display: block;
 }
+
+/* PC: 본문 좌우를 헤더(.site-masthead-bar)와 같은 폭·여백으로 정렬 */
+@media (min-width: 901px) {
+  .rd-article-head,
+  .rd-article-layout,
+  .rd-article-main,
+  .rd-article--blog .rd-article-fallback.cm-blog,
+  .rd-article--blog #post-message.cm-blog,
+  .rd-article--blog .rd-article-actions--blog-bottom {
+    max-width: var(--max-width);
+  }
+  .rd-article-head,
+  .rd-article-layout {
+    padding-left: 24px;
+    padding-right: 24px;
+    box-sizing: border-box;
+  }
+}
