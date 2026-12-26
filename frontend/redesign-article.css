@@ -1131,3 +1131,28 @@ body.rd-article .viewpost-related-row {
     box-sizing: border-box;
   }
 }
+
+/* PC: 본문 바깥 틀도 헤더 바(1100px)와 같은 폭 — 글 좌우 끝을 로고·삼선과 정렬 */
+@media (min-width: 901px) {
+  .rd-article-head,
+  .rd-article-layout,
+  .rd-article-main,
+  .rd-article--blog .rd-article-fallback.cm-blog,
+  .rd-article--blog #post-message.cm-blog,
+  .rd-article--blog .rd-article-actions--blog-bottom {
+    max-width: 1100px;
+  }
+  body.rd-article.rd-article--header-only #post-container,
+  body.rd-article.rd-article--header-only main#post-container,
+  body.rd-article #post-container:not(:has(.rd-article-layout)),
+  body.rd-article main#post-container:not(:has(.rd-article-layout)) {
+    max-width: 1100px;
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+  body.rd-article.rd-article--header-only #post-container:has(.rd-article-layout),
+  body.rd-article.rd-article--header-only main#post-container:has(.rd-article-layout) {
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
