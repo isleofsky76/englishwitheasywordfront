@@ -257,8 +257,8 @@
         return '';
     }
 
-    var MASTHEAD_CSS_VER = '20261226menu2';
-    var MASTHEAD_JS_VER = '20261226menu2';
+    var MASTHEAD_CSS_VER = '20261226white1';
+    var MASTHEAD_JS_VER = '20261226white1';
 
     /** FOUC 방지: 파싱 즉시 클래스·CSS 선적용 (DOMContentLoaded 기다리지 않음) */
     function injectMastheadCssEarly() {
@@ -267,7 +267,7 @@
         if (!document.querySelector('link[href*="redesign-tokens.css"]')) {
             var tokens = document.createElement('link');
             tokens.rel = 'stylesheet';
-            tokens.href = base + 'redesign-tokens.css?v=20261019rd4';
+            tokens.href = base + 'redesign-tokens.css?v=20261226white1';
             document.head.appendChild(tokens);
         }
         if (!document.querySelector('link[href*="site-masthead.css"]')) {

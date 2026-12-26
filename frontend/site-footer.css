@@ -104,7 +104,7 @@
 /* 법적 페이지 본문 영역 (푸터와 별개) */
 body.legal-page {
   padding-top: 4.5rem;
-  background: #fafbfc;
+  background: #FFFFFF;
 }
 
 .legal-page main.legal-main {

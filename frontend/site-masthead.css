@@ -5,6 +5,11 @@
   --yt-billboard-height: 72px;
 }
 
+/* 전 페이지 배경 흰색(푸터 검정 제외) — 캐시된 옛 토큰(베이지)보다 우선 */
+html:root {
+  --page-bg: #FFFFFF;
+}
+
 /*
  * FOUC 가드 — JS가 .site-masthead 를 붙이기 전에도
  * Bootstrap/navbar-unified 파란바가 보이지 않게 크림톤 유지
