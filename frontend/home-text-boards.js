@@ -21,6 +21,7 @@
   var SECTION_NAV = [
     { id: 'newsvoc', label: '뉴스어휘' },
     { id: 'vocabbuild', label: '단어' },
+    { id: 'directory', label: '학습사이트', href: '/english-directory' },
 //     { id: 'situational', label: '상황' },
 //     { id: 'proscons', label: 'Pros & Cons' },
 //     { id: 'exam', label: '수험영어' },
@@ -202,6 +203,10 @@
       if (chipMode === 'hub') {
         /* 홈: 이동할 섹션 배너를 함께 표시 */
         SECTION_NAV.forEach(function (s) {
+          if (s.href) {
+            html += '<a class="htb-filter-chip" href="' + esc(s.href) + '">' + esc(s.label) + '</a>';
+            return;
+          }
           if (!boardData[s.id]) return;
           html +=
             '<button type="button" class="htb-filter-chip' +
@@ -343,7 +348,7 @@
 
     filtersEl.addEventListener('click', function (e) {
       var chip = e.target.closest('.htb-filter-chip');
-      if (!chip) return;
+      if (!chip || chip.hasAttribute('href')) return;
       if (chip.getAttribute('data-action') === 'home') {
         showHub();
         return;
@@ -437,7 +442,8 @@
   function showPanel(id, filterCat, opts) {
     opts = opts || {};
     if (id === 'home') {
-      id = 'newsvoc';
+      showHub();
+      return true;
     }
     if (!boardData[id]) return false;
     if (!opts.keepHub) chipMode = 'section';
@@ -478,7 +484,7 @@
 
   function syncMastheadActive(panelId) {
     var map = {
-      newsvoc: ['뉴스로 배우기'],
+      newsvoc: ['뉴스어휘'],
       vocabbuild: ['단어'],
       situational: ['상황'],
       proscons: ['Pros & Cons'],
@@ -500,7 +506,7 @@
 
   function parseHash() {
     var hash = String(window.location.hash || '').replace(/^#/, '');
-    if (!hash) return { panel: 'newsvoc', cat: null, hub: false };
+    if (!hash) return { panel: 'newsvoc', cat: 'all', hub: true };
     var params = {};
     hash.split('&').forEach(function (part) {
       var kv = part.split('=');

@@ -929,3 +929,8 @@ html.has-site-masthead .se-page .se-section-nav {
     min-width: 0;
   }
 }
+
+/* 삼선 메뉴: 선택된 항목이 흰 글씨로 사라지지 않도록 브랜드 색으로 표시 (PC·모바일 공통) */
+.site-masthead.is-nav-open .site-primary-nav .nav-link.active {
+  color: #B23A0B !important;
+}

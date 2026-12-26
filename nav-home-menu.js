@@ -257,8 +257,8 @@
         return '';
     }
 
-    var MASTHEAD_CSS_VER = '20261216toggle1';
-    var MASTHEAD_JS_VER = '20261201blog15';
+    var MASTHEAD_CSS_VER = '20261226dir1';
+    var MASTHEAD_JS_VER = '20261226dir1';
 
     /** FOUC 방지: 파싱 즉시 클래스·CSS 선적용 (DOMContentLoaded 기다리지 않음) */
     function injectMastheadCssEarly() {

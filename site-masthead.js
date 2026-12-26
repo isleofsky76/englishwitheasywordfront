@@ -72,7 +72,7 @@
     s.setAttribute('data-dict-lookup', '1');
     document.body.appendChild(s);
   }
-  /* PC 홈 메뉴 순서: 홈 → 뉴스로 배우기 → 단어 (상황·Pros & Cons·수험영어·퀴즈·단어한눈에 보기·읽을 거리·기타는 Phase 2-E에서 주석 숨김) */
+  /* 메뉴 순서(홈 바와 동일): 홈 → 뉴스어휘 → 단어 → 학습사이트. 나머지 메뉴·하위 항목은 주석 숨김(파일 유지) */
   var PRIMARY_NAV_ITEMS = [
     {
       href: 'index.html',
@@ -82,7 +82,7 @@
     },
     {
       href: 'news-voca-list.html',
-      label: '뉴스로 배우기',
+      label: '뉴스어휘',
       tone: 'news',
       pages: [
         'news-voca-list.html', 'news-voca.html',
@@ -103,19 +103,19 @@
         'ukraine-news-list.html', 'ukraine-news.html',
         'culture-voca-list.html', 'culture-voca.html',
         'ranking-news-list.html', 'ranking-news.html'
-      ],
-      children: [
-        { href: 'news-voca-list.html', label: '국제', tone: 'news', pages: ['news-voca-list.html', 'news-voca.html'] },
-        { href: 'korea-news-list.html', label: '한국', tone: 'defense', pages: ['korea-news-list.html', 'korea-news.html'] },
-        { href: 'defense-news-list.html', label: '국방', tone: 'defense', pages: ['defense-news-list.html', 'defense-news.html'] },
-        { href: 'economy-news-list.html', label: '경제', tone: 'news', pages: ['economy-news-list.html', 'economy-news.html'] },
-        { href: 'travel-news-list.html', label: '여행', tone: 'news', pages: ['travel-news-list.html', 'travel-news.html'] },
-        { href: 'sports-news-list.html', label: '스포츠', tone: 'news', pages: ['sports-news-list.html', 'sports-news.html'] },
-        { href: 'us-news-list.html', label: '미국', tone: 'news', pages: ['us-news-list.html', 'us-news.html'] },
-        { href: 'industry-news-list.html', label: '산업', tone: 'news', pages: ['industry-news-list.html', 'industry-news.html'] },
-        { href: 'culture-voca-list.html', label: '컬쳐', tone: 'culture', pages: ['culture-voca-list.html', 'culture-voca.html'] },
-        { href: 'health-news-list.html', label: '건강', tone: 'news', pages: ['health-news-list.html', 'health-news.html'] }
       ]
+//      children: [
+//        { href: 'news-voca-list.html', label: '국제', tone: 'news', pages: ['news-voca-list.html', 'news-voca.html'] },
+//        { href: 'korea-news-list.html', label: '한국', tone: 'defense', pages: ['korea-news-list.html', 'korea-news.html'] },
+//        { href: 'defense-news-list.html', label: '국방', tone: 'defense', pages: ['defense-news-list.html', 'defense-news.html'] },
+//        { href: 'economy-news-list.html', label: '경제', tone: 'news', pages: ['economy-news-list.html', 'economy-news.html'] },
+//        { href: 'travel-news-list.html', label: '여행', tone: 'news', pages: ['travel-news-list.html', 'travel-news.html'] },
+//        { href: 'sports-news-list.html', label: '스포츠', tone: 'news', pages: ['sports-news-list.html', 'sports-news.html'] },
+//        { href: 'us-news-list.html', label: '미국', tone: 'news', pages: ['us-news-list.html', 'us-news.html'] },
+//        { href: 'industry-news-list.html', label: '산업', tone: 'news', pages: ['industry-news-list.html', 'industry-news.html'] },
+//        { href: 'culture-voca-list.html', label: '컬쳐', tone: 'culture', pages: ['culture-voca-list.html', 'culture-voca.html'] },
+//        { href: 'health-news-list.html', label: '건강', tone: 'news', pages: ['health-news-list.html', 'health-news.html'] }
+//      ]
     },
     {
       href: 'word-of-the-day-list.html?api=prod',
@@ -125,12 +125,18 @@
         'word-of-the-day-list.html', 'word-of-the-day.html',
         'english-synonym-list.html', 'english-synonym.html',
         'one-sentence.html'
-      ],
-      children: [
-        { href: 'word-of-the-day-list.html?api=prod', label: '오늘의 단어', tone: 'wotd', pages: ['word-of-the-day-list.html', 'word-of-the-day.html'] },
-        { href: 'english-synonym-list.html', label: '연관단어', tone: 'syn', pages: ['english-synonym-list.html', 'english-synonym.html'] },
-        { href: 'one-sentence.html', label: '문장', tone: 'osent', pages: ['one-sentence.html'] }
       ]
+//      children: [
+//        { href: 'word-of-the-day-list.html?api=prod', label: '오늘의 단어', tone: 'wotd', pages: ['word-of-the-day-list.html', 'word-of-the-day.html'] },
+//        { href: 'english-synonym-list.html', label: '연관단어', tone: 'syn', pages: ['english-synonym-list.html', 'english-synonym.html'] },
+//        { href: 'one-sentence.html', label: '문장', tone: 'osent', pages: ['one-sentence.html'] }
+//      ]
+    },
+    {
+      href: 'english-directory.html',
+      label: '학습사이트',
+      tone: 'dir',
+      pages: ['english-directory.html', 'english-directory']
     },
 //     {
 //       href: 'situational-english-list.html',
@@ -991,7 +997,7 @@
       'english-quotes.html': 'read',
       'shorts-bg-image-list.html': 'read',
       'shorts-bg-image.html': 'read',
-      'english-directory.html': 'etc',
+      /* english-directory.html: 패널 없이 페이지로 바로 이동 */
       'dashboard.html': 'etc',
       'free-books.html': 'etc'
     };
@@ -1092,8 +1098,10 @@
          key === 'index.html');
       window.HomeTextBoards.showPanel(panel, isTopLevel ? null : cat);
       /* 모바일 메뉴 닫기 */
-      document.documentElement.classList.remove('is-nav-open');
+      document.documentElement.classList.remove('is-nav-open', 'site-nav-drawer-open');
       nav.classList.remove('is-nav-open');
+      var toggleBtn = nav.querySelector('.site-masthead-mobile-toggle');
+      if (toggleBtn) toggleBtn.setAttribute('aria-expanded', 'false');
     });
   }
 
