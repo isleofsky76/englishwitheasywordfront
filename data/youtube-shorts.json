@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T18:34:21.594Z",
+  "updatedAt": "2026-12-26T17:33:00.081Z",
   "channelId": "UC4LbF7X56QIHL3Oejt8kuyw",
   "handle": "@istudyeng",
   "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4LbF7X56QIHL3Oejt8kuyw",
@@ -8,6 +8,58 @@
   "todayOnly": false,
   "categorizedOnly": true,
   "items": [
+    {
+      "videoId": "9NprMXImIpU",
+      "category": "건강",
+      "label": "건강",
+      "href": "health-news-list.html",
+      "title": "청각 과민증",
+      "rawTitle": "건강 | 청각 과민증",
+      "publishedAt": "2026-12-26T12:00:22+00:00",
+      "publishedKst": "2026-12-26",
+      "thumbnail": "https://i.ytimg.com/vi/9NprMXImIpU/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/9NprMXImIpU",
+      "watchUrl": "https://www.youtube.com/watch?v=9NprMXImIpU"
+    },
+    {
+      "videoId": "DWMch4M1ue8",
+      "category": "산업",
+      "label": "산업",
+      "href": "industry-news-list.html",
+      "title": "스마트 안경 판매 중단",
+      "rawTitle": "산업 | 스마트 안경 판매 중단",
+      "publishedAt": "2026-12-26T12:00:19+00:00",
+      "publishedKst": "2026-12-26",
+      "thumbnail": "https://i.ytimg.com/vi/DWMch4M1ue8/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/DWMch4M1ue8",
+      "watchUrl": "https://www.youtube.com/watch?v=DWMch4M1ue8"
+    },
+    {
+      "videoId": "9OHCbnV_5vA",
+      "category": "국제",
+      "label": "국제",
+      "href": "news-voca-list.html",
+      "title": "찰스 국왕 성탄 연설",
+      "rawTitle": "국제 | 찰스 국왕 성탄 연설",
+      "publishedAt": "2026-12-26T12:00:05+00:00",
+      "publishedKst": "2026-12-26",
+      "thumbnail": "https://i.ytimg.com/vi/9OHCbnV_5vA/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/9OHCbnV_5vA",
+      "watchUrl": "https://www.youtube.com/watch?v=9OHCbnV_5vA"
+    },
+    {
+      "videoId": "F2ZbTcB-TYg",
+      "category": "국제",
+      "label": "국제",
+      "href": "news-voca-list.html",
+      "title": "레오 교황, 성탄 메세지",
+      "rawTitle": "국제 | 레오 교황, 성탄 메세지",
+      "publishedAt": "2026-12-26T12:00:05+00:00",
+      "publishedKst": "2026-12-26",
+      "thumbnail": "https://i.ytimg.com/vi/F2ZbTcB-TYg/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/F2ZbTcB-TYg",
+      "watchUrl": "https://www.youtube.com/watch?v=F2ZbTcB-TYg"
+    },
     {
       "videoId": "-99LKVO7r0c",
       "category": "연관단어",
@@ -33,58 +85,6 @@
       "thumbnail": "https://i.ytimg.com/vi/Zr6AtN-8l3c/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/Zr6AtN-8l3c",
       "watchUrl": "https://www.youtube.com/watch?v=Zr6AtN-8l3c"
-    },
-    {
-      "videoId": "nW5aYFOKOgI",
-      "category": "미국",
-      "label": "미국",
-      "href": "us-news-list.html",
-      "title": "트럼프 대통령 칩 법안, 무역 전쟁 촉발할 가능성이 높다고 밝혀",
-      "rawTitle": "미국 | 트럼프 대통령 칩 법안, 무역 전쟁 촉발할 가능성이 높다고 밝혀",
-      "publishedAt": "2026-12-25T12:00:18+00:00",
-      "publishedKst": "2026-12-25",
-      "thumbnail": "https://i.ytimg.com/vi/nW5aYFOKOgI/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/nW5aYFOKOgI",
-      "watchUrl": "https://www.youtube.com/watch?v=nW5aYFOKOgI"
-    },
-    {
-      "videoId": "S9H5Oy44WO8",
-      "category": "미국",
-      "label": "미국",
-      "href": "us-news-list.html",
-      "title": "미국인 기대 수명 79.3세로 역대 최고치 기록",
-      "rawTitle": "미국 | 미국인 기대 수명 79.3세로 역대 최고치 기록",
-      "publishedAt": "2026-12-25T12:00:06+00:00",
-      "publishedKst": "2026-12-25",
-      "thumbnail": "https://i.ytimg.com/vi/S9H5Oy44WO8/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/S9H5Oy44WO8",
-      "watchUrl": "https://www.youtube.com/watch?v=S9H5Oy44WO8"
-    },
-    {
-      "videoId": "eENd2eU2LYk",
-      "category": "미국",
-      "label": "미국",
-      "href": "us-news-list.html",
-      "title": "미 의회 국방 수권법 무산",
-      "rawTitle": "미국 | 미 의회 국방 수권법 무산",
-      "publishedAt": "2026-12-25T12:00:03+00:00",
-      "publishedKst": "2026-12-25",
-      "thumbnail": "https://i.ytimg.com/vi/eENd2eU2LYk/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/eENd2eU2LYk",
-      "watchUrl": "https://www.youtube.com/watch?v=eENd2eU2LYk"
-    },
-    {
-      "videoId": "DgG1PL5yzXY",
-      "category": "미국",
-      "label": "미국",
-      "href": "us-news-list.html",
-      "title": "캘리포니아 해안선이 후퇴하고 있다",
-      "rawTitle": "미국 | 캘리포니아 해안선이 후퇴하고 있다",
-      "publishedAt": "2026-12-24T13:30:32+00:00",
-      "publishedKst": "2026-12-24",
-      "thumbnail": "https://i.ytimg.com/vi/DgG1PL5yzXY/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/DgG1PL5yzXY",
-      "watchUrl": "https://www.youtube.com/watch?v=DgG1PL5yzXY"
     }
   ]
 }
