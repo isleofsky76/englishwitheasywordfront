@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T17:33:00.081Z",
+  "updatedAt": "2026-12-27T17:55:57.604Z",
   "channelId": "UC4LbF7X56QIHL3Oejt8kuyw",
   "handle": "@istudyeng",
   "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4LbF7X56QIHL3Oejt8kuyw",
@@ -8,6 +8,32 @@
   "todayOnly": false,
   "categorizedOnly": true,
   "items": [
+    {
+      "videoId": "pYk7WsZtoe0",
+      "category": "건강",
+      "label": "건강",
+      "href": "health-news-list.html",
+      "title": "하루가 32시간? 멀티테스킹에 지친뇌",
+      "rawTitle": "건강 | 하루가 32시간? 멀티테스킹에 지친뇌",
+      "publishedAt": "2026-12-27T14:00:05+00:00",
+      "publishedKst": "2026-12-27",
+      "thumbnail": "https://i.ytimg.com/vi/pYk7WsZtoe0/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/pYk7WsZtoe0",
+      "watchUrl": "https://www.youtube.com/watch?v=pYk7WsZtoe0"
+    },
+    {
+      "videoId": "IMhTFKkKHQw",
+      "category": "산업",
+      "label": "산업",
+      "href": "industry-news-list.html",
+      "title": "오픈AI  에이전트 17개 칩 작업을 벗어난 결혼식",
+      "rawTitle": "산업 | 오픈AI  에이전트 17개 칩 작업을 벗어난 결혼식",
+      "publishedAt": "2026-12-27T13:15:33+00:00",
+      "publishedKst": "2026-12-27",
+      "thumbnail": "https://i.ytimg.com/vi/IMhTFKkKHQw/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/IMhTFKkKHQw",
+      "watchUrl": "https://www.youtube.com/watch?v=IMhTFKkKHQw"
+    },
     {
       "videoId": "9NprMXImIpU",
       "category": "건강",
@@ -59,32 +85,6 @@
       "thumbnail": "https://i.ytimg.com/vi/F2ZbTcB-TYg/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/F2ZbTcB-TYg",
       "watchUrl": "https://www.youtube.com/watch?v=F2ZbTcB-TYg"
-    },
-    {
-      "videoId": "-99LKVO7r0c",
-      "category": "연관단어",
-      "label": "연관단어",
-      "href": "english-synonym-list.html",
-      "title": "소멸되다, 소멸시키다",
-      "rawTitle": "연관단어 | 소멸되다, 소멸시키다",
-      "publishedAt": "2026-12-25T12:00:39+00:00",
-      "publishedKst": "2026-12-25",
-      "thumbnail": "https://i.ytimg.com/vi/-99LKVO7r0c/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/-99LKVO7r0c",
-      "watchUrl": "https://www.youtube.com/watch?v=-99LKVO7r0c"
-    },
-    {
-      "videoId": "Zr6AtN-8l3c",
-      "category": "연관단어",
-      "label": "연관단어",
-      "href": "english-synonym-list.html",
-      "title": "직무 태만 방치",
-      "rawTitle": "연관단어 | 직무 태만 방치",
-      "publishedAt": "2026-12-25T12:00:19+00:00",
-      "publishedKst": "2026-12-25",
-      "thumbnail": "https://i.ytimg.com/vi/Zr6AtN-8l3c/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/Zr6AtN-8l3c",
-      "watchUrl": "https://www.youtube.com/watch?v=Zr6AtN-8l3c"
     }
   ]
 }
