@@ -606,13 +606,25 @@
       '/vocabulary-quiz': 'vocabulary-quiz'
     };
 
-    var apiPaths = Object.keys(PATH_POST).concat(['/onesentence']);
+    /* 화면에 있는 글이 속한 게시판만 요청 (전체 22개 → 필요한 것만) */
+    var usedFolders = {};
+    Object.keys(controllers).forEach(function (panelId) {
+      controllers[panelId].getItems().forEach(function (item) {
+        usedFolders[normalizeKey(item.href).split('/')[0]] = true;
+      });
+    });
+    var apiPaths = Object.keys(PATH_POST).filter(function (path) {
+      return usedFolders[PATH_POST[path]] ||
+        (path === '/vocabulary-quiz' && usedFolders['vocabulary-quiz.html']);
+    });
+    if (usedFolders['one-sentence.html']) apiPaths.push('/onesentence');
 
     var byHref = {};
     var byTitle = {};
-    var pending = apiPaths.map(function (path) {
-      return HBP.fetchBoardEntries(path).then(function (entries) {
-        (entries || []).forEach(function (entry) {
+    apiPaths.forEach(function (path) {
+      HBP.fetchBoardEntries(path).then(function (entries) {
+        if (!entries || !entries.length) return;
+        entries.forEach(function (entry) {
           var slug = entry && entry.slug ? String(entry.slug).trim() : '';
           var postPath = PATH_POST[path];
           var href = '';
@@ -636,17 +648,24 @@
           var title = String((entry && entry.title) || (entry && entry.word) || '').trim().toLowerCase();
           if (title) byTitle[title] = meta;
         });
+        /* 가장 느린 게시판을 기다리지 않고 도착하는 대로 반영 */
+        applyMeta();
       }).catch(function () { /* ignore */ });
     });
 
-    Promise.all(pending).then(function () {
+    function applyMeta() {
       Object.keys(controllers).forEach(function (panelId) {
         var ctrl = controllers[panelId];
+        var changed = false;
         var items = ctrl.getItems().map(function (item) {
           var hit = byHref[normalizeKey(item.href)] ||
             byHref[normalizeKey(pageHref(item.href))] ||
             byTitle[String(item.title || '').trim().toLowerCase()];
           if (!hit) return item;
+          if ((hit.date || item.date || '') === item.date &&
+              (hit.views === undefined || hit.views === item.views) &&
+              (hit.likes === undefined || hit.likes === item.likes)) return item;
+          changed = true;
           return {
             title: item.title,
             cat: item.cat,
@@ -657,18 +676,13 @@
             neu: item.neu
           };
         });
-        ctrl.updateItems(items);
+        if (changed) ctrl.updateItems(items);
       });
-    });
+    }
 
     void LABEL_TO_CAT;
   }
 
-  if (document.readyState === 'complete') {
-    setTimeout(enrichFromApi, 50);
-  } else {
-    window.addEventListener('load', function () {
-      setTimeout(enrichFromApi, 50);
-    });
-  }
+  /* 이미지·광고 로드(window load)를 기다리지 않고 바로 시작 */
+  setTimeout(enrichFromApi, 0);
 })();
