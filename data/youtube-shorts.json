@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T22:13:15.931Z",
+  "updatedAt": "2026-12-29T19:47:32.674Z",
   "channelId": "UC4LbF7X56QIHL3Oejt8kuyw",
   "handle": "@istudyeng",
   "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4LbF7X56QIHL3Oejt8kuyw",
@@ -8,6 +8,45 @@
   "todayOnly": false,
   "categorizedOnly": true,
   "items": [
+    {
+      "videoId": "4mlAJiwBk7E",
+      "category": "국제",
+      "label": "국제",
+      "href": "news-voca-list.html",
+      "title": "WSJ 경제 영단어 3개",
+      "rawTitle": "AI 경쟁 속 애플이 살아남은 비결 | WSJ 경제 영단어 3개",
+      "publishedAt": "2026-12-29T14:00:17+00:00",
+      "publishedKst": "2026-12-29",
+      "thumbnail": "https://i.ytimg.com/vi/4mlAJiwBk7E/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/4mlAJiwBk7E",
+      "watchUrl": "https://www.youtube.com/watch?v=4mlAJiwBk7E"
+    },
+    {
+      "videoId": "n0ZbGAzYDtA",
+      "category": "국제",
+      "label": "국제",
+      "href": "news-voca-list.html",
+      "title": "실제로 쿠바를 움직이는 사람은 누구인가?",
+      "rawTitle": "국제 | 실제로 쿠바를 움직이는 사람은 누구인가?",
+      "publishedAt": "2026-12-29T03:36:49+00:00",
+      "publishedKst": "2026-12-29",
+      "thumbnail": "https://i.ytimg.com/vi/n0ZbGAzYDtA/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/n0ZbGAzYDtA",
+      "watchUrl": "https://www.youtube.com/watch?v=n0ZbGAzYDtA"
+    },
+    {
+      "videoId": "UFwkUshSOhQ",
+      "category": "건강",
+      "label": "건강",
+      "href": "health-news-list.html",
+      "title": "멀티태스킹으로 지쳐가는 뇌",
+      "rawTitle": "건강 | 멀티태스킹으로 지쳐가는 뇌",
+      "publishedAt": "2026-12-29T01:00:11+00:00",
+      "publishedKst": "2026-12-29",
+      "thumbnail": "https://i.ytimg.com/vi/UFwkUshSOhQ/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/UFwkUshSOhQ",
+      "watchUrl": "https://www.youtube.com/watch?v=UFwkUshSOhQ"
+    },
     {
       "videoId": "B78j8tUZ26U",
       "category": "국제",
@@ -46,45 +85,6 @@
       "thumbnail": "https://i.ytimg.com/vi/N8wfWN0DrIA/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/N8wfWN0DrIA",
       "watchUrl": "https://www.youtube.com/watch?v=N8wfWN0DrIA"
-    },
-    {
-      "videoId": "DTPGv_obrM0",
-      "category": "건강",
-      "label": "건강",
-      "href": "health-news-list.html",
-      "title": "멀티태스킹에 지친 뇌",
-      "rawTitle": "건강 | 멀티태스킹에 지친 뇌",
-      "publishedAt": "2026-12-28T00:00:16+00:00",
-      "publishedKst": "2026-12-28",
-      "thumbnail": "https://i.ytimg.com/vi/DTPGv_obrM0/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/DTPGv_obrM0",
-      "watchUrl": "https://www.youtube.com/watch?v=DTPGv_obrM0"
-    },
-    {
-      "videoId": "pYk7WsZtoe0",
-      "category": "건강",
-      "label": "건강",
-      "href": "health-news-list.html",
-      "title": "하루가 32시간? 멀티테스킹에 지친뇌",
-      "rawTitle": "건강 | 하루가 32시간? 멀티테스킹에 지친뇌",
-      "publishedAt": "2026-12-27T14:00:05+00:00",
-      "publishedKst": "2026-12-27",
-      "thumbnail": "https://i.ytimg.com/vi/pYk7WsZtoe0/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/pYk7WsZtoe0",
-      "watchUrl": "https://www.youtube.com/watch?v=pYk7WsZtoe0"
-    },
-    {
-      "videoId": "IMhTFKkKHQw",
-      "category": "산업",
-      "label": "산업",
-      "href": "industry-news-list.html",
-      "title": "오픈AI  에이전트 17개 칩 작업을 벗어난 결혼식",
-      "rawTitle": "산업 | 오픈AI  에이전트 17개 칩 작업을 벗어난 결혼식",
-      "publishedAt": "2026-12-27T13:15:33+00:00",
-      "publishedKst": "2026-12-27",
-      "thumbnail": "https://i.ytimg.com/vi/IMhTFKkKHQw/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/IMhTFKkKHQw",
-      "watchUrl": "https://www.youtube.com/watch?v=IMhTFKkKHQw"
     }
   ]
 }
