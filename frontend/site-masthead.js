@@ -5,7 +5,7 @@
  */
 (function () {
     var VERSION = '20261216toggle1';
-  var BOARD_FOOTER_VER = '20261230travel1';
+  var BOARD_FOOTER_VER = '20261230ind1';
 
   /**
    * SEO 글 경로(/board/slug/)에서도 깨지지 않게 루트 절대경로로 통일.

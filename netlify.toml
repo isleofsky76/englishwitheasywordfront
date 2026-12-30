@@ -1,6 +1,25 @@
 # Static SEO files win when present.
 # Missing SEO folders fall back to board HTML (no Netlify 404).
 
+# 크루즈 글을 여행에서 산업으로 옮김
+[[redirects]]
+  from = "/travel-news/shipshape-plain-sailing-berth-quell-colossal-related-words"
+  to = "/industry-news/shipshape-plain-sailing-berth-quell-colossal-related-words/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/travel-news/shipshape-plain-sailing-berth-quell-colossal-related-words/"
+  to = "/industry-news/shipshape-plain-sailing-berth-quell-colossal-related-words/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/travel-news/shipshape-plain-sailing-berth-quell-colossal-related-words/*"
+  to = "/industry-news/shipshape-plain-sailing-berth-quell-colossal-related-words/"
+  status = 301
+  force = true
+
 # 건강 글로 재분류된 구 국제 URL
 [[redirects]]
   from = "/news-voca/neuropathy-ischemic-impairment-underlying-clinical-trial-data-related-words/*"

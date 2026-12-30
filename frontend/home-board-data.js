@@ -18,9 +18,9 @@ window.HOME_BOARD_DATA = {
     "items": [
       {
         "title": "크루즈 휴가, 전성기를 맞다",
-        "cat": "여행",
+        "cat": "산업",
         "date": "2026-12-30T13:16:03.606Z",
-        "href": "travel-news/shipshape-plain-sailing-berth-quell-colossal-related-words/index.html",
+        "href": "industry-news/shipshape-plain-sailing-berth-quell-colossal-related-words/index.html",
         "views": 2,
         "likes": 0,
         "neu": false

@@ -1,8 +1,8 @@
 # 크루즈 휴가, 전성기를 맞다
 
 > 상태: **업로드됨**  
-> 보드: `travel-news` (여행)  
-> 라이브: https://englisheasystudy.com/travel-news/shipshape-plain-sailing-berth-quell-colossal-related-words/  
+> 보드: `industry-news` (산업)  
+> 라이브: https://englisheasystudy.com/industry-news/shipshape-plain-sailing-berth-quell-colossal-related-words/  
 > 고정 양식: [`TEMPLATE.md`](./TEMPLATE.md)  
 > HTML 미리보기: [`../../preview-travel-cruise-blog.html`](../../preview-travel-cruise-blog.html)  
 > 원문: https://www.economist.com/business/2026/12/27/cruise-holidays-are-bigger-than-ever  
@@ -18,7 +18,7 @@
 
 이러한 인기에 힘입어 2025년 전 세계 크루즈 이용객은 3,700만 명을 돌파했고, 2035년에는 약 5,000만 명까지 늘어날 전망입니다.
 
-과거의 지루한 이미지를 깬 비결은 대형화와 가성비(bargain)입니다. 배가 커지면서 전 세대를 아우르는 시설을 갖추게 되었고, 승객 평균 연령도 2005년 약 50세에서 47세로 낮아졌습니다(crept down).
+과거의 지루한 이미지를 깬 비결은 대형화와 가성비입니다. 배가 커지면서 전 세대를 아우르는 시설을 갖추게 되었고, 승객 평균 연령도 2005년 약 50세에서 47세로 낮아졌습니다.
 
 또한 규모가 커질수록 단위당 비용(unit costs)이 줄어 항공편과 호텔을 이용하는 여행보다 경제적이며, 워터파크 등을 갖춘 선사 전용 프라이빗 휴양지까지 더해져 여행객의 소비를 이끌고 있습니다.
 
