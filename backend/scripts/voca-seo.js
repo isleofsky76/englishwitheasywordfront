@@ -86,6 +86,10 @@ export const BOARD_SEO = {
     jsFile: 'travel-news.js',
     jsVersion: '20261201blog1',
     listHtml: 'travel-news-list.html',
+    extraCss: [
+      { file: 'redesign-article.css', version: '20261216margin1' },
+    ],
+    extraJs: [{ file: 'redesign-article.js', version: '20261216margin1' }],
   },
   'sports-news': {
     label: '스포츠뉴스',
