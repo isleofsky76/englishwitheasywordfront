@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T19:47:32.674Z",
+  "updatedAt": "2026-12-30T19:16:30.425Z",
   "channelId": "UC4LbF7X56QIHL3Oejt8kuyw",
   "handle": "@istudyeng",
   "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4LbF7X56QIHL3Oejt8kuyw",
@@ -8,6 +8,32 @@
   "todayOnly": false,
   "categorizedOnly": true,
   "items": [
+    {
+      "videoId": "doGJbQUKSHs",
+      "category": "국제",
+      "label": "국제",
+      "href": "news-voca-list.html",
+      "title": "영자신문 필수 고급 영단어 9개",
+      "rawTitle": "초대형 크루즈선의 시대 | 영자신문 필수 고급 영단어 9개",
+      "publishedAt": "2026-12-30T01:45:08+00:00",
+      "publishedKst": "2026-12-30",
+      "thumbnail": "https://i.ytimg.com/vi/doGJbQUKSHs/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/doGJbQUKSHs",
+      "watchUrl": "https://www.youtube.com/watch?v=doGJbQUKSHs"
+    },
+    {
+      "videoId": "i2gWOAvPz4g",
+      "category": "국제",
+      "label": "국제",
+      "href": "news-voca-list.html",
+      "title": "기피·기각·파기·판결 영어로",
+      "rawTitle": "영자신문 필수 법률 영단어 9개 | 기피·기각·파기·판결 영어로",
+      "publishedAt": "2026-12-30T01:00:37+00:00",
+      "publishedKst": "2026-12-30",
+      "thumbnail": "https://i.ytimg.com/vi/i2gWOAvPz4g/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/i2gWOAvPz4g",
+      "watchUrl": "https://www.youtube.com/watch?v=i2gWOAvPz4g"
+    },
     {
       "videoId": "4mlAJiwBk7E",
       "category": "국제",
@@ -59,32 +85,6 @@
       "thumbnail": "https://i.ytimg.com/vi/B78j8tUZ26U/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/B78j8tUZ26U",
       "watchUrl": "https://www.youtube.com/watch?v=B78j8tUZ26U"
-    },
-    {
-      "videoId": "2Tn00CJbi0o",
-      "category": "미국",
-      "label": "미국",
-      "href": "us-news-list.html",
-      "title": "아칸소주 변호사 시험 조작 파문",
-      "rawTitle": "미국 | 아칸소주 변호사 시험 조작 파문",
-      "publishedAt": "2026-12-28T05:46:01+00:00",
-      "publishedKst": "2026-12-28",
-      "thumbnail": "https://i.ytimg.com/vi/2Tn00CJbi0o/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/2Tn00CJbi0o",
-      "watchUrl": "https://www.youtube.com/watch?v=2Tn00CJbi0o"
-    },
-    {
-      "videoId": "N8wfWN0DrIA",
-      "category": "컬쳐",
-      "label": "컬쳐",
-      "href": "culture-voca-list.html",
-      "title": "변기가 두개?",
-      "rawTitle": "컬쳐 | 변기가 두개?",
-      "publishedAt": "2026-12-28T02:27:46+00:00",
-      "publishedKst": "2026-12-28",
-      "thumbnail": "https://i.ytimg.com/vi/N8wfWN0DrIA/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/N8wfWN0DrIA",
-      "watchUrl": "https://www.youtube.com/watch?v=N8wfWN0DrIA"
     }
   ]
 }
