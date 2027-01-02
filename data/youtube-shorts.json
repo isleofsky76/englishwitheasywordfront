@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T19:39:35.203Z",
+  "updatedAt": "2027-01-02T18:04:50.869Z",
   "channelId": "UC4LbF7X56QIHL3Oejt8kuyw",
   "handle": "@istudyeng",
   "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4LbF7X56QIHL3Oejt8kuyw",
@@ -8,6 +8,45 @@
   "todayOnly": false,
   "categorizedOnly": true,
   "items": [
+    {
+      "videoId": "u89QFug9RVM",
+      "category": "국제",
+      "label": "국제",
+      "href": "news-voca-list.html",
+      "title": "가디언 신문 추출 외교·군사 관련 고급 영단어 9개",
+      "rawTitle": "미국·이란 갈등 | 가디언 신문 추출 외교·군사 관련 고급 영단어 9개",
+      "publishedAt": "2027-01-02T14:00:16+00:00",
+      "publishedKst": "2027-01-02",
+      "thumbnail": "https://i.ytimg.com/vi/u89QFug9RVM/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/u89QFug9RVM",
+      "watchUrl": "https://www.youtube.com/watch?v=u89QFug9RVM"
+    },
+    {
+      "videoId": "wAkv4hnkuyM",
+      "category": "국제",
+      "label": "국제",
+      "href": "news-voca-list.html",
+      "title": "이코노미스트 고급 영단어 10개",
+      "rawTitle": "AI 위험성 연관단어 |  이코노미스트 고급 영단어 10개",
+      "publishedAt": "2027-01-02T02:30:09+00:00",
+      "publishedKst": "2027-01-02",
+      "thumbnail": "https://i.ytimg.com/vi/wAkv4hnkuyM/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/wAkv4hnkuyM",
+      "watchUrl": "https://www.youtube.com/watch?v=wAkv4hnkuyM"
+    },
+    {
+      "videoId": "zxPHJwquiZA",
+      "category": "국제",
+      "label": "국제",
+      "href": "news-voca-list.html",
+      "title": "둔함과 예리함을 표현하는 영단어 10개",
+      "rawTitle": "‘눈치 없다’부터 ‘통찰력 있다’까지 | 둔함과 예리함을 표현하는 영단어 10개",
+      "publishedAt": "2027-01-02T01:00:31+00:00",
+      "publishedKst": "2027-01-02",
+      "thumbnail": "https://i.ytimg.com/vi/zxPHJwquiZA/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/zxPHJwquiZA",
+      "watchUrl": "https://www.youtube.com/watch?v=zxPHJwquiZA"
+    },
     {
       "videoId": "doGJbQUKSHs",
       "category": "국제",
@@ -33,32 +72,6 @@
       "thumbnail": "https://i.ytimg.com/vi/i2gWOAvPz4g/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/i2gWOAvPz4g",
       "watchUrl": "https://www.youtube.com/watch?v=i2gWOAvPz4g"
-    },
-    {
-      "videoId": "UFwkUshSOhQ",
-      "category": "건강",
-      "label": "건강",
-      "href": "health-news-list.html",
-      "title": "멀티태스킹으로 지쳐가는 뇌",
-      "rawTitle": "건강 | 멀티태스킹으로 지쳐가는 뇌",
-      "publishedAt": "2026-12-29T01:00:11+00:00",
-      "publishedKst": "2026-12-29",
-      "thumbnail": "https://i.ytimg.com/vi/UFwkUshSOhQ/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/UFwkUshSOhQ",
-      "watchUrl": "https://www.youtube.com/watch?v=UFwkUshSOhQ"
-    },
-    {
-      "videoId": "B78j8tUZ26U",
-      "category": "국제",
-      "label": "국제",
-      "href": "news-voca-list.html",
-      "title": "새로운 접근 방식을 통해 방공 비용을 절감할 수 있을 것입니다.",
-      "rawTitle": "국제 | 새로운 접근 방식을 통해 방공 비용을 절감할 수 있을 것입니다.",
-      "publishedAt": "2026-12-28T13:00:33+00:00",
-      "publishedKst": "2026-12-28",
-      "thumbnail": "https://i.ytimg.com/vi/B78j8tUZ26U/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/B78j8tUZ26U",
-      "watchUrl": "https://www.youtube.com/watch?v=B78j8tUZ26U"
     }
   ]
 }
